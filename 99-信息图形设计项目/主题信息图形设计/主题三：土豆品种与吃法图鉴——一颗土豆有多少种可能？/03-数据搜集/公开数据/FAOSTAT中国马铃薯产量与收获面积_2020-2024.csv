@@ -1,0 +1,6 @@
+﻿年份,产量_吨,产量标记,收获面积_公顷,面积标记,单产_吨每公顷,数据源,快照日期,获取日期,口径与边界
+2020,92800000,E,4673000,A,19.86,FAOSTAT QCL Item116 官方库 https://www.fao.org/faostat/en/#data/QCL（数值经interva.co 2026-12-16快照转录）,2026-12-16,2026-12-19,E=FAO估算；收获面积≠播种面积；与农业农村部鲜薯口径分母不同，单产不可直接比较
+2021,94350000,E,4632500,A,20.37,FAOSTAT QCL Item116 官方库 https://www.fao.org/faostat/en/#data/QCL（数值经interva.co 2026-12-16快照转录）,2026-12-16,2026-12-19,同上
+2022,92299000,E,4534830,A,20.36,FAOSTAT QCL Item116 官方库 https://www.fao.org/faostat/en/#data/QCL（数值经interva.co 2026-12-16快照转录）,2026-12-16,2026-12-19,同上
+2023,93430000,E,4572209,I,20.43,FAOSTAT QCL Item116 官方库 https://www.fao.org/faostat/en/#data/QCL（数值经interva.co 2026-12-16快照转录）,2026-12-16,2026-12-19,"E=估算，I=FAO内部插值；另一快照版本为9349.18万吨，本表采用93,430,000吨"
+2024,94806520,I,4556970,I,20.81,FAOSTAT QCL Item116 官方库 https://www.fao.org/faostat/en/#data/QCL（数值经interva.co 2026-12-16快照转录）,2026-12-16,2026-12-19,"精确值94,806,519.64吨取整；I=插值，非实测；中国产量全球第1，约占世界24.3%"

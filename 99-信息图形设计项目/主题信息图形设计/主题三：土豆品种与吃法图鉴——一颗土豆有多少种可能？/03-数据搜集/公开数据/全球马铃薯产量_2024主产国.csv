@@ -1,0 +1,6 @@
+﻿国家,年份,产量_千公吨,数据源,标记,获取日期,备注
+中国,2024,94807,FAOSTAT QCL Item116 官方库 https://www.fao.org/faostat/en/#data/QCL（经interva.co快照转录，CC BY 4.0）,I,2026-12-19,全球第1；插值标记
+印度,2024,57050,FAOSTAT QCL Item116 官方库 https://www.fao.org/faostat/en/#data/QCL（经interva.co快照转录，CC BY 4.0）,,2026-12-19,全球第2
+乌克兰,2024,21130,FAOSTAT QCL Item116 官方库 https://www.fao.org/faostat/en/#data/QCL（经interva.co快照转录，CC BY 4.0）,,2026-12-19,全球第3
+美国,2024,19060,FAOSTAT QCL Item116 官方库 https://www.fao.org/faostat/en/#data/QCL（经interva.co快照转录，CC BY 4.0）,,2026-12-19,全球第4
+俄罗斯,2024,18450,FAOSTAT QCL Item116 官方库 https://www.fao.org/faostat/en/#data/QCL（经interva.co快照转录，CC BY 4.0）,,2026-12-19,全球第5
