@@ -1,12 +1,12 @@
-recipe_id,recipe_name_original,rating_count,review_reason,coding_note,required_human_check
-R054,"Smashed potato, dill, feta & pickled red onion salad",4,待人工判断-现有七类未覆盖,potato salad；现有七类没有沙拉类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R061,Roasted asparagus & smashed new potato salad,10,待人工判断-现有七类未覆盖,potato salad；现有七类没有沙拉类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R068,Pierogi,6,待人工判断-现有七类未覆盖,pierogi 为馅饺/面食，现有七类没有饺类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R073,Cepelinai (meat & potato dumplings),5,待人工判断-现有七类未覆盖,cepelinai 为馅土豆团/饺类，现有七类没有饺类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R074,Baby potatoes in sea salt with herb salsa,9,待人工判断-烹饪方式/主体待核实,标题未明确主要烹饪方式，需查看原菜谱步骤。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R092,"One-pot green bean, potato & pesto pasta",4,待人工判断-现有七类未覆盖,potato pasta 为面食，现有七类没有面食类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R095,Red & white potato salad with pickled onions,4,待人工判断-现有七类未覆盖,potato salad，现有七类没有沙拉类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R096,New potato & rosemary focaccia,4,待人工判断-现有七类未覆盖,focaccia 为面包类，现有七类没有面包类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R097,"Asparagus with peas, mint & Jersey Royals in wild garlic butter",4,待人工判断-烹饪方式/主体待核实,标题描述黄油拌土豆配蔬菜，未明确主要烹饪方式。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R101,"Gnocchi with parsley, butter & samphire",11,待人工判断-现有七类未覆盖,gnocchi 为意式面疙瘩/面食，现有七类没有面食类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R122,Black bean potato nachos,4,待人工判断-现有七类未覆盖,potato nachos 为零食拼盘类，现有七类没有对应类别。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
+recipe_id,recipe_name_original,rating_count,review_reason,coding_note,required_human_check,evidence_url,evidence_summary,provisional_category_candidate,evidence_status
+R054,"Smashed potato, dill, feta & pickled red onion salad",4,待人工判断-现有七类未覆盖,potato salad；现有七类没有沙拉类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。,"https://www.bbcgoodfood.com/recipes/smashed-potato-dill-feta-pickled-red-onion-salad","土豆先盐水煮熟、压碎后烤至边缘酥脆，最后与羊乳酪、莳萝和腌洋葱拌合上桌；页面评分数4与L1一致。","沙拉/温沙拉（候选新类）","页面证据匹配；最终形态为温土豆沙拉"
+R061,Roasted asparagus & smashed new potato salad,10,待人工判断-现有七类未覆盖,potato salad；现有七类没有沙拉类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。,"https://www.bbcgoodfood.com/recipes/roasted-asparagus-smashed-new-potato-salad","土豆水煮后压碎并与芦笋烤/炙烤，配生菜、豌豆和山羊奶酪组成沙拉；评分数10与L1一致。","沙拉/温沙拉（候选新类）","页面证据匹配；最终形态为温沙拉"
+R068,Pierogi,6,待人工判断-现有七类未覆盖,pierogi 为馅饺/面食，现有七类没有饺类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。,"","未找到与本条L1评分值4.7及6条评分相匹配的BBC Good Food原始菜谱页面；仅凭名称Pierogi不能确认本条具体配方。","饺类/面食（仅名称候选，暂不编码）","原始页面未匹配；不可将同站其他Pierogi页面替代本条证据"
+R073,Cepelinai (meat & potato dumplings),5,待人工判断-现有七类未覆盖,cepelinai 为馅土豆团/饺类，现有七类没有饺类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。,"https://www.bbcgoodfood.com/recipes/cepelinai-meat-potato-dumplings","页面说明为立陶宛土豆外皮包裹肉馅的饺团；评分数5与L1一致。","饺类/面食（候选新类）","页面证据匹配；成品为土豆包馅饺团"
+R074,Baby potatoes in sea salt with herb salsa,9,待人工判断-烹饪方式/主体待核实,标题未明确主要烹饪方式，需查看原菜谱步骤。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。,"https://www.bbcgoodfood.com/recipes/baby-potatoes-sea-salt-herb-salsa","整颗小土豆加水和海盐煮约40分钟，水分蒸发后形成盐壳，配香草莎莎酱；评分数9与L1一致。","煮制土豆/配菜（候选新类）","页面证据匹配；主要方式为盐水煮制"
+R092,"One-pot green bean, potato & pesto pasta",4,待人工判断-现有七类未覆盖,potato pasta 为面食，现有七类没有面食类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。,"https://www.bbcgoodfood.com/premium/one-pot-green-bean-potato-pesto-pasta","土豆、意面和高汤同锅煮熟，再加入青酱与四季豆；评分数4与L1一致。","面食/饺类（候选新类）","页面证据匹配；成品主体为意面"
+R095,Red & white potato salad with pickled onions,4,待人工判断-现有七类未覆盖,potato salad，现有七类没有沙拉类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。,"https://www.bbcgoodfood.com/recipes/red-white-potato-salad-pickled-onions","土豆水煮、冷却后切块，与腌洋葱、酸奶油/蛋黄酱等拌合并冷藏；评分数4与L1一致。","沙拉/冷土豆沙拉（候选新类）","页面证据匹配；最终形态为冷土豆沙拉"
+R096,New potato & rosemary focaccia,4,待人工判断-现有七类未覆盖,focaccia 为面包类，现有七类没有面包类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。,"https://www.bbcgoodfood.com/recipes/new-potato-rosemary-focaccia","菜谱为加入新土豆和迷迭香的意式佛卡夏面包；评分数4与L1一致。","面包/发酵烘焙（候选新类）","页面证据匹配；最终成品为面包"
+R097,"Asparagus with peas, mint & Jersey Royals in wild garlic butter",4,待人工判断-烹饪方式/主体待核实,标题描述黄油拌土豆配蔬菜，未明确主要烹饪方式。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。,"https://www.bbcgoodfood.com/recipes/asparagus-peas-mint-jersey-royals-wild-garlic-butter","Jersey Royal土豆水煮，芦笋另行煎焖，豌豆焯水，最后与野蒜薄荷黄油拌合；页面说明作配菜，评分数4与L1一致。","煮制土豆/配菜（候选新类）","页面证据匹配；成品为蔬菜土豆配菜"
+R101,"Gnocchi with parsley, butter & samphire",11,待人工判断-现有七类未覆盖,gnocchi 为意式面疙瘩/面食，现有七类没有面食类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。,"https://www.bbcgoodfood.com/recipes/gnocchi-parsley-butter-samphire","土豆煮熟压泥，与面粉、鸡蛋制成面团，切块后水煮成gnocchi；评分数11与L1一致。","面食/饺类（候选新类）","页面证据匹配；成品为土豆面疙瘩"
+R122,Black bean potato nachos,4,待人工判断-现有七类未覆盖,potato nachos 为零食拼盘类，现有七类没有对应类别。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。,"https://www.bbcgoodfood.com/recipes/black-bean-potato-nachos","土豆切成薄圆片烤成脆片，叠加黑豆和芝士再入炉融化，作为分享型nachos；评分数4与L1一致。","烘烤土豆/薯制品（C04候选，待人工确认）","页面证据匹配；烤制土豆片为底层主体，拼盘形态存在边界争议"
