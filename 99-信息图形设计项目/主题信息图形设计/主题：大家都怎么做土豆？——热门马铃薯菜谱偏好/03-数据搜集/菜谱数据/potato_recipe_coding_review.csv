@@ -1,17 +1,12 @@
 recipe_id,recipe_name_original,rating_count,review_reason,coding_note,required_human_check
 R054,"Smashed potato, dill, feta & pickled red onion salad",4,待人工判断-现有七类未覆盖,potato salad；现有七类没有沙拉类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
 R061,Roasted asparagus & smashed new potato salad,10,待人工判断-现有七类未覆盖,potato salad；现有七类没有沙拉类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R064,Potato scones with smoked salmon & soured cream,6,待人工判断-现有七类未覆盖,potato scones 为烘焙面点，现有七类没有面点类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
 R068,Pierogi,6,待人工判断-现有七类未覆盖,pierogi 为馅饺/面食，现有七类没有饺类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
 R073,Cepelinai (meat & potato dumplings),5,待人工判断-现有七类未覆盖,cepelinai 为馅土豆团/饺类，现有七类没有饺类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
 R074,Baby potatoes in sea salt with herb salsa,9,待人工判断-烹饪方式/主体待核实,标题未明确主要烹饪方式，需查看原菜谱步骤。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R082,Hot paprika potatoes with garlic mayo,4,待人工判断-烹饪方式/主体待核实,标题未明确烘烤或煎炸方法，暂不强行归类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
 R092,"One-pot green bean, potato & pesto pasta",4,待人工判断-现有七类未覆盖,potato pasta 为面食，现有七类没有面食类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R093,Potato scones,11,待人工判断-现有七类未覆盖,potato scones 为烘焙面点，现有七类没有面点类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R094,Potato skin tacos,5,待人工判断-现有七类未覆盖,potato skin tacos 为卷饼/夹馅类，现有七类没有对应类别。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
 R095,Red & white potato salad with pickled onions,4,待人工判断-现有七类未覆盖,potato salad，现有七类没有沙拉类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
 R096,New potato & rosemary focaccia,4,待人工判断-现有七类未覆盖,focaccia 为面包类，现有七类没有面包类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
 R097,"Asparagus with peas, mint & Jersey Royals in wild garlic butter",4,待人工判断-烹饪方式/主体待核实,标题描述黄油拌土豆配蔬菜，未明确主要烹饪方式。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
-R098,"Cheese, leek & potato pide",2,待人工判断-现有七类未覆盖,pide 为烘焙面饼/面包类，现有七类没有面包类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
 R101,"Gnocchi with parsley, butter & samphire",11,待人工判断-现有七类未覆盖,gnocchi 为意式面疙瘩/面食，现有七类没有面食类。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
 R122,Black bean potato nachos,4,待人工判断-现有七类未覆盖,potato nachos 为零食拼盘类，现有七类没有对应类别。,查看BBC原菜谱详情页及步骤；确认主要成品形态/烹饪方式，再决定归入现有七类或提出类目扩展。
