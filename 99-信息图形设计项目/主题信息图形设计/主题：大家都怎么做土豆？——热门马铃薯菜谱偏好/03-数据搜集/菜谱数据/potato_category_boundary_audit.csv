@@ -1,0 +1,10 @@
+recipe_id,recipe_name_original,current_provisional_category,source_url,evidence_summary,boundary_issue,proposed_handling,evidence_status
+R055,"Smashed roast new potatoes with smoked mackerel pate",烘烤/整颗/切花,https://www.bbcgoodfood.com/recipes/smashed-roast-new-potatoes-with-smoked-mackerel-pate,"土豆先煮后压碎并烤至金黄酥脆；鲭鱼酱另碗上桌作为搭配。","鱼酱是否使其成为肉鱼搭配主菜","暂保留C04；鱼酱为伴食，不足以证明鱼肉与土豆共同构成主菜。","页面步骤核验"
+R056,Cheat's real chips,煎炒/薯饼/蛋料理,https://www.bbcgoodfood.com/recipes/cheats-real-chips,"土豆条浸没在冷油中加热，逐渐炸至金黄酥脆。","现归煎炒类，但实际是油炸薯条，不是薯饼或普通煎炒。","建议与R100/R104/R112一起讨论独立的薯条/薯角/脆薯制品类别；暂不改L1。","页面步骤核验"
+R059,Tapenade skordalia,土豆泥,https://www.bbcgoodfood.com/recipes/tapenade-skordalia,"土豆煮熟后过压泥器，与蒜泥、橄榄油和橄榄酱拌成奶油状土豆泥。","是否应从土豆泥类拆出蘸酱","暂保留C07；页面明确称其为土豆泥替代品，蘸酱用途不改变土豆泥主体。","页面步骤核验"
+R071,Boulanger potatoes with bacon,焗烤/派,https://www.bbcgoodfood.com/recipes/boulanger-potatoes-bacon,"薄切土豆与洋葱、培根和高汤混合后入烤箱烘烤约1小时45分钟。","不是派或典型奶油gratin，属于层叠烤制土豆配菜。","建议C03定义扩展为焗烤/烤盘类成品，明确纳入层叠烤制土豆；如C03仅限派/奶油焗烤，则需重新判类。","页面步骤核验"
+R076,Air-fryer potato wedges,烘烤/整颗/切花,https://www.bbcgoodfood.com/recipes/air-fryer-potato-wedges,"土豆切成楔形，浸泡后调味，在空气炸锅200°C烹制30–40分钟至外脆内软。","薯角与整颗/切花烤土豆形态不同，但与薯条同属脆薯制品。","建议与薯条类候选一起评估；若建立C08，考虑将薯条和薯角一并纳入。","页面步骤核验"
+R100,Indian oven chips,烘烤/整颗/切花,https://www.bbcgoodfood.com/recipes/indian-oven-chips,"土豆切粗条，先短时水煮，拌香料油后入烤箱烤至酥脆。","与油炸chips成品形态相近但烹饪方式不同。","建议归入按成品形态定义的薯条/薯角/脆薯候选类，而不是单按油炸或烘烤方式分开。","页面步骤核验"
+R102,Rumbledethumps,焗烤/派,https://www.bbcgoodfood.com/recipes/rumbledethumps,"土豆和芜菁甘蓝煮熟压泥，拌入煮熟卷心菜与洋葱，装盘撒芝士后烘烤至表面金黄。","混合蔬菜土豆泥再烘烤，介于土豆泥与焗烤菜之间。","暂保留C03；建议类别规则以最终烘烤成品为主，并在C03边界中明确此类混合烘烤菜。","页面步骤核验"
+R104,Air fryer French fries,煎炒/薯饼/蛋料理,https://www.bbcgoodfood.com/recipes/air-fryer-french-fries,"使用冷冻French fries，在空气炸锅中200°C加热至金黄酥脆。","现归煎炒类，但并非煎炒；成品属于薯条。","建议与R056/R100/R112一起讨论薯条/薯角/脆薯制品类别；注意页面配方使用冷冻薯条，原料加工来源与其他条目不同。","页面步骤核验"
+R112,French fries,煎炒/薯饼/蛋料理,https://www.bbcgoodfood.com/recipes/french-fries,"土豆切条并浸泡去淀粉，分两段油温油炸至酥脆。","现归煎炒类，但实际为深油炸薯条。","建议与R056/R100/R104一起讨论薯条/薯角/脆薯制品类别；不宜仅因油炸归入煎炒。","页面步骤核验"
