@@ -37,3 +37,10 @@ R106已由项目负责人确认排除，不进入有效土豆菜谱分母；仍�
 - 主要表现形式标签：01 混合型信息图形。
 - 辅助表现形式标签：06 比较型信息图形。
 以上标签已由项目负责人确认；标签确认不等于阶段04冻结或正式L2生成授权。
+
+
+## 2026-12-23辅助标签规范化状态
+- 分类登记表已新增verified_meal_occasion_tags与verified_product_subtype_tags两列。
+- 餐桌角色受控值为main、side、snack_share、sauce_dip、unknown；用餐场景brunch与成品子类bread分别存放于独立字段。
+- 烹饪方式受控值已纳入poaching、fermenting；6条not_verified已统一为unknown。
+- 此项规范化已完成，不改变121条有效样本D类人工裁决；阶段04仍未冻结，正式D类L2仍未生成。
