@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="4480" viewBox="0 0 1080 4480">
+<title>大家都怎么做土豆？竖向数字长图低保真黑白线框 v1</title>
+<desc>黑白结构线框，展示顶部入口、中段比较和下段索引溯源。尺寸比例仅为结构测试，不是最终画幅。</desc>
+<defs>
+  <style>
+    .frame{fill:#fff;stroke:#111;stroke-width:3}
+    .panel{fill:#fff;stroke:#111;stroke-width:2}
+    .sub{fill:#fff;stroke:#777;stroke-width:1.5}
+    .dash{fill:none;stroke:#777;stroke-width:2;stroke-dasharray:10 8}
+    .rule{stroke:#111;stroke-width:2}
+    .thin{stroke:#777;stroke-width:1.3}
+    .h1{font:700 54px sans-serif;fill:#111}
+    .h2{font:700 32px sans-serif;fill:#111}
+    .h3{font:700 24px sans-serif;fill:#111}
+    .body{font:22px sans-serif;fill:#111}
+    .small{font:18px sans-serif;fill:#333}
+    .tiny{font:15px sans-serif;fill:#555}
+    .num{font:700 38px sans-serif;fill:#111}
+    .center{text-anchor:middle}
+  </style>
+</defs>
+<rect x="24" y="24" width="1032" height="4432" rx="4" class="frame"/>
+<text x="64" y="78" class="small">低保真黑白线框 v1 · 结构测试稿 · 非最终尺寸</text>
+<text x="1016" y="78" text-anchor="end" class="small">阅读方向：自上而下 ↓</text>
+
+<!-- 01 Entry -->
+<rect x="64" y="112" width="952" height="600" class="panel"/>
+<text x="96" y="158" class="small">模块 A · 主题入口 / 第一眼信息</text>
+<text x="96" y="238" class="h1">大家都怎么做土豆？</text>
+<text x="96" y="286" class="body">热门马铃薯菜谱偏好｜BBC Good Food 菜谱样本观察</text>
+<line x1="96" y1="316" x2="984" y2="316" class="rule"/>
+<rect x="96" y="348" width="888" height="132" class="sub"/>
+<text x="124" y="390" class="h3">核心发现位置（正式统计复核后填入）</text>
+<text x="124" y="430" class="body">用一个关键数值 + 一句解释建立阅读入口</text>
+<text x="124" y="462" class="small">此处不沿用含排除记录的旧快照比例；等待有效样本口径复算</text>
+<rect x="96" y="510" width="428" height="150" class="sub"/>
+<text x="120" y="550" class="h3">样本范围</text>
+<text x="120" y="590" class="body">121 条有效菜谱（待正式冻结复核）</text>
+<text x="120" y="626" class="small">单一平台 · 非概率样本</text>
+<rect x="544" y="510" width="440" height="150" class="sub"/>
+<text x="568" y="550" class="h3">先读懂两个指标</text>
+<text x="568" y="590" class="body">评分数量 ≠ 星级评分</text>
+<text x="568" y="626" class="small">评分数量不是浏览量、销量或制作次数</text>
+
+<!-- Reading path 1 -->
+<circle cx="1000" cy="746" r="32" class="frame"/>
+<text x="1000" y="758" class="h3 center">①</text>
+<text x="96" y="758" class="h3">第一层｜快速知道主题和核心发现</text>
+<line x1="96" y1="784" x2="984" y2="784" class="thin"/>
+
+<!-- 02 Ranking -->
+<rect x="64" y="820" width="952" height="790" class="panel"/>
+<text x="96" y="870" class="small">模块 B · 评分数量排名</text>
+<text x="96" y="922" class="h2">哪些土豆菜谱获得了更多评分？</text>
+<text x="96" y="962" class="small">建议：头部条目横向条形图；评分数量与星级评分分列标注</text>
+<rect x="96" y="1000" width="888" height="520" class="dash"/>
+<text x="540" y="1050" class="h3 center">头部菜谱排名图位置</text>
+<text x="540" y="1086" class="small center">以下条形仅为版面占位，不代表真实数值或排序</text>
+<g class="thin">
+<line x1="360" y1="1130" x2="360" y2="1450"/>
+<line x1="360" y1="1450" x2="930" y2="1450"/>
+</g>
+<g class="panel">
+<rect x="385" y="1150" width="400" height="34"/>
+<rect x="385" y="1210" width="330" height="34"/>
+<rect x="385" y="1270" width="275" height="34"/>
+<rect x="385" y="1330" width="230" height="34"/>
+<rect x="385" y="1390" width="185" height="34"/>
+</g>
+<g class="small">
+<text x="120" y="1176">菜谱 01</text><text x="120" y="1236">菜谱 02</text>
+<text x="120" y="1296">菜谱 03</text><text x="120" y="1356">菜谱 04</text>
+<text x="120" y="1416">菜谱 05</text>
+<text x="800" y="1176">评分数</text><text x="800" y="1236">评分数</text>
+<text x="800" y="1296">评分数</text><text x="800" y="1356">评分数</text>
+<text x="800" y="1416">评分数</text>
+</g>
+<text x="96" y="1560" class="small">注：条目名称、排名、评分数和星级评分须从有效样本正式排序表回填。</text>
+
+<!-- 03 Catalog -->
+<rect x="64" y="1640" width="952" height="850" class="panel"/>
+<text x="96" y="1690" class="small">模块 C · 编目主结构</text>
+<text x="96" y="1742" class="h2">土豆最后变成了哪些菜？</text>
+<text x="96" y="1782" class="small">以成品形态作为目录入口；数量与比例只在正式 L2 生成后填入</text>
+<rect x="96" y="1820" width="888" height="600" class="dash"/>
+<g class="panel">
+<rect x="124" y="1850" width="400" height="70"/><rect x="556" y="1850" width="400" height="70"/>
+<rect x="124" y="1940" width="400" height="70"/><rect x="556" y="1940" width="400" height="70"/>
+<rect x="124" y="2030" width="400" height="70"/><rect x="556" y="2030" width="400" height="70"/>
+<rect x="124" y="2120" width="400" height="70"/><rect x="556" y="2120" width="400" height="70"/>
+<rect x="124" y="2210" width="400" height="70"/><rect x="556" y="2210" width="400" height="70"/>
+<rect x="124" y="2300" width="400" height="70"/><rect x="556" y="2300" width="400" height="70"/>
+</g>
+<g class="body">
+<text x="148" y="1895">D01 汤羹</text><text x="580" y="1895">D02 完整肉鱼土豆主菜</text>
+<text x="148" y="1985">D03 派／塔／焗烤与复合烘焙</text><text x="580" y="1985">D04 整颗／块状土豆菜式</text>
+<text x="148" y="2075">D05 咖喱／炖煮</text><text x="580" y="2075">D06 成型薯饼／土豆蛋料理</text>
+<text x="148" y="2165">D07 土豆泥／泥状制品</text><text x="580" y="2165">D08 薯条／薯角／脆薯</text>
+<text x="148" y="2255">D09 沙拉</text><text x="580" y="2255">D10 面食／土豆面团主食</text>
+<text x="148" y="2345">D11 面包／发酵烘焙</text><text x="580" y="2345">D13 土豆片底 nachos／拼盘</text>
+</g>
+<text x="96" y="2458" class="small">每类后续可补：菜谱数、评分数量份额、代表菜谱；当前不显示任何类别数值。</text>
+
+<!-- Reading path 2 -->
+<circle cx="1000" cy="2530" r="32" class="frame"/>
+<text x="1000" y="2542" class="h3 center">②</text>
+<text x="96" y="2542" class="h3">第二层｜沿目录理解不同菜式，并比较数据</text>
+
+<!-- 04 Comparisons -->
+<rect x="64" y="2600" width="952" height="880" class="panel"/>
+<text x="96" y="2650" class="small">模块 D · 多指标比较</text>
+<text x="96" y="2702" class="h2">评分多，是否也意味着评分更高？</text>
+<rect x="96" y="2740" width="888" height="300" class="dash"/>
+<text x="540" y="2785" class="h3 center">评分数量 × 星级评分</text>
+<text x="540" y="2820" class="small center">散点图结构占位；正式有效样本数据复算后绘制</text>
+<line x1="190" y1="2970" x2="900" y2="2970" class="rule"/>
+<line x1="190" y1="2880" x2="190" y2="2970" class="rule"/>
+<text x="540" y="3012" class="small center">横轴：评分数量（条）｜纵轴：页面星级评分（0–5）</text>
+<rect x="96" y="3070" width="428" height="330" class="sub"/>
+<text x="120" y="3115" class="h3">制作时间比较</text>
+<text x="120" y="3155" class="small">点图／箱线图待分布检查后选型</text>
+<text x="120" y="3210" class="body">总用时（分钟）</text>
+<rect x="544" y="3070" width="440" height="330" class="sub"/>
+<text x="568" y="3115" class="h3">标签与烹饪方式</text>
+<text x="568" y="3155" class="small">多标签频数图，允许一菜谱多种方式</text>
+<text x="568" y="3210" class="body">饮食标签／烹饪方式</text>
+<text x="96" y="3440" class="small">此模块分别呈现数量、星级和时间，不合成为单一“热度分”。</text>
+
+<!-- 05 Index and methodology -->
+<rect x="64" y="3520" width="952" height="720" class="panel"/>
+<text x="96" y="3570" class="small">模块 E · 查阅索引 / 口径 / 溯源</text>
+<text x="96" y="3622" class="h2">想继续查：菜谱、分类和数据从哪里来？</text>
+<rect x="96" y="3660" width="420" height="250" class="sub"/>
+<text x="120" y="3705" class="h3">菜谱索引</text>
+<text x="120" y="3745" class="body">按 D 类分组列出菜谱名称</text>
+<text x="120" y="3785" class="small">详情字段：评分／评分数／总用时</text>
+<text x="120" y="3825" class="small">完整记录保留在配套 CSV</text>
+<rect x="536" y="3660" width="448" height="250" class="sub"/>
+<text x="560" y="3705" class="h3">统计口径与边界</text>
+<text x="560" y="3745" class="small">有效样本数、排除记录与日期</text>
+<text x="560" y="3785" class="small">评分数 ≠ 浏览量／销量／制作次数</text>
+<text x="560" y="3825" class="small">单一平台、非概率样本</text>
+<rect x="96" y="3940" width="888" height="230" class="sub"/>
+<text x="120" y="3985" class="h3">来源与作者信息</text>
+<text x="120" y="4025" class="body">BBC Good Food · Potato recipe ideas · 采集日期 2026-12-22</text>
+<text x="120" y="4065" class="small">来源链接／整理数据许可说明／作者署名位置</text>
+<text x="120" y="4115" class="small">原站照片与整段菜谱正文不在此处复制；使用自制图表与来源链接</text>
+<circle cx="1000" cy="4280" r="32" class="frame"/>
+<text x="1000" y="4292" class="h3 center">③</text>
+<text x="96" y="4292" class="h3">第三层｜查阅具体菜谱，理解统计边界并追溯来源</text>
+<text x="96" y="4380" class="tiny">本稿用于检验信息顺序与模块面积，不代表最终画幅、字号、图表数据或视觉风格。</text>
+</svg>
