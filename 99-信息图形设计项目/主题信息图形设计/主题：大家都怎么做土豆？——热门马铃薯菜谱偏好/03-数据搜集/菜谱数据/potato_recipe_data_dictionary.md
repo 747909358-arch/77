@@ -17,6 +17,8 @@
 | potato_category_boundary_audit.csv | L1复核辅助表 | 一条类别边界待核验菜谱 | 记录已赋初始类别但分类边界需核查的条目、原菜谱步骤和候选处理 |
 | potato_category_taxonomy_revision_proposal.md | 分类体系提案 | 候选类别及其编码规则 | 提出按最终成品形态设置主类别、另设烹饪方式辅助标签的讨论稿；未获人工确认前不用于L1/L2 |
 | potato_taxonomy_coverage_audit.csv | 分类审计 | 一条映射缺口或冲突记录 | 记录候选F01–F12映射的遗漏、重复与待裁决项；不改变L1/L2 |
+| potato_recipe_candidate_coding_review_122.csv | L1候选编码审查 | 一条菜谱 | 对122条L1逐条列出候选类别、候选依据、审查状态及旧编码信息；不作为正式重编码 |
+| potato_taxonomy_structural_review.md | 分类审计说明 | 一次分类结构审查 | 检查F01–F12判据的维度一致性、交叉边界和低频类处理建议 |
 | potato_recipe_ranking_L2.csv | L2 | 一条菜谱 | 按页面评分数量降序排名，覆盖122条L1记录；相同评分数使用竞赛排名（1,2,2,4） |
 | potato_taxonomy_coverage_audit.md | 分类审计说明 | 一次候选分类覆盖检查 | 对F01–F12候选映射与122条L1逐条对照，列出17条未覆盖记录与R112重复映射 |
 
@@ -93,3 +95,10 @@
 - 建议将F01的范围拆写为R108–R111、R113–R114，避免误纳R112；R112仅保留F08候选。
 - 以上是讨论稿映射的完整性审计，不代表类别体系已经批准，也不代表122条已完成新体系重编码。L1原字段与当前L2暂定统计保持不变。
 - 明细见 potato_taxonomy_coverage_audit.csv 与 potato_taxonomy_coverage_audit.md。
+
+
+## 全量候选编码审查补充（2026-12-23）
+- 已建立覆盖122条L1记录的候选编码审查表 `potato_recipe_candidate_coding_review_122.csv`。表中保留原类别与编码状态，并区分提案已有映射、基于旧类别推导的补充候选和专项待裁决项。
+- F01/F08重复映射已识别：R112 French fries 仅保留F08候选，F01范围修正为R108–R111、R113–R114。
+- 结构审查指出F02餐桌角色、F04烹饪方法与形态混用、F06内部形态混杂、F10面食/饺类边界，以及F11/F12低频问题。具体建议见 `potato_taxonomy_structural_review.md`。
+- 以上审查不等于人工终审；L1原类别与L2暂定统计保持不变。
