@@ -18,6 +18,8 @@
 | potato_category_taxonomy_revision_proposal.md | 分类体系提案 | 候选类别及其编码规则 | 提出按最终成品形态设置主类别、另设烹饪方式辅助标签的讨论稿；未获人工确认前不用于L1/L2 |
 | potato_taxonomy_coverage_audit.csv | 分类审计 | 一条映射缺口或冲突记录 | 记录候选F01–F12映射的遗漏、重复与待裁决项；不改变L1/L2 |
 | potato_recipe_candidate_coding_review_122.csv | L1候选编码审查 | 一条菜谱 | 对122条L1逐条列出候选类别、候选依据、审查状态及旧编码信息；不作为正式重编码 |
+| potato_dish_form_taxonomy_v1.md | 分类规则 | 一套分类规范 | 定义D01–D13成品形态主类别、判定优先级及辅助标签取证规则 |
+| potato_recipe_reclassification_register_v1.csv | L1候选重分类登记 | 一条菜谱 | 122条候选新类别、证据URL/摘要、已核验烹饪方法标签和餐桌角色标签；候选不等于终审 |
 | potato_taxonomy_structural_review.md | 分类审计说明 | 一次分类结构审查 | 检查F01–F12判据的维度一致性、交叉边界和低频类处理建议 |
 | potato_recipe_ranking_L2.csv | L2 | 一条菜谱 | 按页面评分数量降序排名，覆盖122条L1记录；相同评分数使用竞赛排名（1,2,2,4） |
 | potato_taxonomy_coverage_audit.md | 分类审计说明 | 一次候选分类覆盖检查 | 对F01–F12候选映射与122条L1逐条对照，列出17条未覆盖记录与R112重复映射 |
@@ -109,3 +111,11 @@
 - `potato_recipe_reclassification_register_v1.csv` 覆盖R001–R122共122条唯一记录。当前候选代码分布：D01 14、D02 16、D03 24、D04 25、D05 7、D06 13、D07 7、D08 5、D09 3、D10 3、D11 1、D12 2、D13 1；R068暂不分类。以上仅为候选登记分布，不是正式类别统计。
 - 候选登记状态：106条待逐条证据复核、9条页面证据已匹配但待人工复核、6条专项边界待复核、1条证据不足暂不分类。烹饪方式和餐桌角色尚未批量赋值，避免仅凭菜名猜测。
 - 原七类L1字段及原L2派生表未覆盖或改写；旧七类统计仅作为历史工作版本。新规则完成逐条复核后，才建立正式新L1编码字段并重算L2。
+
+
+## v1.0候选重分类登记的证据字段（2026-12-23）
+- `proposed_dish_form_code_v1` / `proposed_dish_form_category_v1`：按成品形态规则形成的候选主类别；R068留空，避免证据不足时强行分类。
+- `assignment_status`：区分待逐条证据复核、页面证据已匹配但待人工复核、专项边界待复核和证据不足暂不分类。
+- `evidence_url` / `evidence_summary` / `evidence_detail_status`：记录匹配页面、步骤摘要及证据状态。当前有25条记录补入了页面或步骤证据摘要；其中部分步骤核验记录的URL仍待补录，不能把25条都理解为URL齐全。
+- `verified_cooking_method_tags` / `verified_meal_role_tags`：只填写已有页面步骤或页面描述支持的标签；`not_verified`表示尚未核验，不等于没有该方法或角色。
+- 当前登记表仍是候选工作底稿，不可直接作为正式L2类别统计来源。
