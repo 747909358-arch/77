@@ -1,0 +1,123 @@
+rating_count_rank,recipe_id,recipe_name_original,rating_count,rating_out_of_5,total_time_minutes,dish_category_manual,category_coding_status,source_page
+1,R001,Leek & potato soup (Vichyssoise),528,4.8,45,汤羹,沿用既有编码-待抽样复核,1
+2,R002,"Creamy salmon, leek & potato sheet-pan bake",527,4.7,40,烤盘/肉鱼搭配主菜,沿用既有编码-待抽样复核,1
+3,R004,Dauphinoise potatoes,470,4.5,65,焗烤/派,沿用既有编码-待抽样复核,1
+4,R003,"Leek, bacon & potato soup",415,4.8,60,汤羹,沿用既有编码-待抽样复核,1
+5,R066,One-pot mushroom & potato curry,396,4.3,30,咖喱/炖煮,模型辅助初编码-待人工复核,4
+6,R006,Vegan shepherd's pie,142,4.1,110,焗烤/派,沿用既有编码-待抽样复核,1
+7,R007,"Cauliflower, egg & potato curry",134,4.6,60,咖喱/炖煮,沿用既有编码-待抽样复核,1
+8,R008,Potato & Savoy cabbage soup with bacon,132,4.5,20,汤羹,沿用既有编码-待抽样复核,1
+9,R009,Asparagus & new potato frittata,129,4.6,22,煎炒/薯饼/蛋料理,沿用既有编码-待抽样复核,1
+10,R010,Cauliflower & potato curry,123,4.1,55,咖喱/炖煮,沿用既有编码-待抽样复核,1
+11,R011,Curried chicken & new potato sheet-pan bake,118,4.3,60,烤盘/肉鱼搭配主菜,沿用既有编码-待抽样复核,1
+12,R012,Air fryer baked potatoes,103,4.3,52,烘烤/整颗/切花,沿用既有编码-待抽样复核,1
+13,R013,Minty pea & potato soup,93,4.2,30,汤羹,沿用既有编码-待抽样复核,1
+14,R014,Chicken piccata with garlicky greens & new potatoes,91,4.7,20,烤盘/肉鱼搭配主菜,沿用既有编码-待抽样复核,1
+15,R015,Salmon pesto sheet-pan dinner with baby roasted potatoes,74,4.7,50,烤盘/肉鱼搭配主菜,沿用既有编码-待抽样复核,1
+16,R018,Garlicky fondant potatoes,66,4.7,60,烘烤/整颗/切花,沿用既有编码-待抽样复核,1
+17,R017,Fondant potatoes,65,4.4,48,烘烤/整颗/切花,沿用既有编码-待抽样复核,1
+18,R016,Cheesy leek & potato pie,63,4.8,70,焗烤/派,沿用既有编码-待抽样复核,1
+19,R020,Chicken & new potato sheet-pan bake,58,4.3,90,烤盘/肉鱼搭配主菜,沿用既有编码-待抽样复核,1
+20,R021,Perfect mashed potatoes,55,4.6,25,土豆泥,沿用既有编码-待抽样复核,1
+21,R019,"Creamy smoked salmon, leek & potato soup",53,4.8,40,汤羹,沿用既有编码-待抽样复核,1
+21,R022,Garlic mashed potato bake,53,4.4,50,土豆泥,沿用既有编码-待抽样复核,1
+23,R024,Hasselback potatoes,47,4.5,75,烘烤/整颗/切花,沿用既有编码-待抽样复核,1
+24,R023,Baked potato with whipped feta & sumac,44,4.5,85,烘烤/整颗/切花,沿用既有编码-待抽样复核,1
+24,R025,"Cheese, onion & potato pie",44,4.0,130,焗烤/派,沿用既有编码-待抽样复核,2
+26,R026,Mom's leek & potato soup with mustard toasts,42,4.6,40,汤羹,沿用既有编码-待抽样复核,2
+27,R027,Potato rösti,41,4.4,30,煎炒/薯饼/蛋料理,沿用既有编码-待抽样复核,2
+28,R028,"Apple, cheese & potato pie",40,4.7,100,焗烤/派,沿用既有编码-待抽样复核,2
+29,R030,Beef pie with crisp potato crust,39,4.4,160,焗烤/派,沿用既有编码-待抽样复核,2
+30,R005,Mushroom & potato soup,33,4.2,45,汤羹,沿用既有编码-待抽样复核,1
+30,R107,Crispy hash browns,33,3.9,30,煎炒/薯饼/蛋料理,模型辅助初编码-待人工复核,3
+32,R029,Black pepper hasselback potatoes,31,4.7,105,烘烤/整颗/切花,沿用既有编码-待抽样复核,2
+32,R057,Smashed roasted new potatoes,31,4.7,70,烘烤/整颗/切花,模型辅助初编码-待人工复核,4
+32,R086,Curried aubergine & potato pie,31,3.7,80,焗烤/派,模型辅助初编码-待人工复核,5
+35,R076,Air-fryer potato wedges,30,4.8,50,烘烤/整颗/切花,模型辅助初编码-待人工复核,5
+36,R111,"Leek, kale & potato soup topped with shoestring fries",27,4.3,45,汤羹,模型辅助初编码-待人工复核,3
+37,R065,One-pan lamb with hasselback potatoes,25,4.9,150,烤盘/肉鱼搭配主菜,模型辅助初编码-待人工复核,4
+38,R046,Cheese and potato pie,24,4.0,75,焗烤/派,沿用既有编码-待抽样复核,2
+38,R052,Prawn chowder with mashed potato,24,4.4,35,汤羹,模型辅助初编码-待人工复核,4
+38,R103,Air fryer roast potatoes,24,4.55,70,烘烤/整颗/切花,模型辅助初编码-待人工复核,3
+41,R037,Spicy jerk potato & pineapple hash,21,4.2,50,煎炒/薯饼/蛋料理,沿用既有编码-待抽样复核,2
+41,R040,Cod with an orange & dill crumb and hasselback potato,21,4.2,40,烤盘/肉鱼搭配主菜,沿用既有编码-待抽样复核,2
+43,R041,"Domino potato, cod, shrimp & chorizo pie",20,4.6,115,焗烤/派,沿用既有编码-待抽样复核,2
+44,R047,Mustard mashed potatoes,18,4.4,50,土豆泥,沿用既有编码-待抽样复核,2
+44,R067,"Creamy cashew, tomato & potato curry with easy homemade naans",18,4.2,70,咖喱/炖煮,模型辅助初编码-待人工复核,4
+44,R117,"Honey mustard salmon, potato and long-stem broccoli traybake",18,4.65,45,烤盘/肉鱼搭配主菜,模型辅助初编码-待人工复核,3
+44,R119,Lemon & herb chicken traybake with butter beans & potato wedges,18,4.3,65,烤盘/肉鱼搭配主菜,模型辅助初编码-待人工复核,3
+48,R116,"Pollock, beetroot & potato traybake with lemony crème fraîche",17,4.35,55,烤盘/肉鱼搭配主菜,模型辅助初编码-待人工复核,3
+49,R036,Triple cheese & bacon dauphinoise,16,4.8,125,焗烤/派,沿用既有编码-待抽样复核,2
+49,R087,Chicken & broccoli potato-topped pie,16,4.7,120,焗烤/派,模型辅助初编码-待人工复核,5
+49,R100,Indian oven chips,16,4.45,65,烘烤/整颗/切花,模型辅助初编码-待人工复核,3
+52,R110,"Leek, fennel & potato soup with cashel blue cheese",15,5,55,汤羹,模型辅助初编码-待人工复核,3
+53,R031,Easy roasted potatoes,14,4.5,130,烘烤/整颗/切花,沿用既有编码-待抽样复核,2
+53,R043,Broccoli & potato croquettes,14,4.0,45,煎炒/薯饼/蛋料理,沿用既有编码-待抽样复核,2
+53,R044,Hasselback new potatoes with oregano,14,4.7,70,烘烤/整颗/切花,沿用既有编码-待抽样复核,2
+56,R109,"Chunky sweetcorn, haddock & potato soup",13,5,35,汤羹,模型辅助初编码-待人工复核,3
+57,R062,Hasselback potato gratin,12,4.9,100,焗烤/派,模型辅助初编码-待人工复核,4
+57,R085,"Chicken, ham, leek & roast potato pie",12,4.5,100,焗烤/派,模型辅助初编码-待人工复核,5
+57,R120,BBQ beans with mashed potato tops,12,3.6,45,焗烤/派,模型辅助初编码-待人工复核,3
+60,R032,Crispy smashed potatoes,11,4.9,90,烘烤/整颗/切花,沿用既有编码-待抽样复核,2
+60,R038,Domino dauphinoise,11,4.6,85,焗烤/派,沿用既有编码-待抽样复核,2
+60,R058,Smashed rosemary potatoes,11,4.9,55,烘烤/整颗/切花,模型辅助初编码-待人工复核,4
+60,R084,"Beef, red wine & potato pie",11,4.4,240,焗烤/派,模型辅助初编码-待人工复核,5
+60,R093,Potato scones,11,4.0,30,煎炒/薯饼/蛋料理,页面步骤已核验-待人工复核,5
+60,R101,"Gnocchi with parsley, butter & samphire",11,4.8,75,待复核,待人工判断-现有七类未覆盖,3
+60,R114,Peppered potato soup,11,3.75,35,汤羹,模型辅助初编码-待人工复核,3
+67,R034,Basic fondant potatoes,10,5.0,45,烘烤/整颗/切花,沿用既有编码-待抽样复核,2
+67,R035,Scalloped potatoes,10,4.8,130,焗烤/派,沿用既有编码-待抽样复核,2
+67,R060,Smashed new potato cheat's tart with asparagus & cheese,10,4.3,110,焗烤/派,模型辅助初编码-待人工复核,4
+67,R061,Roasted asparagus & smashed new potato salad,10,4.2,35,待复核,待人工判断-现有七类未覆盖,4
+67,R069,Golden new potato & pea curry,10,4.4,55,咖喱/炖煮,模型辅助初编码-待人工复核,4
+67,R113,Miso leek & potato soup with sesame cheese dunkers,10,4.4,45,汤羹,模型辅助初编码-待人工复核,3
+67,R118,"Trout, potato & olive traybake with parsley & lemon green sauce",10,4.5,50,烤盘/肉鱼搭配主菜,模型辅助初编码-待人工复核,3
+74,R039,Sausage & kale hash,9,5.0,30,煎炒/薯饼/蛋料理,沿用既有编码-待抽样复核,2
+74,R072,"Jersey Royal, wild garlic & watercress tart with pink pickled onions",9,4.2,130,焗烤/派,模型辅助初编码-待人工复核,5
+74,R074,Baby potatoes in sea salt with herb salsa,9,4.1,55,待复核,待人工判断-烹饪方式/主体待核实,5
+74,R077,Garlic chicken with herbed potatoes,9,4.4,120,烤盘/肉鱼搭配主菜,模型辅助初编码-待人工复核,5
+74,R089,One-pan roast chicken & potatoes,9,3.8,115,烤盘/肉鱼搭配主菜,模型辅助初编码-待人工复核,5
+74,R102,Rumbledethumps,9,4.8,80,焗烤/派,模型辅助初编码-待人工复核,3
+74,R104,Air fryer French fries,9,3.65,21,煎炒/薯饼/蛋料理,模型辅助初编码-待人工复核,3
+81,R050,Crackling potato cake,8,3.8,110,煎炒/薯饼/蛋料理,模型辅助初编码-待人工复核,4
+81,R071,Boulanger potatoes with bacon,8,4.4,135,焗烤/派,模型辅助初编码-待人工复核,5
+81,R079,Triple-cooked roast potatoes,8,3.9,130,烘烤/整颗/切花,模型辅助初编码-待人工复核,5
+84,R081,"Lemon, garlic & bay roasted potatoes",7,4.5,75,烘烤/整颗/切花,模型辅助初编码-待人工复核,5
+84,R091,One-pan paprika fish & potato stew,7,5.0,60,咖喱/炖煮,模型辅助初编码-待人工复核,5
+84,R105,Goat's cheese & bacon rosti,7,5,45,煎炒/薯饼/蛋料理,模型辅助初编码-待人工复核,3
+84,R112,French fries,7,4,30,煎炒/薯饼/蛋料理,模型辅助初编码-待人工复核,3
+88,R033,Umami roasted potatoes,6,4.5,90,烘烤/整颗/切花,沿用既有编码-待抽样复核,2
+88,R064,Potato scones with smoked salmon & soured cream,6,4.9,55,煎炒/薯饼/蛋料理,页面步骤已核验-待人工复核,4
+88,R068,Pierogi,6,4.7,125,待复核,待人工判断-现有七类未覆盖,4
+88,R088,Fish pie with potato crust,6,4.7,105,焗烤/派,模型辅助初编码-待人工复核,5
+92,R042,Lighter fennel & potato gratin,5,4.6,110,焗烤/派,沿用既有编码-待抽样复核,2
+92,R045,Garlic roasted potatoes,5,5.0,110,烘烤/整颗/切花,沿用既有编码-待抽样复核,2
+92,R048,Garlic mashed potatoes,5,4.8,40,土豆泥,模型辅助初编码-待人工复核,4
+92,R063,Brunch rosti,5,5.0,35,煎炒/薯饼/蛋料理,模型辅助初编码-待人工复核,4
+92,R073,Cepelinai (meat & potato dumplings),5,4.2,100,待复核,待人工判断-现有七类未覆盖,5
+92,R080,Garlic roast lamb with hotpot potatoes,5,4.2,160,烤盘/肉鱼搭配主菜,模型辅助初编码-待人工复核,5
+92,R094,Potato skin tacos,5,3.8,30,烘烤/整颗/切花,页面步骤已核验-待人工复核,5
+92,R106,"Leek, parsnip and carrot frying pan rosti",5,4.8,20,煎炒/薯饼/蛋料理,模型辅助初编码-待人工复核,3
+92,R121,Hasselback roast potatoes,5,4.8,85,烘烤/整颗/切花,模型辅助初编码-待人工复核,3
+101,R049,"Crispy smashed new potatoes with asparagus, jammy eggs & pickled radish",4,4.8,75,烘烤/整颗/切花,模型辅助初编码-待人工复核,4
+101,R051,Watercress mashed potato,4,4.0,30,土豆泥,模型辅助初编码-待人工复核,4
+101,R054,"Smashed potato, dill, feta & pickled red onion salad",4,5.0,55,待复核,待人工判断-现有七类未覆盖,4
+101,R082,Hot paprika potatoes with garlic mayo,4,4.8,40,烘烤/整颗/切花,页面步骤已核验-待人工复核,5
+101,R090,Hash browns with gruyère & pancetta,4,4.3,70,煎炒/薯饼/蛋料理,模型辅助初编码-待人工复核,5
+101,R092,"One-pot green bean, potato & pesto pasta",4,4.0,30,待复核,待人工判断-现有七类未覆盖,5
+101,R095,Red & white potato salad with pickled onions,4,3.5,35,待复核,待人工判断-现有七类未覆盖,6
+101,R096,New potato & rosemary focaccia,4,4.0,90,待复核,待人工判断-现有七类未覆盖,6
+101,R097,"Asparagus with peas, mint & Jersey Royals in wild garlic butter",4,4.3,40,待复核,待人工判断-烹饪方式/主体待核实,6
+101,R108,Potato soup,4,4.25,105,汤羹,模型辅助初编码-待人工复核,3
+101,R122,Black bean potato nachos,4,4.5,45,待复核,待人工判断-现有七类未覆盖,3
+112,R056,Cheat's real chips,3,4.0,40,煎炒/薯饼/蛋料理,模型辅助初编码-待人工复核,4
+112,R083,"Golden roasted potatoes, parsnips & garlic",3,5.0,75,烘烤/整颗/切花,模型辅助初编码-待人工复核,5
+112,R115,"Artichoke, garlic & potato mash",3,4.65,30,土豆泥,模型辅助初编码-待人工复核,3
+115,R053,Rosemary & thyme smashed potatoes,2,5.0,40,烘烤/整颗/切花,模型辅助初编码-待人工复核,4
+115,R070,Caramelised new potato & coconut curry,2,4.5,55,咖喱/炖煮,模型辅助初编码-待人工复核,4
+115,R078,Chilli potato stack with squash & garlic butter sauce,2,5.0,105,烘烤/整颗/切花,模型辅助初编码-待人工复核,5
+115,R098,"Cheese, leek & potato pide",2,4.0,150,焗烤/派,页面步骤已核验-待人工复核,6
+115,R099,Air fryer garlic & oregano lamb leg with crispy new potatoes,2,4.0,75,烤盘/肉鱼搭配主菜,模型辅助初编码-待人工复核,6
+120,R055,Smashed roast new potatoes with smoked mackerel pate,1,5.0,90,烘烤/整颗/切花,模型辅助初编码-待人工复核,4
+120,R059,Tapenade skordalia,1,5.0,30,土豆泥,模型辅助初编码-待人工复核,4
+120,R075,Greek-style roast lamb & new potatoes with tomato & olive sauce,1,5.0,130,烤盘/肉鱼搭配主菜,模型辅助初编码-待人工复核,5
