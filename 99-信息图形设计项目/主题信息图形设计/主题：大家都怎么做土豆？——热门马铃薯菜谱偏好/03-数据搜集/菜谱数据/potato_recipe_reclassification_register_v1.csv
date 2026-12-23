@@ -1,0 +1,123 @@
+recipe_id,recipe_name_original,current_L1_category,proposed_dish_form_code_v1,proposed_dish_form_category_v1,assignment_status,candidate_basis,evidence_status,decision_note
+R001,Leek & potato soup (Vichyssoise),汤羹,D01,汤羹,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R002,"Creamy salmon, leek & potato sheet-pan bake",烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R003,"Leek, bacon & potato soup",汤羹,D01,汤羹,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R004,Dauphinoise potatoes,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R005,Mushroom & potato soup,汤羹,D01,汤羹,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R006,Vegan shepherd's pie,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R007,"Cauliflower, egg & potato curry",咖喱/炖煮,D05,咖喱／炖煮,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R008,Potato & Savoy cabbage soup with bacon,汤羹,D01,汤羹,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R009,Asparagus & new potato frittata,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R010,Cauliflower & potato curry,咖喱/炖煮,D05,咖喱／炖煮,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R011,Curried chicken & new potato sheet-pan bake,烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R012,Air fryer baked potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R013,Minty pea & potato soup,汤羹,D01,汤羹,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R014,Chicken piccata with garlicky greens & new potatoes,烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R015,Salmon pesto sheet-pan dinner with baby roasted potatoes,烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R016,Cheesy leek & potato pie,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R017,Fondant potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R018,Garlicky fondant potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R019,"Creamy smoked salmon, leek & potato soup",汤羹,D01,汤羹,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R020,Chicken & new potato sheet-pan bake,烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R021,Perfect mashed potatoes,土豆泥,D07,土豆泥／泥状土豆制品,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R022,Garlic mashed potato bake,土豆泥,D07,土豆泥／泥状土豆制品,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R023,Baked potato with whipped feta & sumac,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R024,Hasselback potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R025,"Cheese, onion & potato pie",焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R026,Mom's leek & potato soup with mustard toasts,汤羹,D01,汤羹,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R027,Potato rösti,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R028,"Apple, cheese & potato pie",焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R029,Black pepper hasselback potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R030,Beef pie with crisp potato crust,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R031,Easy roasted potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R032,Crispy smashed potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R033,Umami roasted potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R034,Basic fondant potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R035,Scalloped potatoes,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R036,Triple cheese & bacon dauphinoise,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R037,Spicy jerk potato & pineapple hash,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R038,Domino dauphinoise,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R039,Sausage & kale hash,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R040,Cod with an orange & dill crumb and hasselback potato,烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R041,"Domino potato, cod, shrimp & chorizo pie",焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R042,Lighter fennel & potato gratin,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R043,Broccoli & potato croquettes,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R044,Hasselback new potatoes with oregano,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R045,Garlic roasted potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R046,Cheese and potato pie,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。
+R047,Mustard mashed potatoes,土豆泥,D07,土豆泥／泥状土豆制品,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。
+R048,Garlic mashed potatoes,土豆泥,D07,土豆泥／泥状土豆制品,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,以 mashed potatoes 为主体。
+R049,"Crispy smashed new potatoes with asparagus, jammy eggs & pickled radish",烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,smashed new potatoes 为主体，配芦笋、鸡蛋和腌萝卜。
+R050,Crackling potato cake,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,potato cake 属薯饼/土豆饼形态。
+R051,Watercress mashed potato,土豆泥,D07,土豆泥／泥状土豆制品,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,标题主体为 mashed potato。
+R052,Prawn chowder with mashed potato,汤羹,D01,汤羹,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,chowder 为浓汤。
+R053,Rosemary & thyme smashed potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,smashed potatoes 为主体，香草调味。
+R054,"Smashed potato, dill, feta & pickled red onion salad",待复核,D09,沙拉,页面证据已匹配-待人工复核,专项边界/证据待裁决,页面证据已匹配（见potato_recipe_coding_review.csv）,最终成品为温/冷土豆沙拉；沙拉形态优先于其中的烤制或水煮步骤。
+R055,Smashed roast new potatoes with smoked mackerel pate,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,烤制并压碎的新土豆为主体，鲭鱼酱为搭配。
+R056,Cheat's real chips,煎炒/薯饼/蛋料理,D08,薯条／薯角／脆薯制品,专项边界待复核,专项边界/证据待裁决,候选映射-待逐条核验,成品为chips/fries/wedges脆薯制品；不因深炸、空气炸或烤箱制作而拆分类别。
+R057,Smashed roasted new potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,smashed roasted potatoes。
+R058,Smashed rosemary potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,smashed rosemary potatoes，按土豆主体形态暂归烘烤类。
+R059,Tapenade skordalia,土豆泥,D07,土豆泥／泥状土豆制品,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,以土豆泥为基础的skordalia泥状蘸酱，按最终泥状形态暂列；需逐条复核。
+R060,Smashed new potato cheat's tart with asparagus & cheese,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,tart 为烘焙派/塔类。
+R061,Roasted asparagus & smashed new potato salad,待复核,D09,沙拉,页面证据已匹配-待人工复核,专项边界/证据待裁决,页面证据已匹配（见potato_recipe_coding_review.csv）,最终成品为温/冷土豆沙拉；沙拉形态优先于其中的烤制或水煮步骤。
+R062,Hasselback potato gratin,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,gratin 为焗烤类。
+R063,Brunch rosti,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,rosti 为薯饼。
+R064,Potato scones with smoked salmon & soured cream,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,页面步骤明确平底锅煎制，成品为土豆scone饼状食品。
+R065,One-pan lamb with hasselback potatoes,烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,羊肉与 hasselback potatoes 组成主菜。
+R066,One-pot mushroom & potato curry,咖喱/炖煮,D05,咖喱／炖煮,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,标题为 mushroom & potato curry。
+R067,"Creamy cashew, tomato & potato curry with easy homemade naans",咖喱/炖煮,D05,咖喱／炖煮,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,标题为 tomato & potato curry。
+R068,Pierogi,待复核,,未分类,证据不足-暂不分类,专项边界/证据待裁决,未匹配原始页面,未找到与L1评分4.7、6条评分匹配的原始菜谱页面，不以同名或近似菜谱替代。
+R069,Golden new potato & pea curry,咖喱/炖煮,D05,咖喱／炖煮,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,标题为 potato & pea curry。
+R070,Caramelised new potato & coconut curry,咖喱/炖煮,D05,咖喱／炖煮,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,标题为 potato & coconut curry。
+R071,Boulanger potatoes with bacon,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,复合烘焙/焗烤土豆菜式，按成品结构而非单纯烤制步骤归类。
+R072,"Jersey Royal, wild garlic & watercress tart with pink pickled onions",焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,tart 为烘焙派/塔类。
+R073,Cepelinai (meat & potato dumplings),待复核,D10,面食／土豆面团主食／饺类,页面证据已匹配-待人工复核,专项边界/证据待裁决,页面证据已匹配（见potato_recipe_coding_review.csv）,最终成品分别为土豆包馅团、意面和土豆gnocchi；归入面食/面团主食大类，后续用子标签区分。
+R074,Baby potatoes in sea salt with herb salsa,待复核,D12,煮制土豆配菜,页面证据已匹配-待人工复核,专项边界/证据待裁决,页面证据已匹配（见potato_recipe_coding_review.csv）,以水煮/盐煮土豆为主体的蔬菜配菜；烹饪方式和配菜角色另行记录。
+R075,Greek-style roast lamb & new potatoes with tomato & olive sauce,烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,烤羊肉与新土豆组成主菜。
+R076,Air-fryer potato wedges,烘烤/整颗/切花,D08,薯条／薯角／脆薯制品,专项边界待复核,专项边界/证据待裁决,候选映射-待逐条核验,成品为chips/fries/wedges脆薯制品；不因深炸、空气炸或烤箱制作而拆分类别。
+R077,Garlic chicken with herbed potatoes,烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,鸡肉与香草土豆组成主菜。
+R078,Chilli potato stack with squash & garlic butter sauce,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,potato stack 为叠层土豆造型，暂归烘烤类。
+R079,Triple-cooked roast potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,triple-cooked roast potatoes。
+R080,Garlic roast lamb with hotpot potatoes,烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,烤羊肉与 hotpot potatoes 共同构成主菜。
+R081,"Lemon, garlic & bay roasted potatoes",烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,标题明确 roasted potatoes。
+R082,Hot paprika potatoes with garlic mayo,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,成品为整块土豆菜式；先煮后烤的复合步骤记录在方法标签，不改变主类别。
+R083,"Golden roasted potatoes, parsnips & garlic",烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,标题明确 golden roasted potatoes。
+R084,"Beef, red wine & potato pie",焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,beef & potato pie。
+R085,"Chicken, ham, leek & roast potato pie",焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,chicken & potato pie。
+R086,Curried aubergine & potato pie,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,标题主体为 potato pie；馅料带咖喱风味不改变派类主形态。
+R087,Chicken & broccoli potato-topped pie,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,potato-topped pie。
+R088,Fish pie with potato crust,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,fish pie with potato crust。
+R089,One-pan roast chicken & potatoes,烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,one-pan roast chicken & potatoes。
+R090,Hash browns with gruyère & pancetta,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,hash browns 为薯饼。
+R091,One-pan paprika fish & potato stew,咖喱/炖煮,D05,咖喱／炖煮,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,标题明确 fish & potato stew。
+R092,"One-pot green bean, potato & pesto pasta",待复核,D10,面食／土豆面团主食／饺类,页面证据已匹配-待人工复核,专项边界/证据待裁决,页面证据已匹配（见potato_recipe_coding_review.csv）,最终成品分别为土豆包馅团、意面和土豆gnocchi；归入面食/面团主食大类，后续用子标签区分。
+R093,Potato scones,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,页面步骤明确平底锅煎制，成品为土豆scone饼状食品。
+R094,Potato skin tacos,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,土豆皮作为可识别的块状/外壳土豆主体，虽有烤制步骤且填馅，暂归整块土豆菜式；复核时检查是否更接近分享拼盘。
+R095,Red & white potato salad with pickled onions,待复核,D09,沙拉,页面证据已匹配-待人工复核,专项边界/证据待裁决,页面证据已匹配（见potato_recipe_coding_review.csv）,最终成品为温/冷土豆沙拉；沙拉形态优先于其中的烤制或水煮步骤。
+R096,New potato & rosemary focaccia,待复核,D11,面包／发酵烘焙,页面证据已匹配-待人工复核,专项边界/证据待裁决,页面证据已匹配（见potato_recipe_coding_review.csv）,最终成品为佛卡夏面包，土豆作为面包配料。
+R097,"Asparagus with peas, mint & Jersey Royals in wild garlic butter",待复核,D12,煮制土豆配菜,页面证据已匹配-待人工复核,专项边界/证据待裁决,页面证据已匹配（见potato_recipe_coding_review.csv）,以水煮/盐煮土豆为主体的蔬菜配菜；烹饪方式和配菜角色另行记录。
+R098,"Cheese, leek & potato pide",焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,BBC页面将pide描述为船形tart，按最终派/塔形态归类。
+R099,Air fryer garlic & oregano lamb leg with crispy new potatoes,烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,羊腿与脆皮新土豆组成主菜。
+R100,Indian oven chips,烘烤/整颗/切花,D08,薯条／薯角／脆薯制品,专项边界待复核,专项边界/证据待裁决,候选映射-待逐条核验,成品为chips/fries/wedges脆薯制品；不因深炸、空气炸或烤箱制作而拆分类别。
+R101,"Gnocchi with parsley, butter & samphire",待复核,D10,面食／土豆面团主食／饺类,页面证据已匹配-待人工复核,专项边界/证据待裁决,页面证据已匹配（见potato_recipe_coding_review.csv）,最终成品分别为土豆包馅团、意面和土豆gnocchi；归入面食/面团主食大类，后续用子标签区分。
+R102,Rumbledethumps,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,复合烘焙/焗烤土豆菜式，按成品结构而非单纯烤制步骤归类。
+R103,Air fryer roast potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,air fryer roast potatoes。
+R104,Air fryer French fries,煎炒/薯饼/蛋料理,D08,薯条／薯角／脆薯制品,专项边界待复核,专项边界/证据待裁决,候选映射-待逐条核验,成品为chips/fries/wedges脆薯制品；不因深炸、空气炸或烤箱制作而拆分类别。
+R105,Goat's cheese & bacon rosti,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,rosti 为薯饼。
+R106,"Leek, parsnip and carrot frying pan rosti",煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,frying pan rosti 为薯饼。
+R107,Crispy hash browns,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,hash browns 为薯饼。
+R108,Potato soup,汤羹,D01,汤羹,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,potato soup。
+R109,"Chunky sweetcorn, haddock & potato soup",汤羹,D01,汤羹,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,sweetcorn、haddock & potato soup。
+R110,"Leek, fennel & potato soup with cashel blue cheese",汤羹,D01,汤羹,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,leek、fennel & potato soup。
+R111,"Leek, kale & potato soup topped with shoestring fries",汤羹,D01,汤羹,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,leek、kale & potato soup。
+R112,French fries,煎炒/薯饼/蛋料理,D08,薯条／薯角／脆薯制品,专项边界待复核,专项边界/证据待裁决,候选映射-待逐条核验,成品为chips/fries/wedges脆薯制品；不因深炸、空气炸或烤箱制作而拆分类别。
+R113,Miso leek & potato soup with sesame cheese dunkers,汤羹,D01,汤羹,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,leek & potato soup。
+R114,Peppered potato soup,汤羹,D01,汤羹,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,peppered potato soup。
+R115,"Artichoke, garlic & potato mash",土豆泥,D07,土豆泥／泥状土豆制品,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,标题主体为 potato mash。
+R116,"Pollock, beetroot & potato traybake with lemony crème fraîche",烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,pollock、beetroot & potato traybake。
+R117,"Honey mustard salmon, potato and long-stem broccoli traybake",烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,salmon、potato & broccoli traybake。
+R118,"Trout, potato & olive traybake with parsley & lemon green sauce",烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,trout、potato & olive traybake。
+R119,Lemon & herb chicken traybake with butter beans & potato wedges,烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,chicken、beans & potato traybake。
+R120,BBQ beans with mashed potato tops,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,mashed potato tops 为焗烤派类结构，类似 shepherd's pie。
+R121,Hasselback roast potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,Hasselback roast potatoes。
+R122,Black bean potato nachos,待复核,D13,土豆片底的nachos／分享拼盘,专项边界待复核,专项边界/证据待裁决,页面证据已匹配（见potato_recipe_coding_review.csv）,页面证据显示烤制土豆薄片叠加黑豆和芝士，最终以nachos分享拼盘呈现；按最终成品而非底层土豆片形态暂列D13。
