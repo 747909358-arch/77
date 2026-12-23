@@ -97,8 +97,10 @@ D12已撤销并并入D04，当前有效类别为D01–D11与D13，共12类。以
 - `evidence_status`：页面证据匹配、评分差异或边界问题。
 - `decision_note`：候选判断及后续复核说明。
 - `evidence_url` / `evidence_summary`：原菜谱页面与步骤证据。
-- `verified_cooking_method_tags`：页面步骤明确支持的烹饪方式多标签。
-- `verified_meal_role_tags`：页面明确支持的餐桌角色多标签。
+- `verified_cooking_method_tags`：页面步骤明确支持的烹饪方式多标签；受控值包括boiling、roasting、deep_frying、air_frying、pan_frying、baking、stewing、mashing、grilling、steaming、microwaving、poaching、fermenting、mixed、unknown。
+- `verified_meal_role_tags`：页面明确支持的餐桌角色多标签；受控值为main、side、snack_share、sauce_dip、unknown。
+- `verified_meal_occasion_tags`：页面明确说明的用餐场景多标签，如brunch；不混入餐桌角色。
+- `verified_product_subtype_tags`：页面明确说明的成品子类多标签，如bread；不混入餐桌角色。
 - `evidence_detail_status`：页面核验与评分快照补充说明。
 
 ## 7. L2计算口径（冻结后使用）
@@ -142,3 +144,11 @@ D01–D13是菜谱最终成品形态分类代码，与信息组织逻辑和表�
 - verified_meal_role_tags中出现brunch、bread、snack、dip等值，而v1.0受控值为main、side、snack_share、sauce_dip、unknown；另有6条使用not_verified。这些字段需要统一值域，并区分餐桌角色与用餐场景/成品子类。
 - 上述辅助标签口径问题不影响121条主类别人工终审结果，但在最终编码表冻结前应完成规则说明与字段规范化。
 - 当前尚未发现单独保存的冻结版121条最终编码表；potato_recipe_reclassification_register_v1.csv仍是含候选字段命名的过程登记表。阶段04冻结时应另存版本化最终编码表，不覆盖L1和过程登记。
+
+
+## 11. 辅助标签规范化更新（2026-12-23）
+- 分类登记表共122条，新增用餐场景与成品子类字段。
+- 6条brunch迁入verified_meal_occasion_tags（含排除记录R106）；1条bread迁入verified_product_subtype_tags（R096）。
+- 1条snack统一为snack_share（R112）；1条dip统一为sauce_dip（R059）；6条not_verified统一为unknown（R001、R003、R007、R008、R012、R013）。
+- 烹饪方式poaching（2条）与fermenting（2条）纳入受控值。
+- 以上修改只涉及辅助标签字段，不改变D类裁决、L1或样本范围。
