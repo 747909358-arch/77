@@ -1,0 +1,48 @@
+recipe_id,recipe_name_original,dish_category_manual,rating_out_of_5,rating_count,total_time_minutes,difficulty_original,source_page,source_site,collection_name,collection_total_listed
+R001,"Leek & potato soup (Vichyssoise)",汤羹,4.8,528,45,Easy,1,BBC Good Food,Potato recipe ideas,125
+R002,"Creamy salmon, leek & potato sheet-pan bake",烤盘/肉鱼搭配主菜,4.7,527,40,Easy,1,BBC Good Food,Potato recipe ideas,125
+R003,"Leek, bacon & potato soup",汤羹,4.8,415,60,Easy,1,BBC Good Food,Potato recipe ideas,125
+R004,"Dauphinoise potatoes",焗烤/派,4.5,470,65,Easy,1,BBC Good Food,Potato recipe ideas,125
+R005,"Mushroom & potato soup",汤羹,4.2,33,45,Easy,1,BBC Good Food,Potato recipe ideas,125
+R006,"Vegan shepherd's pie",焗烤/派,4.1,142,110,Easy,1,BBC Good Food,Potato recipe ideas,125
+R007,"Cauliflower, egg & potato curry",咖喱/炖煮,4.6,134,60,Easy,1,BBC Good Food,Potato recipe ideas,125
+R008,"Potato & Savoy cabbage soup with bacon",汤羹,4.5,132,20,Easy,1,BBC Good Food,Potato recipe ideas,125
+R009,"Asparagus & new potato frittata",煎炒/薯饼/蛋料理,4.6,129,22,Easy,1,BBC Good Food,Potato recipe ideas,125
+R010,"Cauliflower & potato curry",咖喱/炖煮,4.1,123,55,Easy,1,BBC Good Food,Potato recipe ideas,125
+R011,"Curried chicken & new potato sheet-pan bake",烤盘/肉鱼搭配主菜,4.3,118,60,Easy,1,BBC Good Food,Potato recipe ideas,125
+R012,"Air fryer baked potatoes",烘烤/整颗/切花,4.3,103,52,Easy,1,BBC Good Food,Potato recipe ideas,125
+R013,"Minty pea & potato soup",汤羹,4.2,93,30,Easy,1,BBC Good Food,Potato recipe ideas,125
+R014,"Chicken piccata with garlicky greens & new potatoes",烤盘/肉鱼搭配主菜,4.7,91,20,Easy,1,BBC Good Food,Potato recipe ideas,125
+R015,"Salmon pesto sheet-pan dinner with baby roasted potatoes",烤盘/肉鱼搭配主菜,4.7,74,50,Easy,1,BBC Good Food,Potato recipe ideas,125
+R016,"Cheesy leek & potato pie",焗烤/派,4.8,63,70,Easy,1,BBC Good Food,Potato recipe ideas,125
+R017,"Fondant potatoes",烘烤/整颗/切花,4.4,65,48,Easy,1,BBC Good Food,Potato recipe ideas,125
+R018,"Garlicky fondant potatoes",烘烤/整颗/切花,4.7,66,60,Easy,1,BBC Good Food,Potato recipe ideas,125
+R019,"Creamy smoked salmon, leek & potato soup",汤羹,4.8,53,40,Easy,1,BBC Good Food,Potato recipe ideas,125
+R020,"Chicken & new potato sheet-pan bake",烤盘/肉鱼搭配主菜,4.3,58,90,Easy,1,BBC Good Food,Potato recipe ideas,125
+R021,"Perfect mashed potatoes",土豆泥,4.6,55,25,Easy,1,BBC Good Food,Potato recipe ideas,125
+R022,"Garlic mashed potato bake",土豆泥,4.4,53,50,Easy,1,BBC Good Food,Potato recipe ideas,125
+R023,"Baked potato with whipped feta & sumac",烘烤/整颗/切花,4.5,44,85,Easy,1,BBC Good Food,Potato recipe ideas,125
+R024,"Hasselback potatoes",烘烤/整颗/切花,4.5,47,75,Easy,1,BBC Good Food,Potato recipe ideas,125
+R025,"Cheese, onion & potato pie",焗烤/派,4.0,44,130,Easy,2,BBC Good Food,Potato recipe ideas,125
+R026,"Mom's leek & potato soup with mustard toasts",汤羹,4.6,42,40,Easy,2,BBC Good Food,Potato recipe ideas,125
+R027,"Potato rösti",煎炒/薯饼/蛋料理,4.4,41,30,Easy,2,BBC Good Food,Potato recipe ideas,125
+R028,"Apple, cheese & potato pie",焗烤/派,4.7,40,100,More effort,2,BBC Good Food,Potato recipe ideas,125
+R029,"Black pepper hasselback potatoes",烘烤/整颗/切花,4.7,31,105,Easy,2,BBC Good Food,Potato recipe ideas,125
+R030,"Beef pie with crisp potato crust",焗烤/派,4.4,39,160,Easy,2,BBC Good Food,Potato recipe ideas,125
+R031,"Easy roasted potatoes",烘烤/整颗/切花,4.5,14,130,Easy,2,BBC Good Food,Potato recipe ideas,125
+R032,"Crispy smashed potatoes",烘烤/整颗/切花,4.9,11,90,Easy,2,BBC Good Food,Potato recipe ideas,125
+R033,"Umami roasted potatoes",烘烤/整颗/切花,4.5,6,90,Easy,2,BBC Good Food,Potato recipe ideas,125
+R034,"Basic fondant potatoes",烘烤/整颗/切花,5.0,10,45,Easy,2,BBC Good Food,Potato recipe ideas,125
+R035,"Scalloped potatoes",焗烤/派,4.8,10,130,Easy,2,BBC Good Food,Potato recipe ideas,125
+R036,"Triple cheese & bacon dauphinoise",焗烤/派,4.8,16,125,Easy,2,BBC Good Food,Potato recipe ideas,125
+R037,"Spicy jerk potato & pineapple hash",煎炒/薯饼/蛋料理,4.2,21,50,Easy,2,BBC Good Food,Potato recipe ideas,125
+R038,"Domino dauphinoise",焗烤/派,4.6,11,85,Easy,2,BBC Good Food,Potato recipe ideas,125
+R039,"Sausage & kale hash",煎炒/薯饼/蛋料理,5.0,9,30,Easy,2,BBC Good Food,Potato recipe ideas,125
+R040,"Cod with an orange & dill crumb and hasselback potato",烤盘/肉鱼搭配主菜,4.2,21,40,Easy,2,BBC Good Food,Potato recipe ideas,125
+R041,"Domino potato, cod, shrimp & chorizo pie",焗烤/派,4.6,20,115,More effort,2,BBC Good Food,Potato recipe ideas,125
+R042,"Lighter fennel & potato gratin",焗烤/派,4.6,5,110,Easy,2,BBC Good Food,Potato recipe ideas,125
+R043,"Broccoli & potato croquettes",煎炒/薯饼/蛋料理,4.0,14,45,Easy,2,BBC Good Food,Potato recipe ideas,125
+R044,"Hasselback new potatoes with oregano",烘烤/整颗/切花,4.7,14,70,Easy,2,BBC Good Food,Potato recipe ideas,125
+R045,"Garlic roasted potatoes",烘烤/整颗/切花,5.0,5,110,Easy,2,BBC Good Food,Potato recipe ideas,125
+R046,"Cheese and potato pie",焗烤/派,4.0,24,75,More effort,2,BBC Good Food,Potato recipe ideas,125
+R047,"Mustard mashed potatoes",土豆泥,4.4,18,50,Easy,2,BBC Good Food,Potato recipe ideas,125
