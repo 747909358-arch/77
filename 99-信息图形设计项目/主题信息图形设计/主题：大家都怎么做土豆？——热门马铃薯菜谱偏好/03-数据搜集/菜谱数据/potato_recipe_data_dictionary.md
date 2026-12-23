@@ -1,8 +1,8 @@
 # 菜谱数据字典与血缘｜BBC Good Food 试采样
 
 ## 数据范围与状态
-- 来源：BBC Good Food「Potato recipe ideas」合集第1、2、4、5、6页（第3页尚未获得）。
-- 页面显示合集总量125条；当前已录入第1、2、4、5、6页共99条有可评分字段的菜谱；第3页（第49–72条）仍缺失。新录入的52条菜谱先保留“待人工编码”类别，完成分类复核前不纳入现有L2类别统计。
+- 来源：BBC Good Food「Potato recipe ideas」合集第1、2、3、4、5、6页。
+- 页面显示合集总量125条；当前已录入第1、2、3、4、5、6页共122条有可评分字段的菜谱；第3页页面标示第49–71条，共23条；第72条未出现在该页结果中，未补造。新录入的52条菜谱先保留“待人工编码”类别，完成分类复核前不纳入现有L2类别统计。
 - 另有1条“How to roast potatoes”教学内容未作为菜谱记录，因为列表未显示可用评分字段。
 - 当前表是网页列表的人工转录与结构化整理，属于L1，不是网站后台L0数据。
 - 采集日期需在正式提交前由执行者记录；不可用仓库修改日期替代网页采集日期。
@@ -12,30 +12,31 @@
 |---|---|---|---|
 | potato_recipes_L1_base.csv | L1 | 一条菜谱 | 11个原子字段 |
 | potato_recipe_tags_L1.csv | L1 | 一条菜谱与一个饮食标签的关系 | 一菜谱可对应多行 |
-| potato_preference_L2_derived.csv | L2 | 一个人工菜式类别 | 从已完成类别编码的L1菜谱记录计算（当前L2仍基于原47条） |
+| potato_preference_L2_derived.csv | L2 | 一个人工菜式类别 | 从已完成类别编码的L1菜谱记录计算（当前L2仍基于原47条已编码记录） |
 
 ## L0–L3 数据血缘
 | dataset_id | data_level | source_dataset_id | record_grain | transformation | evidence_status | source_reference |
 |---|---|---|---|---|---|---|
 | POTATO-BBC-L1-001 | L1 | BBC Good Food 合集第1页 | 一行一条可评分菜谱 | 转录名称、评分、评分数、总用时、难度；类别人工编码 | 页面字段直接转录+人工编码 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes |
 | POTATO-BBC-L1-002 | L1 | BBC Good Food 合集第2页 | 一行一条可评分菜谱 | 同上 | 页面字段直接转录+人工编码 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes?page=2 |
+| POTATO-BBC-L1-003 | L1 | BBC Good Food 合集第3页 | 一行一条有评分菜谱（23条） | 转录名称、评分、评分数、总用时、难度和饮食标签；类别暂待人工编码 | 用户保存HTML页面字段直接转录 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes?page=3 |
 | POTATO-BBC-L1-004 | L1 | BBC Good Food 合集第4页 | 一行一条有评分菜谱（23条） | 转录名称、评分、评分数、总用时、难度；类别暂待人工编码 | 用户保存HTML页面字段直接转录 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes?page=4 |
 | POTATO-BBC-L1-005 | L1 | BBC Good Food 合集第5页 | 一行一条有评分菜谱（24条） | 同上 | 用户保存HTML页面字段直接转录 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes?page=5 |
 | POTATO-BBC-L1-006 | L1 | BBC Good Food 合集第6页 | 一行一条有评分菜谱（5条） | 同上 | 用户保存HTML页面字段直接转录 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes?page=6 |
-| POTATO-BBC-TAGS-001 | L1 | POTATO-BBC-L1-001/002/004/005/006 | 一行一条菜谱-标签关系 | 将多个饮食标签拆为多行 | 页面字段直接转录+关系拆分 | 上述已采集合集分页页面 |
+| POTATO-BBC-TAGS-001 | L1 | POTATO-BBC-L1-001/002/003/004/005/006 | 一行一条菜谱-标签关系 | 将多个饮食标签拆为多行 | 页面字段直接转录+关系拆分 | 上述已采集合集分页页面 |
 | POTATO-BBC-L2-001 | L2 | POTATO-BBC-L1-001/002（仅47条已编码记录） | 一行一个人工类别 | 按类别计算数量、评分数合计、均值、加权均值和份额 | 公式派生 | 本项目L1基础表 |
 
 ## 字段字典
 | 字段 | 类型 | 含义 | 单位/口径 | 来源 |
 |---|---|---|---|---|
-| recipe_id | 字符串 | 项目内部主键 | R001–R099 | 项目生成 |
+| recipe_id | 字符串 | 项目内部主键 | R001–R122 | 项目生成 |
 | recipe_name_original | 字符串 | 页面菜谱原名 | 保留英文原文 | 页面转录 |
 | dish_category_manual | 名义型 | 菜式主类别 | 人工单标签编码；新增52条暂为“待人工编码” | 项目编码 |
 | rating_out_of_5 | 数值 | 页面平均星级 | 0–5分 | 页面转录 |
 | rating_count | 整数 | 页面累计评分条数 | 条；不是浏览量/销量/独立人数 | 页面转录 |
 | total_time_minutes | 整数 | 页面总用时 | 分钟；小时换算为分钟 | 页面转录与单位转换 |
 | difficulty_original | 名义型 | 页面难度标签 | 保留原始英文 | 页面转录 |
-| source_page | 整数 | 合集页码 | 1、2、4、5或6 | 采集记录 |
+| source_page | 整数 | 合集页码 | 1、2、3、4、5或6 | 采集记录 |
 | source_site | 字符串 | 来源平台 | BBC Good Food | 来源元数据 |
 | collection_name | 字符串 | 合集名称 | Potato recipe ideas | 来源元数据 |
 | collection_total_listed | 整数 | 页面显示合集总数 | 条；当前页面显示125 | 页面转录 |
@@ -51,12 +52,12 @@
 - 不对页面评分数去重；跨菜谱评分数不能推断为不同的人数。
 
 ## 当前样本统计核对
-- 当前99条L1记录中，页面评分数量合计4,912；按评分数量加权的总体平均评分约4.53/5（仅描述已采集99条，不代表完整125条合集）。
-- 其中52条为新增页面数据，类别暂标“待人工编码”。L2文件仍是原47条已编码记录的派生结果，不能直接代表99条全样本。
+- 当前122条L1记录中，页面评分数量合计5,200；按评分数量加权的总体平均评分约4.53/5（仅描述已采集122条，不代表完整125条合集）。
+- 其中75条（第3–6页）类别暂标“待人工编码”。L2文件仍是原47条已编码记录的派生结果，不能直接代表122条全样本。
 - 类别评分数合计及份额：汤羹1296（31.75%）；烤盘/肉鱼搭配主菜889（21.78%）；焗烤/派884（21.66%）；烘烤/整颗/切花416（10.19%）；咖喱/炖煮257（6.30%）；煎炒/薯饼/蛋料理214（5.24%）；土豆泥126（3.09%）。
 
 ## 重要局限
-1. 当前采集第1、2、4、5、6页；第3页（第49–72条）缺失，因此99条不是连续完整样本，也非125条全量。
+1. 当前采集第1–6页中有可评分字段的记录，共122条；第3页实际显示第49–71条（23条），第72条未出现在该页结果中，因此仍非125条全量。
 2. BBC Good Food 是单一英语平台，存在平台、语言、地域和页面可见度偏差。
 3. 页面累计评分数不是浏览量、销量、独立用户数或真实烹饪次数。
 4. 缺少逐用户评分记录，不能重算用户级评分分布或人口统计画像。
