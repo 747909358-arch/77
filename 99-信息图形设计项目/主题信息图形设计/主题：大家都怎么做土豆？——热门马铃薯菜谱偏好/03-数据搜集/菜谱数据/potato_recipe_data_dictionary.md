@@ -3,6 +3,17 @@
 更新日期：2026-12-23
 采集日期：2026-12-22（据项目负责人确认，并已写入来源与许可登记表）
 
+
+## 0. L0–L3 数据血缘总表（按课程要求置于文档前部）
+| dataset_id | data_level | source_dataset_id | record_grain | transformation | evidence_status | source_reference |
+|---|---|---|---|---|---|---|
+| POTATO-BBC-L1-001/006 | L1 | BBC Good Food 合集分页 | 一行一条可评分菜谱 | 页面字段转录与标准化 | 页面列表字段直接转录 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes |
+| POTATO-BBC-TAGS-001 | L1 | POTATO-BBC-L1-001/006 | 一行一条菜谱—标签关系 | 将多值饮食标签拆为多行 | 页面字段转录与关系拆分 | 同上 |
+| POTATO-BBC-REVIEW-001 | 人工终审登记 | POTATO-BBC-L1-001/006 | 一行一条菜谱 | 页面步骤核验、D类人工终审及辅助标签整理 | 121条已确认纳入，R106排除；过程登记尚未冻结 | `potato_recipe_reclassification_register_v1.csv` |
+| POTATO-BBC-RANK-001 | L2 | POTATO-BBC-L1-001/006 | 一行一条菜谱 | 按rating_count降序排序；并列使用竞赛排名 | 公式派生 | 本项目L1基础表 |
+| POTATO-BBC-CATEGORY-L2 | L2 | POTATO-BBC-L1-001/006 | 一行一个D类 | 分类聚合、均值、加权均值、占比 | **待人工冻结后生成** | 本项目L1及冻结编码表 |
+
+
 ## 1. 数据范围与状态
 - 来源：BBC Good Food 的 Potato recipe ideas 合集分页。
 - 合集页面显示 125 条；当前 L1 采集 122 条具有可评分字段的菜谱，不代表完整 125 条合集。已确认其中至少1条“How to roast potatoes”为教学文章而非独立菜谱；其余2条未收录结果仍待逐条定位。
@@ -64,14 +75,6 @@
 
 D12已撤销并并入D04，当前有效类别为D01–D11与D13，共12类。以上数字仅核对当前人工终审登记表的编码数量；阶段04冻结前不作为正式L2或类别比例图数据。
 
-## 4. L0–L3 数据血缘
-| dataset_id | data_level | source_dataset_id | record_grain | transformation | evidence_status | source_reference |
-|---|---|---|---|---|---|---|
-| POTATO-BBC-L1-001/006 | L1 | BBC Good Food 合集分页 | 一行一条可评分菜谱 | 页面字段转录与标准化 | 页面列表字段直接转录 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes |
-| POTATO-BBC-TAGS-001 | L1 | POTATO-BBC-L1-001/006 | 一行一条菜谱—标签关系 | 将多值饮食标签拆为多行 | 页面字段转录与关系拆分 | 同上 |
-| POTATO-BBC-REVIEW-001 | 人工终审登记 | POTATO-BBC-L1-001/006 | 一行一条菜谱 | 页面步骤核验、D类人工终审及辅助标签整理 | 121条已确认纳入，R106排除；过程登记尚未冻结 | `potato_recipe_reclassification_register_v1.csv` |
-| POTATO-BBC-RANK-001 | L2 | POTATO-BBC-L1-001/006 | 一行一条菜谱 | 按rating_count降序排序；并列使用竞赛排名 | 公式派生 | 本项目L1基础表 |
-| POTATO-BBC-CATEGORY-L2 | L2 | POTATO-BBC-L1-001/006 | 一行一个D类 | 分类聚合、均值、加权均值、占比 | **待人工冻结后生成** | 本项目L1及冻结编码表 |
 
 ## 5. 字段字典：L1基础表
 | 字段 | 类型 | 含义 | 单位/口径 |
@@ -111,7 +114,7 @@ D12已撤销并并入D04，当前有效类别为D01–D11与D13，共12类。以
 - 平均用时：类别内total_time_minutes算术平均。
 - 评分数占比：类别评分数合计 ÷ 明确声明的有效样本评分数总和 × 100%。
 - 未分类/排除样本必须单独披露；不得默默计入“其他”。
-- 当前旧七类L2已归档，正式D类L2待人工终审和冻结后计算。
+- 当前旧七类L2已归档；121条D类人工终审已完成，但正式D类L2仍须在阶段04冻结并获项目负责人明确授权后计算。
 
 ## 8. 重要局限
 1. 当前为单一英语平台的可评分菜谱采集样本，存在平台、语言、地域和页面可见度偏差。
@@ -170,3 +173,10 @@ D01–D13是菜谱最终成品形态分类代码，与信息组织逻辑和表�
 - BBC合集第2批页面可见23条菜谱卡片及1条“How to roast potatoes”教学文章卡片；23条菜谱名称与L1 source_page=2逐条匹配。
 - 教学文章不是独立菜谱，不纳入L1；页面中付费提示不等同于非菜谱。
 - 第3–6批本轮访问未能稳定加载，剩余2条覆盖差异继续标记为待核实；不补造记录。
+
+
+## 2026-12-23当前门禁状态更正
+- 121条有效菜谱的D类人工终审已完成，R106一条排除；一般待复核、专项边界待复核、评分专项待核对均为0。
+- 辅助标签值域规范化已完成；字段迁移规则见第11节。
+- BBC合集125个结果与L1 122条记录之间仍有2条差异未定位；第2页已核实23条菜谱与1条教学文章。
+- 独立冻结版编码表尚未建立，阶段04尚未冻结，正式D类L2尚未生成。
