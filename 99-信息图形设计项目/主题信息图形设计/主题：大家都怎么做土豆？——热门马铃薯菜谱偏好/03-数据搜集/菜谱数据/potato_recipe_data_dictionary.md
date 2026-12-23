@@ -19,15 +19,18 @@
 |---|---|---|---|---|---|---|
 | POTATO-BBC-L1-001 | L1 | BBC Good Food 合集第1页 | 一行一条可评分菜谱 | 转录名称、评分、评分数、总用时、难度；类别人工编码 | 页面字段直接转录+人工编码 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes |
 | POTATO-BBC-L1-002 | L1 | BBC Good Food 合集第2页 | 一行一条可评分菜谱 | 同上 | 页面字段直接转录+人工编码 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes?page=2 |
-| POTATO-BBC-TAGS-001 | L1 | POTATO-BBC-L1-001/002 | 一行一条菜谱-标签关系 | 将多个饮食标签拆为多行 | 页面字段直接转录+关系拆分 | 上述两个合集页面 |
-| POTATO-BBC-L2-001 | L2 | POTATO-BBC-L1-001/002 | 一行一个人工类别 | 按类别计算数量、评分数合计、均值、加权均值和份额 | 公式派生 | 本项目L1基础表 |
+| POTATO-BBC-L1-004 | L1 | BBC Good Food 合集第4页 | 一行一条有评分菜谱（23条） | 转录名称、评分、评分数、总用时、难度；类别暂待人工编码 | 用户保存HTML页面字段直接转录 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes?page=4 |
+| POTATO-BBC-L1-005 | L1 | BBC Good Food 合集第5页 | 一行一条有评分菜谱（24条） | 同上 | 用户保存HTML页面字段直接转录 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes?page=5 |
+| POTATO-BBC-L1-006 | L1 | BBC Good Food 合集第6页 | 一行一条有评分菜谱（5条） | 同上 | 用户保存HTML页面字段直接转录 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes?page=6 |
+| POTATO-BBC-TAGS-001 | L1 | POTATO-BBC-L1-001/002/004/005/006 | 一行一条菜谱-标签关系 | 将多个饮食标签拆为多行 | 页面字段直接转录+关系拆分 | 上述已采集合集分页页面 |
+| POTATO-BBC-L2-001 | L2 | POTATO-BBC-L1-001/002（仅47条已编码记录） | 一行一个人工类别 | 按类别计算数量、评分数合计、均值、加权均值和份额 | 公式派生 | 本项目L1基础表 |
 
 ## 字段字典
 | 字段 | 类型 | 含义 | 单位/口径 | 来源 |
 |---|---|---|---|---|
 | recipe_id | 字符串 | 项目内部主键 | R001–R099 | 项目生成 |
 | recipe_name_original | 字符串 | 页面菜谱原名 | 保留英文原文 | 页面转录 |
-| dish_category_manual | 名义型 | 菜式主类别 | 人工单标签编码 | 项目编码 |
+| dish_category_manual | 名义型 | 菜式主类别 | 人工单标签编码；新增52条暂为“待人工编码” | 项目编码 |
 | rating_out_of_5 | 数值 | 页面平均星级 | 0–5分 | 页面转录 |
 | rating_count | 整数 | 页面累计评分条数 | 条；不是浏览量/销量/独立人数 | 页面转录 |
 | total_time_minutes | 整数 | 页面总用时 | 分钟；小时换算为分钟 | 页面转录与单位转换 |
@@ -48,7 +51,8 @@
 - 不对页面评分数去重；跨菜谱评分数不能推断为不同的人数。
 
 ## 当前样本统计核对
-- 当前99条L1记录中，52条为新增页面数据；其中新增类别暂标“待人工编码”。L2文件仍是原47条已编码记录的派生结果，不能直接代表99条全样本。
+- 当前99条L1记录中，页面评分数量合计4,912；按评分数量加权的总体平均评分约4.53/5（仅描述已采集99条，不代表完整125条合集）。
+- 其中52条为新增页面数据，类别暂标“待人工编码”。L2文件仍是原47条已编码记录的派生结果，不能直接代表99条全样本。
 - 类别评分数合计及份额：汤羹1296（31.75%）；烤盘/肉鱼搭配主菜889（21.78%）；焗烤/派884（21.66%）；烘烤/整颗/切花416（10.19%）；咖喱/炖煮257（6.30%）；煎炒/薯饼/蛋料理214（5.24%）；土豆泥126（3.09%）。
 
 ## 重要局限
