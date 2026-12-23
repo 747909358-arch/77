@@ -1,0 +1,19 @@
+recipe_id,recipe_name_original,current_category,proposal_candidate,audit_issue,suggested_action,evidence_status
+R003,"Leek, bacon & potato soup",汤羹,F01,候选映射遗漏,补入F01汤羹候选映射,沿用L1名称与类别
+R005,Mushroom & potato soup,汤羹,F01,候选映射遗漏,补入F01汤羹候选映射,沿用L1名称与类别
+R008,Potato & Savoy cabbage soup with bacon,汤羹,F01,候选映射遗漏,补入F01汤羹候选映射,沿用L1名称与类别
+R013,Minty pea & potato soup,汤羹,F01,候选映射遗漏,补入F01汤羹候选映射,沿用L1名称与类别
+R019,"Creamy smoked salmon, leek & potato soup",汤羹,F01,候选映射遗漏,补入F01汤羹候选映射,沿用L1名称与类别
+R026,"Mom's leek & potato soup with mustard toasts",汤羹,F01,候选映射遗漏,补入F01汤羹候选映射,沿用L1名称与类别
+R014,Chicken piccata with garlicky greens & new potatoes,烤盘/肉鱼搭配主菜,F02,候选映射遗漏,补入F02并按主菜构成规则复核,沿用L1名称与类别
+R015,Salmon pesto sheet-pan dinner with baby roasted potatoes,烤盘/肉鱼搭配主菜,F02,候选映射遗漏,补入F02并按主菜构成规则复核,沿用L1名称与类别
+R020,Chicken & new potato sheet-pan bake,烤盘/肉鱼搭配主菜,F02,候选映射遗漏,补入F02并按主菜构成规则复核,沿用L1名称与类别
+R040,Cod with an orange & dill crumb and hasselback potato,烤盘/肉鱼搭配主菜,F02,候选映射遗漏,补入F02并按主菜构成规则复核,沿用L1名称与类别
+R025,Cheese onion & potato pie,焗烤/派,F03,候选映射遗漏,补入F03派/塔/焗烤候选映射,沿用L1名称与类别
+R028,"Apple, cheese & potato pie",焗烤/派,F03,候选映射遗漏,补入F03派/塔/焗烤候选映射,沿用L1名称与类别
+R036,Triple cheese & bacon dauphinoise,焗烤/派,F03,候选映射遗漏,补入F03派/塔/焗烤候选映射,沿用L1名称与类别
+R038,Domino dauphinoise,焗烤/派,F03,候选映射遗漏,补入F03派/塔/焗烤候选映射,沿用L1名称与类别
+R042,Lighter fennel & potato gratin,焗烤/派,F03,候选映射遗漏,补入F03派/塔/焗烤候选映射,沿用L1名称与类别
+R046,Cheese and potato pie,焗烤/派,F03,候选映射遗漏,补入F03派/塔/焗烤候选映射,沿用L1名称与类别
+R112,French fries,煎炒/薯饼/蛋料理,F08,候选映射重叠,F01的R108–R114范围必须排除R112；保留F08候选,名称与现有L1类别；薯条成品形态
+R122,Black bean potato nachos,待复核,F04或F08待裁决,候选映射遗漏且边界未决,人工比较F04烤制土豆形态与F08脆薯制品定义后单选；未裁决前不编码,原菜谱页面与评分信息已匹配；最终类别待人工裁决
