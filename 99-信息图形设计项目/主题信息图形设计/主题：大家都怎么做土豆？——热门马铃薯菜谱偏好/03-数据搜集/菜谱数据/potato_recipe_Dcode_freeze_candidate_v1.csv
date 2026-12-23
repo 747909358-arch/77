@@ -1,0 +1,169 @@
+# D类121条最终编码候选表｜待项目负责人审核（非冻结版）
+
+本文件由当前人工分类登记表中121条“人工终审已确认-纳入正式分类”记录提取生成。R106排除记录不纳入本表，但仍保留在L1与分类登记表中。此文件仅为阶段04冻结前候选快照，不代表阶段04已冻结，不授权据此生成正式L2或类别比例图。
+
+- 源文件：`potato_recipe_reclassification_register_v1.csv`
+- L1源文件：`potato_recipes_L1_base.csv`
+- 提取条件：`assignment_status=人工终审已确认-纳入正式分类`
+- 记录数：121；recipe_id唯一；与L1中对应recipe_name_original逐条一致。
+- 保留字段：菜谱ID、原始标题、D类代码与名称、人工终审状态、证据URL与摘要、已核验辅助标签。
+- 注意：本候选表不替代原始L1或完整分类登记表；不改变任何原始字段。
+
+## D类代码数量（候选核验）
+
+- D01：14
+- D02：16
+- D03：25
+- D04：25
+- D05：7
+- D06：11
+- D07：7
+- D08：5
+- D09：4
+- D10：4
+- D11：2
+- D13：1
+
+## D类代码—名称映射
+
+- D01｜汤羹
+- D02｜完整肉鱼土豆主菜
+- D03｜派／塔／焗烤与复合烘焙菜
+- D04｜整颗／块状土豆菜式
+- D05｜咖喱／炖煮
+- D06｜成型薯饼／土豆蛋料理
+- D07｜土豆泥／泥状土豆制品
+- D08｜薯条／薯角／脆薯制品
+- D09｜沙拉
+- D10｜面食／土豆面团主食／饺类
+- D11｜面包／发酵烘焙
+- D13｜土豆片底的nachos／分享拼盘
+
+## 审核状态
+
+待项目负责人审核：代码定义与数据字典是否一致、121条记录及证据是否接受、来源覆盖差异是否如何披露、是否授权阶段04冻结。未获明确授权前，不得将本候选表改称冻结版。
+
+---
+
+recipe_id,recipe_name_original,dish_form_code,dish_form_category,assignment_status,evidence_url,evidence_summary,verified_cooking_method_tags,verified_meal_role_tags,verified_meal_occasion_tags,verified_product_subtype_tags
+R001,Leek & potato soup (Vichyssoise),D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/1731/darina-allens-winter-leek-and-potato-soup,页面评分4.8/528与L1一致；最终为韭葱土豆汤，步骤为黄油焖软蔬菜、加高汤煮沸后慢煮并打成细腻汤羹。,stewing;mashing,unknown,,
+R002,"Creamy salmon, leek & potato sheet-pan bake",D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/creamy-salmon-leek-potato-traybake,页面评分4.7/527与L1一致；三文鱼、韭葱和土豆共同构成traybake，土豆先水煮再烤，最后与奶油韭葱和三文鱼一起烤/炙烤。,boiling;roasting;pan_frying;grilling,main,,
+R003,"Leek, bacon & potato soup",D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/3505/leek-bacon-and-potato-soup,页面评分4.8/415与L1一致；培根和洋葱先煎香，加入韭葱土豆及高汤炖煮，最后搅打成汤。,pan_frying;stewing;mashing,unknown,,
+R004,Dauphinoise potatoes,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/dauphinoise-potatoes,页面评分4.5/470与L1一致；薄切土豆在奶油中预煮后分层入烤箱烘烤，成品为dauphinoise焗烤土豆。,boiling;baking,side,,
+R005,Mushroom & potato soup,D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/mushroom-potato-soup,页面评分4.2/33与L1一致；洋葱先煎至金黄，加入鲜蘑菇、蒜、土豆和胡萝卜继续炒软，再加牛肝菌高汤加盖慢煮，最后以酸奶和核桃装饰上桌。,pan_frying;stewing,main,,
+R006,Vegan shepherd's pie,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/vegan-shepherds-pie,页面评分4.1/142与L1一致；土豆水煮、部分压泥，蔬菜馅料铺入派盘后覆土豆并烘烤，成品为shepherd's pie。,boiling;mashing;baking,main,,
+R007,"Cauliflower, egg & potato curry",D05,咖喱／炖煮,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/1436/cauliflower-egg-and-potato-curry,页面评分4.6/134与L1一致；洋葱香料及土豆先炒，再加入椰奶等慢炖成咖喱，最后加入熟鸡蛋。,pan_frying;stewing,unknown,,
+R008,Potato & Savoy cabbage soup with bacon,D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/potato-savoy-cabbage-soup-bacon,页面评分4.5/132与L1一致；蔬菜土豆与高汤煮软并打成汤，另配煎/烤脆培根。,pan_frying;stewing;mashing;grilling,unknown,,
+R009,Asparagus & new potato frittata,D06,成型薯饼／土豆蛋料理,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/asparagus-new-potato-frittata,页面评分4.6/129与L1一致；土豆先水煮，洋葱在煎锅中炒软，加入蛋液、芦笋和土豆后烤架加热定型。,boiling;pan_frying;grilling,main,,
+R010,Cauliflower & potato curry,D05,咖喱／炖煮,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/cauliflower-potato-curry,页面合集评分4.1/123与L1一致；土豆与花椰菜、番茄和香料在锅中加盖慢煮，页面称其为素食一锅主菜。,stewing,main,,
+R011,Curried chicken & new potato sheet-pan bake,D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/curried-chicken-new-potato-traybake,页面评分4.3/118与L1一致；鸡腿肉先以酸奶和香料腌制，再与新土豆同盘烘烤，最后加入番茄、洋葱和香菜。,baking;roasting,main,,
+R012,Air fryer baked potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/air-fryer-baked-potatoes,页面评分4.3/103与L1一致；整颗烘焙土豆表皮擦油调味后放入空气炸锅200°C烹制40–50分钟，成品外皮酥脆、内部松软。,air_frying,unknown,,
+R013,Minty pea & potato soup,D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/minty-pea-potato-soup,页面评分4.2/93与L1一致；洋葱先煎软，加入土豆和高汤煮软，再加入豌豆，部分蔬菜保留、其余打成细腻汤底后混合。,pan_frying;stewing;mashing,unknown,,
+R014,Chicken piccata with garlicky greens & new potatoes,D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/chicken-piccata-garlicky-greens-new-potatoes,页面评分4.7/91与L1一致；新土豆先水煮，鸡胸肉在平底锅煎熟并以高汤、酸豆和柠檬汁收汁，最后与土豆及蒜香绿叶菜一同上桌。,boiling;pan_frying;stewing,main,,
+R015,Salmon pesto sheet-pan dinner with baby roasted potatoes,D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/salmon-pesto-traybake-baby-roast-potatoes,页面评分4.7/74与L1一致；小土豆先水煮再烤，随后与西葫芦、甜椒、三文鱼同盘回炉烘烤，三文鱼表面涂抹青酱。,boiling;roasting;baking,main,,
+R016,Cheesy leek & potato pie,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/cheesy-leek-potato-pie-0,页面评分4.8/63与L1一致；韭葱焖软、土豆预煮后与奶酪混合成馅，以短酥皮包裹后烘烤至金黄。,boiling;baking,main,,
+R017,Fondant potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/fondant-potatoes,页面评分4.4/65与L1一致；土豆切平两端，切面煎至金黄，加入黄油、蒜和香草，再加高汤盖锅慢煮至软。,pan_frying;stewing,side,,
+R018,Garlicky fondant potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/garlicky-fondant-potatoes,页面评分4.7/66与L1一致；土豆与蒜黄油拌合后加高汤入烤箱烤熟，再回炉收汁形成亮泽外层。,baking;pan_frying;stewing,side,,
+R019,"Creamy smoked salmon, leek & potato soup",D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/creamy-smoked-salmon-leek-potato-soup,页面评分4.8/53与L1一致；韭葱先以黄油焖软，加入土豆、高汤和奶油煮至土豆软熟，最后加入烟熏三文鱼并以汤碗形式上桌。,pan_frying;stewing,main,,
+R020,Chicken & new potato sheet-pan bake,D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/chicken-new-potato-traybake,页面评分4.3/58与L1一致；新土豆、橄榄、柠檬、月桂叶和蒜先放入烤盘，再加入鸡腿肉一同烘烤约1小时并继续烤至鸡皮酥脆。,roasting;baking,main,,
+R021,Perfect mashed potatoes,D07,土豆泥／泥状土豆制品,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/creamy-mash,页面评分4.6/55与L1一致；土豆水煮至软熟并蒸干，加入热牛奶和黄油后压泥，再拌入crème fraîche至顺滑。,boiling;mashing,side,,
+R022,Garlic mashed potato bake,D07,土豆泥／泥状土豆制品,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/garlic-mash-potato-bake,页面评分4.4/53与L1一致；土豆水煮后压成泥，与蒜香奶油混合，铺入烤盘并撒面包屑、格鲁耶尔奶酪和百里香烘烤。,boiling;mashing;baking,side,,
+R023,Baked potato with whipped feta & sumac,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/jacket-potato-whipped-feta-sumac,页面评分4.5/44与L1一致；整颗烤土豆先烘烤至外金黄内松软，再切开填入打发羊乳酪、酸奶和烤红椒。,baking,main,,
+R024,Hasselback potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/hasselback-potatoes,页面评分4.5/47与L1一致；土豆切出密集薄片但保持整体相连，刷油并加入蒜、迷迭香后烘烤至外脆内软。,roasting;baking,side,,
+R025,"Cheese, onion & potato pie",D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/deep-dish-cheese-onion-potato-pie,页面评分4.0/44与L1一致；土豆切片与洋葱、奶酪分层铺入派盘，覆盖短酥皮后烘烤至金黄。,boiling;baking,main,,
+R026,Mom's leek & potato soup with mustard toasts,D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/mums-leek-potato-soup-mustard-toasts,页面当前评分4.5/42，L1记录4.6/42、42条；培根先煎香，加入韭葱、土豆和高汤煮软后打成汤，另配芥末烤面包。,pan_frying;stewing;mashing;baking,main,,
+R027,Potato rösti,D06,成型薯饼／土豆蛋料理,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/potato-rosti-cakes-sage-leaves,页面评分4.4/41与L1一致；粗擦土豆与蛋、面粉、洋葱和鼠尾草混合，平底锅煎成四个圆饼至两面金黄酥脆。,pan_frying,side,,
+R028,"Apple, cheese & potato pie",D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/apple-cheese-potato-pie,页面评分4.7/40与L1一致；先制作奶酪酥皮，洋葱与调味料炖煮成馅，加入预煮土豆、苹果和切达奶酪后包入酥皮烘烤。,pan_frying;stewing;boiling;baking,main,,
+R029,Black pepper hasselback potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/black-pepper-hasselback-potatoes,页面评分4.7/31与L1一致；土豆间隔切出薄片但不切断，裹入黄油、油和黑胡椒后烤至金黄软熟。,roasting;baking,side,,
+R030,Beef pie with crisp potato crust,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/beef-pie-crisp-potato-crust,页面当前评分4.3/39，L1记录4.4/39、39条；牛肉与蘑菇、红酒和高汤慢炖后装入烤盘，顶部铺预煮粗擦土豆并烘烤成脆壳。,pan_frying;stewing;boiling;baking,main,,
+R031,Easy roasted potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/best-ever-roast-potatoes,页面评分4.5/14与L1一致；土豆先盐水煮熟并冷却，铺入预热油的烤盘分阶段烘烤、翻面，最后高温烤至金黄酥脆。,boiling;roasting;baking,side,,
+R032,Crispy smashed potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/smashed-roasties,页面评分4.9/11与L1一致；土豆盐水煮约15分钟，沥干蒸发水汽后放入烤盘逐个压碎，淋油并烤约1小时，中途翻面至金黄酥脆。页面当前标题为Smashed roasties，L1标题为Crispy smashed potatoes，记录标题变体。,boiling;roasting;baking,side,,
+R033,Umami roasted potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/premium/umami-roast-potatoes,页面评分4.5/6，与L1快照4.5/6一致；Premium页面现可读取步骤。2kg Maris Piper土豆去皮并按大小切半/切四分之一，冷盐水煮8分钟至近熟，沥干蒸干10分钟并轻摇使表面起绒；220°C烤箱预热深烤盘及植物油至少20分钟，热油中拌入酵母提取物，加入土豆裹匀，撒面粉、盐和胡椒，烘烤1小时至1小时15分钟，多次翻动至金黄酥脆。,boiling;roasting;baking,side,,
+R034,Basic fondant potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/fondant-potatoes-0,页面评分5.0/10，与L1一致；土豆先煎上色，再加高汤和百里香入烤箱烹熟。,pan_frying;baking;stewing,side,,
+R035,Scalloped potatoes,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/scalloped-potatoes,页面评分4.8/10，与L1一致；薄切土豆分层铺盘，浇入洋葱蒜香白酱并撒帕玛森，烘烤至软熟和表面金黄。,pan_frying;baking,side,,
+R036,Triple cheese & bacon dauphinoise,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/triple-cheese-bacon-dauphinoise,页面评分4.8/16与L1一致；土豆片在牛奶和奶油中预热，培根煎香后与土豆、切达、帕尔马和格鲁耶尔分层铺盘，覆盖烘烤后揭盖烤至表面金黄。,boiling;pan_frying;baking,side,,
+R037,Spicy jerk potato & pineapple hash,D06,成型薯饼／土豆蛋料理,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/spicy-jerk-potato-pineapple-hash,页面评分4.2/21与L1一致；土豆块先煮7分钟沥干，培根煎脆后加入黄油、土豆和jerk调味料煎炒，再加菠萝，最后打入鸡蛋加盖煮至蛋白凝固。,boiling;pan_frying,main,,
+R038,Domino dauphinoise,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/domino-dauphinoise,菜谱页与专题列表评分显示存在差异，L1原始评分快照保留；土豆切极薄圆片并竖直紧密排入焗烤盘，夹入月桂叶，淋奶油和黄油后先低温烘烤，再提高温度烤脆顶部。,baking;roasting,side,,
+R039,Sausage & kale hash,D06,成型薯饼／土豆蛋料理,人工终审已确认-纳入正式分类,https://www.bbcgoodfoodme.com/recipes/sausage-kale-hash/,页面显示评分5.0/9，与L1评分数9一致；土豆块盐水煮3–4分钟，沥干后与洋葱、香肠肉煎炒上色，加入羽衣甘蓝和鼠尾草，另煎鸡蛋搭配。,boiling;pan_frying,,brunch,
+R040,Cod with an orange & dill crumb and hasselback potato,D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/us/recipes/cod-orange-dill-crumb-and-hasselback-potato,页面评分4.2/21与L1一致；土豆切出不切断的薄缝后微波预熟，鳕鱼覆以橙皮、莳萝、蒜和面包屑，二者同盘入烤箱烘烤。,microwaving;baking,main,,
+R041,"Domino potato, cod, shrimp & chorizo pie",D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/domino-potato-cod-prawn-chorizo-pie,页面当前评分4.5/20，L1记录4.6/20、20条；土豆切薄片短时烫煮，鳕鱼用藏红花牛奶轻煮，洋葱茴香与香肠炒香制成酱汁，加入鳕鱼和虾仁后以土豆片多米诺式铺顶，烘烤至金黄。,boiling;poaching;pan_frying;baking,main,,
+R042,Lighter fennel & potato gratin,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/fennel-potato-gratin-2,页面评分4.6/5，与L1一致。茴香切片后在橄榄油中煎约5分钟；土豆切薄片，与茴香分层装入gratin盘，加入蔬菜高汤并覆盖烘烤约1小时，随后加樱桃番茄和帕玛森芝士再烤20分钟至金黄。,pan_frying;baking,side,,
+R043,Broccoli & potato croquettes,D06,成型薯饼／土豆蛋料理,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/broccoli-potato-croquettes,页面评分4.0/14与L1一致；土豆水煮后压泥，拌入煮熟切碎的西兰花、蛋黄、切达和面包屑，塑成短条，裹粉、蛋液和芝麻后平底锅煎至金黄。,boiling;mashing;pan_frying,side,,
+R044,Hasselback new potatoes with oregano,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/hasselback-new-potatoes-oregano,页面评分4.7/14与L1一致；土豆放在木勺上间隔切薄片但不切断，拌黄油、橄榄油和牛至，200°C烤45–60分钟至金黄软熟。,roasting;baking,side,,
+R045,Garlic roasted potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/garlic-rosemary-roast-potatoes,页面标题为Garlic roast potatoes，评分5.0/5，与L1一致。小土豆保留整颗、大土豆切至相近大小，盐水煮约15分钟，沥干冷却后裹热鹅油，180°C先烤40分钟，翻面后再烤20分钟，再次翻面并升至220°C烤最后20分钟；结束前5分钟加入迷迭香和大蒜。页面称其为Sunday dinner配菜。,boiling;roasting;baking,side,,
+R046,Cheese and potato pie,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/melty-cheese-potato-pie,页面评分4.0/24与L1一致；土豆片先短时水煮并拌入crème fraîche，铺在酥皮上并围绕卡门贝尔奶酪叠放，覆盖第二层酥皮后烘烤至膨松金黄。,boiling;baking,main,,
+R047,Mustard mashed potatoes,D07,土豆泥／泥状土豆制品,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/mustard-mash-0,页面当前评分4.3/18，L1记录4.4/18、18条；土豆连皮水煮至软，去皮后与黄油压成无颗粒泥，加入加热的奶油、牛奶和粗粒芥末调味。,boiling;mashing,side,,
+R048,Garlic mashed potatoes,D07,土豆泥／泥状土豆制品,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/garlic-mashed-potatoes,页面评分4.8/5，与L1一致。土豆切块后盐水煮15–20分钟，沥干并蒸干约5分钟；牛奶、大蒜和黄油另行加热，土豆压泥后加入调味乳脂混合物搅拌至顺滑。页面说明适合作为节庆或Sunday lunch配菜。,boiling;mashing,side,,
+R049,"Crispy smashed new potatoes with asparagus, jammy eggs & pickled radish",D09,沙拉,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/crispy-smashed-new-potatoes-with-asparagus-jammy-eggs-pickled-radish,页面评分4.8/4，与L1一致。750g waxy potatoes盐水煮10–12分钟并蒸干；烤盘预热后将土豆逐个轻压，200°C/180°C fan烘烤45分钟，中途翻面；芦笋最后10分钟加入。另制酸奶油/蛋黄酱/芥末/莳萝酱，萝卜腌制，鸡蛋沸水煮6分钟；土豆和芦笋装盘后淋酱并配溏心蛋、腌萝卜。,boiling;roasting;baking,main,brunch,
+R050,Crackling potato cake,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/crackling-potato-cake,页面显示评分3.8/8，与L1快照3.8/8一致；土豆切成尽可能薄的片，在铺纸并抹黄油的耐热煎锅中逐层重叠堆叠，层间加黄油和调味，顶部放猪皮，220°C/200°C fan烘烤约1小时30分钟；取出猪皮后将土豆饼倒出，猪皮放在顶部。页面描述其为potato cake，配猪肉主菜食用。,baking;roasting,side,,
+R051,Watercress mashed potato,D07,土豆泥／泥状土豆制品,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/watercress-mashed-potato,页面评分4.0/4，与L1一致。650g面粉质土豆切块，盐水煮约15分钟，沥干并回锅蒸干后压泥；锅中加热牛奶和黄油，拌入土豆泥与170g西洋菜并调味。,boiling;mashing,side,,
+R052,Prawn chowder with mashed potato,D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/146606/prawn-chowder-with-mashed-potato,页面当前评分4.3/24，L1记录4.4/24、24条；玉米打成泥以增稠，土豆另行水煮压泥；葱、番茄膏和红椒粉炒香后加高汤煮成浓汤，加入虾仁，盛碗后在中央放土豆泥并配脆培根。,boiling;mashing;pan_frying;stewing;grilling,main,,
+R053,Rosemary & thyme smashed potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/rosemary-thyme-smashed-potatoes,页面评分5.0/2，与L1一致。1kg小土豆冷盐水煮9–10分钟，沥干蒸干；迷迭香、百里香、大蒜颗粒和植物油调成香草油；土豆压扁但不压散，刷香草油后200°C空气炸15–20分钟，中途翻面至酥脆金黄。,boiling;air_frying,side;snack_share,,
+R054,"Smashed potato, dill, feta & pickled red onion salad",D09,沙拉,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/smashed-potato-dill-feta-pickled-red-onion-salad,页面评分5.0/4，与L1一致。红洋葱加醋、糖和热水腌制至少30分钟；750g小土豆盐水煮15–20分钟，压碎后淋橄榄油，220°C/200°C fan烘烤20–25分钟至边缘酥脆；将土豆装盘，淋由腌汁、橄榄油、芥末和莳萝调成的酱汁，撒羊乳酪和腌洋葱。,boiling;mashing;roasting;baking,side,,
+R055,Smashed roast new potatoes with smoked mackerel pate,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/smashed-roast-new-potatoes-with-smoked-mackerel-pate,页面评分5.0/1，与L1一致。750g新土豆盐水煮约20分钟至熟，沥干蒸干；轻压至裂开但仍保持形状，拌橄榄油、盐胡椒和可选烟熏红椒粉，220°C/200°C fan烤40分钟，中途翻面并淋油至深金黄酥脆。烟熏鲭鱼、软奶酪、Dijon芥末、柠檬、刺山柑、红葱头和莳萝另行压拌成略带颗粒的pâté，置碗中与土豆同盘。,boiling;roasting;baking;mashing,side,,
+R056,Cheat's real chips,D08,薯条／薯角／脆薯制品,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/cheats-real-chips,页面评分4.0/3，与L1一致。450g土豆切成粗薯条，放入厚底锅并加入冷油覆盖约2cm，加热并间歇搅拌至金黄酥脆，沥油撒海盐。页面当前评分与L1一致；保留L1原始快照。,deep_frying,side,,
+R057,Smashed roasted new potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/smashed-roasted-new-potatoes,页面评分4.7/31与L1一致；新土豆先在盐水中煮熟但不散，再放入烤盘压碎并拌油，入烤箱烘烤约40分钟至深金色酥脆。,boiling;roasting;baking,side,,
+R058,Smashed rosemary potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/1369643/smashed-rosemary-potatoes,页面评分4.9/11与L1一致；小土豆盐水煮至近熟，沥干后轻微压碎，与迷迭香、蒜和橄榄油拌匀，烤约35分钟至酥脆。,boiling;roasting;baking,side,,
+R059,Tapenade skordalia,D07,土豆泥／泥状土豆制品,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/tapenade-skordalia,页面评分5.0/1，与L1一致。800g面粉质土豆切块，在盐水中煮约20分钟至软；大蒜与盐捣成蒜泥；土豆沥干蒸干后用ricer压细，拌入蒜泥并逐渐加入150ml特级初榨橄榄油搅匀至奶油状，最后加入红酒醋和橄榄tapenade，保温上桌。页面称其为Greek alternative to mash/potato purée。,boiling;mashing,sauce_dip;side,,
+R060,Smashed new potato cheat's tart with asparagus & cheese,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/premium/smashed-new-potato-cheats-tart-with-asparagus-cheese,页面评分4.3/10，与L1一致；步骤明确将压碎土豆铺压成塔底并烘烤，搭配芦笋与山羊奶酪。,boiling;mashing;baking,main,,
+R061,Roasted asparagus & smashed new potato salad,D09,沙拉,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/roasted-asparagus-smashed-new-potato-salad,页面评分4.2/10，与L1一致。500g新土豆盐水煮10–12分钟，最后2分钟加入芦笋；沥干蒸干后压碎，连同芦笋加橄榄油在高温烤架下烤10–15分钟，中途翻动；生菜最后5分钟加入烤至微焦；豌豆煮熟后与芦笋末端、柠檬汁和橄榄油拌合；生菜、土豆和芦笋堆盘，撒山羊奶酪、豌豆和莳萝。,boiling;grilling,main,,
+R062,Hasselback potato gratin,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/hasselback-potato-gratin,页面评分4.9/12与L1一致；土豆切约3毫米薄片，拌黄油、橄榄油和香草后竖直紧密排列入烤盘，先覆锡纸烤30分钟，再揭盖高温烤约45分钟至熟透。,baking;roasting,side,,
+R063,Brunch rosti,D06,成型薯饼／土豆蛋料理,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/brunch-rosti,原菜谱步骤已核验；L1评分快照为5.0/5，当前检索页面未显示可核对的评分数值，故保留L1原值。土豆粗擦并挤干，与橄榄油、百里香、盐和胡椒混合后整形成两个饼，在不粘锅中每面煎8–10分钟至金黄酥脆；蘑菇和番茄另刷蒜香油后烤制，菠菜在锅中炒软，最后组合上桌。页面明确定位为plant-based brunch。,pan_frying;grilling,,brunch,
+R064,Potato scones with smoked salmon & soured cream,D06,成型薯饼／土豆蛋料理,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/potato-scones-with-smoked-salmon-soured-cream,页面显示评分4.8/6，L1快照4.9/6，评分数相同、均分差0.1；土豆水煮12–15分钟后蒸干并压泥，加入黄油、面粉、泡打粉和调味料，压成约1厘米厚圆片并切成四块，在不粘锅/平底锅中每面煎3–4分钟至金黄，搭配烟熏三文鱼、酸奶油和细香葱。页面称其适合brunch或周末享用。,boiling;mashing;pan_frying,,brunch,
+R065,One-pan lamb with hasselback potatoes,D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/one-pan-lamb-hasselback-potatoes,页面评分4.9/25，与L1一致。约2kg整条羊腿切至少30处深口，塞入大蒜、迷迭香和百里香；土豆夹在两把木勺间每隔3mm切缝但不切断，缝中插月桂叶，放入大烤盘与大蒜、香草、橄榄油拌匀，羊腿置于中央；210°C/190°C fan烘烤约1小时30分钟，中途淋汁和摇动烤盘，羊肉静置15分钟后与土豆及青橄榄香草酱上桌。,roasting;baking,main,,
+R066,One-pot mushroom & potato curry,D05,咖喱／炖煮,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/one-pot-mushroom-potato-curry,页面评分4.3/396与L1一致；洋葱和土豆先在锅中加热，加入茄子、蘑菇、咖喱酱、蔬菜高汤及椰奶后慢炖至土豆软熟，作为咖喱配米饭或烤饼。,pan_frying;stewing,main,,
+R067,"Creamy cashew, tomato & potato curry with easy homemade naans",D05,咖喱／炖煮,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/premium/creamy-cashew-tomato-potato-curry-with-easy-homemade-naans,页面评分4.2/18与L1一致；洋葱香料炒香，土豆短时水煮后加入番茄和高汤炖煮，腰果泡软打成奶油酱加入锅中继续慢炖，配自制平底锅馕饼。,boiling;pan_frying;stewing,main,,
+R068,Pierogi,D10,面食／土豆面团主食／饺类,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/pierogi-ruskie,页面评分4.7/6，与L1一致。土豆切块盐水煮约20分钟，加入黄油炒软的洋葱和cottage cheese后压成馅；面粉加水、盐和油揉成面团，擀至1–2mm厚并切圆片，包入馅料封口；沸水煮5–6分钟至浮起，最后可在平底锅中用黄油轻煎上色。页面明确称为potato and cottage cheese filling的Polish dumplings。,boiling;pan_frying;mashing,main,,
+R069,Golden new potato & pea curry,D05,咖喱／炖煮,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/premium/golden-new-potato-pea-curry,页面评分4.4/10，与L1一致；页面步骤为香料糊炒香后加入土豆、椰奶炖煮并加入豌豆。,boiling;pan_frying;stewing,main,,
+R070,Caramelised new potato & coconut curry,D05,咖喱／炖煮,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/premium/caramelised-new-potato-coconut-curry,页面评分4.5/2，与L1一致。1kg新土豆盐水煮10–15分钟后切半/切四分之一；青豆同锅焯2–3分钟；芥末籽和孜然籽在油中煸香，加入红洋葱和土豆煎6–8分钟至上色；将椰奶顶部浓厚椰脂单独煮至浓缩变深色，再加入蒜、辣椒、姜、香菜梗、姜黄和garam masala，倒入剩余椰奶和青豆，煮3–4分钟至浓稠。配paratha或米饭。,boiling;pan_frying;stewing,main,,
+R071,Boulanger potatoes with bacon,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/boulanger-potatoes-bacon,页面显示评分4.4/8，与L1快照4.4/8一致；培根丁先在黄油中煎至金黄，土豆切薄片后与洋葱、培根和调味料混合，装入抹油烤盘并浇入鸡高汤，200°C/180°C fan烘烤约1小时45分钟，中途覆盖以防表面过深。页面说明适合搭配Sunday roast，作为配菜。,pan_frying;baking,side,,
+R072,"Jersey Royal, wild garlic & watercress tart with pink pickled onions",D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/us/recipes/jersey-royal-wild-garlic-watercress-tart-pink-pickled-onions,页面显示评分4.2/9，与L1一致；土豆盐水煮约10分钟，酥皮塔壳盲烤后填入野蒜、水芹、鸡蛋、奶油、ricotta及土豆，再烘烤35–40分钟。,boiling;baking,main,,
+R073,Cepelinai (meat & potato dumplings),D10,面食／土豆面团主食／饺类,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/cepelinai-meat-potato-dumplings,页面评分4.2/5，与L1一致。部分土豆切块水煮15分钟后压泥；其余生土豆细擦、挤出液体并回收沉淀淀粉，与熟土豆泥、淀粉混合；洋葱蒜煎软后与肉末、鸡蛋做馅，土豆混合物包裹肉馅塑成大型椭圆形饺团，盐水煮20–25分钟至浮起；煎培根和洋葱作浇头，配酸奶油。,boiling;mashing;pan_frying,main,,
+R074,Baby potatoes in sea salt with herb salsa,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/baby-potatoes-sea-salt-herb-salsa,页面评分4.1/9，与L1一致；600g整颗小土豆加盐水煮约40分钟，水分蒸发后形成薄盐壳，搭配罗勒、薄荷、欧芹、醋、橄榄油和蒜制成的香草莎莎。,boiling,side;snack_share,,
+R075,Greek-style roast lamb & new potatoes with tomato & olive sauce,D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/greek-style-roast-lamb-new-potatoes-with-tomato-olive-sauce,页面评分5.0/1，与L1一致。约2kg带骨羊腿切口并抹大蒜、柠檬皮、柠檬汁和牛至/百里香香草糊；1kg新土豆与橄榄油和剩余香草糊拌匀，羊腿置于土豆间，240°C烤20分钟后降至180°C继续烤约1–1小时15分钟，期间给羊腿淋汁并翻土豆；烤盘汁加入番茄、鸡高汤和黑橄榄小火煮10分钟，配羊腿、土豆、芦笋和沙拉。,roasting;baking;stewing,main,,
+R076,Air-fryer potato wedges,D08,薯条／薯角／脆薯制品,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/air-fryer-potato-wedges,页面评分4.8/30与L1一致；土豆切楔形后先浸泡、沥干并擦干，拌入油、烟熏红椒粉、牛至和洋葱粉，在空气炸锅200°C烹制30–40分钟并定时摇匀。,air_frying,side,,
+R077,Garlic chicken with herbed potatoes,D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/garlic-chicken-herbed-potatoes,页面当前评分4.3/9，L1快照4.4/9；评分数一致、均分相差0.1。土豆切半或切块先与腌料入烤盘烤约20分钟，再加入鸡肉、迷迭香和柠檬继续烤40–45分钟。保留L1原评分。,roasting;baking,main,,
+R078,Chilli potato stack with squash & garlic butter sauce,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/5042/chilli-potato-stack-with-squash-and-garlic-butter-,"页面标题为Crispy potato stacks with chilli, squash and garlic sauce，评分5.0/2，与L1一致。极薄土豆片在6个金属圈中与黄油高汤、香草、洋葱和辣椒分层，覆盖烤20分钟后揭盖再烤25分钟；南瓜另烤20–25分钟；蘑菇煎香后与taleggio奶酪放在土豆stack顶部，烤架下融化奶酪，配南瓜、炸鼠尾草和白葡萄酒黄油酱。页面称为素食冬季主菜。",baking;roasting;pan_frying;grilling,main,,
+R079,Triple-cooked roast potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/triple-cooked-roast-potatoes,页面显示评分3.9/8，与L1快照3.9/8一致；土豆切成约5厘米块后盐水煮6–8分钟，沥干晾干并摇晃使表面起绒，裹粗粒小麦粉或面粉，放入预热的牛脂/鹅油/植物油中烘烤，约20分钟后翻面，再烤约20分钟并进行最后一轮10–20分钟烘烤至金黄酥脆；页面将其作为节庆/圣诞餐配菜。,boiling;roasting;baking,side,,
+R080,Garlic roast lamb with hotpot potatoes,D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/garlic-roast-lamb-hotpot-potatoes,页面评分4.2/5，与L1一致。羊腿填入大蒜和迷迭香后190°C烘烤；洋葱在平底锅中煎软，另将切碎羊肩肉煎上色，与薄切土豆、胡萝卜、蒜、香草和面粉混合，加入羊肉高汤与伍斯特酱，覆盖后与羊腿同炉烘烤1小时，再揭盖烤45分钟至土豆金黄熟透。hotpot切块后与切片羊腿和肉汁同盘上桌。,roasting;pan_frying;baking;stewing,main,,
+R081,"Lemon, garlic & bay roasted potatoes",D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/lemon-garlic-bay-roast-potatoes,"页面标题显示为Lemon, garlic & bay roast potatoes（L1标题为Lemon, garlic & bay roasted potatoes，属于标题轻微变体）；页面评分4.5/7，与L1一致。土豆按大小切半或切四分之一，盐水煮10分钟后蒸干；烤盘中的油预热后放入土豆，加入大蒜和月桂叶，220°C烘烤40–45分钟，中途翻面并淋油，最后刨入柠檬皮。页面明确作为Sunday roast或Christmas dinner配菜。",boiling;roasting;baking,side,,
+R082,Hot paprika potatoes with garlic mayo,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/hot-paprika-potatoes-garlic-mayo,页面原文显示4.8 out of 5.4 ratings；L1快照为4.8/4，页面评分数量显示与L1不一致。按页面原文记录，不推测5.4的计数格式；均分4.8一致。土豆沸水煮5分钟，拌甜椒粉、孜然、辣椒粉和葵花籽油，200°C/180°C fan烘烤25–30分钟至金黄酥脆，配蛋黄酱、柠檬和大蒜制成的蘸酱。,boiling;roasting;baking,side,,
+R083,"Golden roasted potatoes, parsnips & garlic",D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/golden-roasted-potatoes-parsnips-garlic,页面评分5.0/3，与L1一致。800g小土豆保留整颗、大土豆切四分之一，与防风草块一起在沸盐水中煮3分钟后沥干；烤盘中的葵花籽油预热5分钟，土豆裹热油先烤25分钟，再加入防风草和蒜瓣继续烤30分钟，中途摇动烤盘。,boiling;roasting;baking,side,,
+R084,"Beef, red wine & potato pie",D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/premium/beef-red-wine-potato-pie,菜谱页与专题列表评分显示存在差异，L1原始评分快照保留；牛肉煎上色后与洋葱、胡萝卜、红酒和高汤慢炖约2–2.5小时；土豆切薄片短时水煮并铺入派底，再加入牛肉馅和自制酥皮烘烤。,pan_frying;stewing;boiling;baking,main,,
+R085,"Chicken, ham, leek & roast potato pie",D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/chicken-ham-leek-roast-potato-pie,页面评分4.5/12与L1一致；鸡肉煎上色后与火腿和烤土豆铺入派盘，韭葱炒软后加面粉、白葡萄酒和高汤煮成酱汁，倒入馅料并覆酥皮，烘烤至金黄。,pan_frying;stewing;baking,main,,
+R086,Curried aubergine & potato pie,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/curried-aubergine-potato-pie,页面当前评分3.6/31，L1记录3.7/31、31条；土豆块先轻柔煮熟，洋葱蒜煎香后加入茄子、咖喱粉、番茄和扁豆炖煮，转入烤盘后铺土豆并烘烤至表面上色。,boiling;pan_frying;stewing;baking,main,,
+R087,Chicken & broccoli potato-topped pie,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/chicken-broccoli-potato-topped-pie,页面评分4.7/16与L1一致；鸡肉煎至上色后与白酱制成馅料，土豆水煮后切片，拌入西兰花和豌豆的鸡肉馅装入烤盘，铺土豆片并烘烤至金黄。,pan_frying;boiling;stewing;baking,main,,
+R088,Fish pie with potato crust,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/3019687/fish-pie-with-potato-crust,页面评分4.7/6，与L1一致。土豆块水煮10–15分钟后压泥，加入肉豆蔻、奶油、黄油和蛋黄；黄油炒软青葱、茴香籽和八角，加入苦艾酒、鱼高汤和奶油制酱，三文鱼、鳕鱼和烟熏黑线鳕在酱汁中短暂汆熟，拌入豌豆、熟鸡蛋和香草；鱼馅装盘后覆盖土豆泥，200°C烘烤，小份15分钟或大份30分钟至金黄冒泡。,boiling;mashing;pan_frying;poaching;baking,main,,
+R089,One-pan roast chicken & potatoes,D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/one-pan-roast-chicken-potatoes,页面显示评分3.8/9，与L1一致；整鸡放入烤盘，周围铺半切新土豆、柠檬、洋葱、蒜和香草，烘烤至鸡肉熟透、土豆软熟并进一步烤脆。,roasting;baking,main,,
+R090,Hash browns with gruyère & pancetta,D06,成型薯饼／土豆蛋料理,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/hash-browns-gruyere-pancetta,页面评分4.3/4，与L1一致。土豆切大块盐水煮15分钟，蒸干冷却后切成1cm小丁；洋葱和大蒜低温焖煎15–20分钟，培根另煎至脆；土豆与培根、格鲁耶尔、欧芹、蛋液及洋葱混合，压入大平底锅中火煎15分钟，翻面再煎15分钟至两面金黄。,boiling;pan_frying,,brunch,
+R091,One-pan paprika fish & potato stew,D05,咖喱／炖煮,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/one-pan-paprika-fish-potato-stew,页面评分5.0/7，与L1一致。洋葱和2厘米土豆块在带盖浅锅中加油烹煮约5分钟，加入蒜、烟熏红椒粉和辣椒等炒香，加入柠檬汁、番茄和水及鱼高汤块，慢炖15–20分钟至土豆熟；再加入虾、白身鱼块和贻贝，加盖煮约8分钟至海鲜熟透。页面描述为seafood supper，配面包食用。,pan_frying;stewing,main,,
+R092,"One-pot green bean, potato & pesto pasta",D10,面食／土豆面团主食／饺类,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/premium/one-pot-green-bean-potato-pesto-pasta,页面评分4.0/4，与L1一致。350g小新土豆、400g penne/fusilli与1L热蔬菜高汤同锅煮沸后转小火煮15分钟，偶尔搅拌；加入200g青酱、四季豆和柠檬皮再煮2分钟，离火加盖静置5分钟，撒奶酪上桌。页面标注为快速营养的工作日晚餐。,boiling;stewing,main,,
+R093,Potato scones,D06,成型薯饼／土豆蛋料理,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/potato-scones,页面评分4.0/11与L1一致；土豆盐水煮熟压泥，与面粉、泡打粉、黄油、牛奶和鸡蛋混合成面糊，在平底锅中每面煎约3分钟至上色。,boiling;mashing;pan_frying,side,,
+R094,Potato skin tacos,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/potato-skin-tacos,页面评分3.8/5，与L1一致。烤土豆用叉子戳孔后微波5–10分钟至软，切半挖出薯肉；土豆皮刷橄榄油后高火烤架烤5–10分钟至酥脆；薯肉与切达芝士、fajita香料、葱和香菜梗压拌后填回土豆皮，配牛油果和红洋葱沙拉及酸奶油。页面称为两人份快速素食midweek meal。,microwaving;grilling;mashing,main,,
+R095,Red & white potato salad with pickled onions,D09,沙拉,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/red-white-potato-salad-pickled-onions,页面评分3.5/4，与L1一致。红皮新土豆在盐水中煮约15分钟，蒸干后切块，与醋腌红洋葱拌匀并冷却；酸奶油、蛋黄酱和芥末调成酱汁，加入芹菜、酸黄瓜和莳萝，拌入冷土豆后至少冷藏1小时。,boiling,side,,
+R096,New potato & rosemary focaccia,D11,面包／发酵烘焙,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/new-potato-rosemary-focaccia,页面评分4.0/4，与L1一致。新土豆沸水煮15分钟后冷却；酵母、温水、盐和橄榄油混合面粉揉成光滑面团，发酵1小时至两倍大；面团铺入烤盘，嵌入切成楔块的熟土豆和迷迭香，再醒发45分钟，200°C/180°C fan烘烤30–35分钟至金黄，出炉再淋橄榄油。,boiling;fermenting;baking,side,,bread
+R097,"Asparagus with peas, mint & Jersey Royals in wild garlic butter",D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/asparagus-peas-mint-jersey-royals-wild-garlic-butter,页面评分4.3/4，与L1一致。Jersey Royal土豆沸水煮8–10分钟；杏仁干锅烘香；豌豆用沸水浸30秒后冰镇；芦笋在带盖平底锅中少油焖约4分钟后冰镇；锅中融化野蒜薄荷黄油和柠檬汁，将土豆、芦笋和豌豆拌热，撒柠檬皮和杏仁。页面标明4人份配菜。,boiling;steaming;pan_frying,side,,
+R098,"Cheese, leek & potato pide",D11,面包／发酵烘焙,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/cheese-leek-potato-pide,页面评分4.0/2，与L1一致。面粉、酵母、水和橄榄油揉成面团，冷藏隔夜发酵；韭葱烤至外层焦香，黄油、面粉、牛奶和奶酪制成浓稠奶酪酱；土豆切约1mm薄片，在160°C油中炸3–4分钟；面团分成六份擀成长椭圆，铺酱、芝麻、牛至和韭葱，折边捏成船形，在240°C烘烤12分钟；出炉后刷黄油，中央放炸土豆片并撒碎奶酪。页面称pide为Turkish pizza/boat-shaped tart。,fermenting;roasting;deep_frying;baking,main,,
+R099,Air fryer garlic & oregano lamb leg with crispy new potatoes,D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/air-fryer-garlic-oregano-lamb-leg-with-crispy-new-potatoes,页面评分4.0/2，与L1一致。1–1.2kg带骨半条羊腿切口塞入蒜片，抹橄榄油、牛至、盐胡椒和柠檬汁；空气炸锅200°C先炸15分钟，再降至180°C炸45分钟，中途翻羊腿；羊腿取出静置10分钟，土豆撒帕尔马或佩科里诺奶酪及柠檬皮后继续空气炸5–8分钟至酥脆金黄。,air_frying,main,,
+R100,Indian oven chips,D08,薯条／薯角／脆薯制品,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/indian-oven-chips,页面当前评分4.5/16，L1记录4.45/16、16条；土豆切成粗薯条后在姜黄盐水中短煮，冷却后拌入姜、蒜、茴香籽和辣椒粉调味油，分两阶段烤至酥脆金黄。,boiling;roasting;baking,side,,
+R101,"Gnocchi with parsley, butter & samphire",D10,面食／土豆面团主食／饺类,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/gnocchi-parsley-butter-samphire,页面评分4.8/11，与L1一致。900g面粉质土豆带皮沸水煮40–50分钟至软，去皮并过筛/ricer压泥；趁热加入盐、黄油、鸡蛋和225–280g面粉揉成柔软微黏面团；搓成直径约2.5cm长条并切成约2cm小块；gnocchi分批沸水煮2–3分钟至浮起；红葱头和大蒜在黄油中煎软5–6分钟，加入海蓬子再煮4–6分钟，拌入gnocchi和欧芹上桌。,boiling;mashing;pan_frying,main,,
+R102,Rumbledethumps,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/rumbledethumps,页面评分4.8/9，与L1一致；土豆和芜菁甘蓝盐水煮熟压泥，卷心菜另煮后拌入，加入煎软洋葱，装入耐热盘撒切达芝士，200°C烘烤25–30分钟。,boiling;mashing;pan_frying;baking,side,,
+R103,Air fryer roast potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/air-fried-roast-potatoes,页面当前评分4.5/24，L1记录4.55/24、24条；马铃薯切成均匀块后蒸或小火煮5分钟沥干，拌油后放入空气炸锅190°C约30分钟，再按上色情况延长5–10分钟。,steaming;boiling;air_frying,side,,
+R104,Air fryer French fries,D08,薯条／薯角／脆薯制品,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/us/recipes/air-fryer-french-fries,页面显示评分3.6/9，L1记录3.65/9，评分数相同；页面仅显示一位小数，视为精度差异，保留L1原值。使用450g冷冻French fries，200°C空气炸约15–20分钟，中途翻动至金黄酥脆。,air_frying,side,,
+R105,Goat's cheese & bacon rosti,D06,成型薯饼／土豆蛋料理,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/goats-cheese-bacon-rosti,页面评分5.0/7，与L1一致。土豆带皮煮20–25分钟，冷却去皮后粗擦；洋葱和培根丁在平底锅中煎7–8分钟，拌入土豆和鼠尾草；一半土豆混合物铺入平底锅，撒山羊奶酪后以剩余土豆覆盖压实，中火煎约8分钟后翻面，再煎约8分钟。页面建议切楔形并搭配蔬菜食用，描述为warming supper。,boiling;pan_frying,main,,
+R107,Crispy hash browns,D06,成型薯饼／土豆蛋料理,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/us/recipes/hash-browns,页面评分3.9/33与L1一致；土豆先水煮10分钟后冷却粗擦，拌入融化黄油并分成小饼，最后在油和黄油中两面煎至金黄酥脆。,boiling;pan_frying,side,,
+R108,Potato soup,D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/potato-soup,页面显示4.3；L1原始快照4.25/4（4条）。页面评分文字存在显示精度/数量异常，不覆盖L1。土豆和胡萝卜与月桂叶、多香果在高汤中炖煮至软；洋葱煎软并加入面粉制成roux，调入汤中继续炖煮至土豆崩解、汤体浓稠。,stewing;pan_frying,main,,
+R109,"Chunky sweetcorn, haddock & potato soup",D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/chunky-sweetcorn-haddock-potato-soup,页面评分5.0/13与L1一致；洋葱和培根用黄油炒软，加入土豆略炒后加高汤煮至软，随后加入玉米粒和烟熏黑线鳕煮熟，最后加入奶油和欧芹。,pan_frying;stewing,main,,
+R110,"Leek, fennel & potato soup with cashel blue cheese",D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/leek-fennel-potato-soup-cashel-blue-cheese,页面评分5.0/15与L1一致；蔬菜黄油焖软后加高汤和蒜慢煮至软，加入奶油冷却后打成细腻汤泥，回锅加热并撒核桃和蓝纹奶酪。,pan_frying;stewing;mashing,main,,
+R111,"Leek, kale & potato soup topped with shoestring fries",D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/leek-kale-potato-soup-topped-shoestring-fries,页面评分4.3/27与L1一致；一颗土豆切成细丝烤成shoestring fries；其余土豆与韭葱炒软后加高汤煮熟，加入羽衣甘蓝，再以手持搅拌器打成汤，最后放上薯丝。,roasting;pan_frying;stewing;mashing,main,,
+R112,French fries,D08,薯条／薯角／脆薯制品,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/french-fries,页面评分4.0/7，与L1一致。土豆切成1厘米厚条，冷水浸泡至少2小时去淀粉并擦干；140°C分批初炸约6分钟至熟且浅金黄，升至180°C复炸2–3分钟至酥脆，立即撒海盐。页面标明4人份配菜，也可作为零食。,deep_frying,side;snack_share,,
+R113,Miso leek & potato soup with sesame cheese dunkers,D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/premium/miso-leek-potato-soup-with-sesame-cheese-dunkers,页面当前显示4.3/9；L1快照为4.4/10，评分均值和评分数均有差异，可能为页面后续数据变化；保留L1原始快照，不覆盖。步骤为韭葱煎软、土豆高汤煮熟、味噌加入后打成汤，另制芝麻奶酪吐司条。,pan_frying;stewing;mashing;grilling,main,,
+R114,Peppered potato soup,D01,汤羹,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/peppered-potato-soup,页面显示评分3.8/11；L1记录3.75/11，评分数相同，页面只显示一位小数，视为显示精度差异，不覆盖L1。韭葱和香草黄油焖软，加入土豆块和高汤慢煮至土豆将散，加入奶油后用手持搅拌器打顺滑。,pan_frying;stewing;mashing,main,,
+R115,"Artichoke, garlic & potato mash",D07,土豆泥／泥状土豆制品,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/artichoke-garlic-potato-mash,仓库此前页面评分记录4.7/3；本次页面评分原文为“4.7 out of 5.3 ratings”，存在显示异常，不推测其含义。L1原始快照4.65/3保持不变。500g红皮土豆切块盐水煮约15分钟，沥干后加入黄油和牛奶压泥并拌入欧芹；洋蓟心擦干后煎蒜，再加入洋蓟煎至金黄，将部分洋蓟压入土豆泥，顶部放剩余洋蓟。,boiling;mashing;pan_frying,side,,
+R116,"Pollock, beetroot & potato traybake with lemony crème fraîche",D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/pollock-beetroot-potato-traybake-lemony-creme-fraiche,页面当前评分4.3/17，L1记录4.35/17、17条；土豆片先与茴香籽和橄榄油烘烤，再加入甜菜根继续烤，最后放入科力鱼片烘烤至熟，配柠檬酸奶油。,roasting;baking,main,,
+R117,"Honey mustard salmon, potato and long-stem broccoli traybake",D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/honey-mustard-salmon-potato-and-tenderstem-traybake,页面当前评分4.7/18，L1记录4.65/18、18条；新土豆和西兰花先水煮，沥干后与三文鱼一起放入烤盘，鱼肉刷蜂蜜芥末油酱后入烤箱烘烤。,boiling;roasting;baking,main,,
+R118,"Trout, potato & olive traybake with parsley & lemon green sauce",D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/premium/trout-potato-olive-traybake-with-parsley-lemon-green-sauce,页面评分4.5/10，与L1一致；步骤显示土豆先烤，再与西兰花、橄榄及鳟鱼完成烘烤并共同上桌。,roasting;baking,main,,
+R119,Lemon & herb chicken traybake with butter beans & potato wedges,D02,完整肉鱼土豆主菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/lemon-herb-chicken-traybake-with-butter-beans-potato-wedges,页面评分4.3/18与L1一致；土豆切楔形并单独铺盘，洋葱蒜炒软后加入番茄和黄油豆炖成底料，鸡腿置于其上并与土豆楔块一起烘烤。,pan_frying;stewing;roasting;baking,main,,
+R120,BBQ beans with mashed potato tops,D03,派／塔／焗烤与复合烘焙菜,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/11689/bbq-beans-with-mashed-potato-tops,页面评分3.6/12与L1一致；洋葱芹菜炒软后加培根、蒜、番茄和醋糖熬浓，拌入白豆；土豆另行煮熟压泥，加牛奶和奶油奶酪后覆在豆类上，最后微波加热而非烤箱烘烤。,pan_frying;stewing;boiling;mashing;microwaving,main,,
+R121,Hasselback roast potatoes,D04,整颗／块状土豆菜式,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/hasselback-roast-potatoes,页面评分4.8/5，与L1一致。土豆保持整颗，以两把木勺作限位，沿长度方向每隔数毫米切深缝但不切断底部；与植物油、大蒜、迷迭香和盐胡椒拌匀，切缝朝上放入浅烤盘，220°C烘烤约1小时至熟软金黄，中途翻动并淋油。,roasting;baking,side,,
+R122,Black bean potato nachos,D13,土豆片底的nachos／分享拼盘,人工终审已确认-纳入正式分类,https://www.bbcgoodfood.com/recipes/black-bean-potato-nachos,页面评分原文显示“4.5 out of 5.4 ratings”，存在显示异常；L1原始评分快照4.5/4保持不变。700g土豆切成薄圆片，刷橄榄油、撒烟熏红椒粉，220°C/200°C fan烤10–15分钟至酥脆；将一半薯片、黑豆和切达奶酪分层放入耐热盘，再重复一层，200°C烘烤10分钟至奶酪融化；顶部加红椒莎莎和香菜。页面明确称为party或movie night的vegetarian sharing dish。,roasting;baking,snack_share,,
