@@ -1,0 +1,11 @@
+rank_by_rating_count,recipe_id,recipe_name_original,dish_form_code,dish_form_category,rating_out_of_5,rating_count,total_time_minutes,difficulty_original,source_page,source_site,evidence_url
+1,R001,Leek & potato soup (Vichyssoise),D01,汤羹,4.8,528,45,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/1731/darina-allens-winter-leek-and-potato-soup
+2,R002,"Creamy salmon, leek & potato sheet-pan bake",D02,完整肉鱼土豆主菜,4.7,527,40,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/creamy-salmon-leek-potato-traybake
+3,R004,Dauphinoise potatoes,D03,派／塔／焗烤与复合烘焙菜,4.5,470,65,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/dauphinoise-potatoes
+4,R003,"Leek, bacon & potato soup",D01,汤羹,4.8,415,60,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/3505/leek-bacon-and-potato-soup
+5,R066,One-pot mushroom & potato curry,D05,咖喱／炖煮,4.3,396,30,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/one-pot-mushroom-potato-curry
+6,R006,Vegan shepherd's pie,D03,派／塔／焗烤与复合烘焙菜,4.1,142,110,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/vegan-shepherds-pie
+7,R007,"Cauliflower, egg & potato curry",D05,咖喱／炖煮,4.6,134,60,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/1436/cauliflower-egg-and-potato-curry
+8,R008,Potato & Savoy cabbage soup with bacon,D01,汤羹,4.5,132,20,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/potato-savoy-cabbage-soup-bacon
+9,R009,Asparagus & new potato frittata,D06,成型薯饼／土豆蛋料理,4.6,129,22,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/asparagus-new-potato-frittata
+10,R010,Cauliflower & potato curry,D05,咖喱／炖煮,4.1,123,55,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/cauliflower-potato-curry
