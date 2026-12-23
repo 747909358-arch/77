@@ -7,7 +7,7 @@
 ## 文件处理
 
 - 历史文件已归档为 `potato_preference_L2_legacy_7cat.csv`，保留原始七类数值，不再作为当前分析表。
-- 当前正式 `potato_preference_L2_derived.csv` 暂不生成，等待 122 条人工分类/样本资格裁决和 D 类冻结。
+- 当前正式 `potato_preference_L2_derived.csv` 暂不生成；截至2026-12-23，24/122条已人工终审确认，98条仍待复核或专项裁决。须待122条逐条完成人工分类/样本资格裁决并冻结D类体系后生成。
 - `potato_recipe_ranking_L2.csv` 只用于评分数量排序；其旧类别字段已明确标为 legacy，并附候选 D 类字段。评分数量排名不等于类别偏好统计。
 
 ## 重算门禁
