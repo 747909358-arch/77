@@ -47,7 +47,7 @@
 ## 4. 辅助标签的值域与取证
 
 ### 烹饪方式 `cooking_method_tags`（多选）
-建议受控值：`boiling`、`roasting`、`deep_frying`、`air_frying`、`pan_frying`、`baking`、`stewing`、`mashing`、`grilling`、`steaming`、`mixed`、`unknown`。
+建议受控值：`boiling`、`roasting`、`deep_frying`、`air_frying`、`pan_frying`、`baking`、`stewing`、`mashing`、`grilling`、`steaming`、`microwaving`、`mixed`、`unknown`。
 只有原菜谱步骤明确支持时才赋值；一条菜谱可多选。若包含多个关键步骤，记录各具体方法，不用`mixed`取代可识别的具体方法。
 
 ### 餐桌角色 `meal_role_tags`（多选）
