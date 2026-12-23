@@ -15,6 +15,7 @@
 | potato_preference_L2_derived.csv | L2 | 一个菜式类别 | 暂基于111条已赋七类标签的L1记录计算，仍待人工复核 |
 | potato_recipe_coding_review.csv | L1复核清单 | 一条待复核菜谱 | 记录现有七类未覆盖或标题信息不足的条目及页面证据 |
 | potato_category_boundary_audit.csv | L1复核辅助表 | 一条类别边界待核验菜谱 | 记录已赋初始类别但分类边界需核查的条目、原菜谱步骤和候选处理 |
+| potato_category_taxonomy_revision_proposal.md | 分类体系提案 | 候选类别及其编码规则 | 提出按最终成品形态设置主类别、另设烹饪方式辅助标签的讨论稿；未获人工确认前不用于L1/L2 |
 | potato_recipe_ranking_L2.csv | L2 | 一条菜谱 | 按页面评分数量降序排名，覆盖122条L1记录；相同评分数使用竞赛排名（1,2,2,4） |
 
 | POTATO-BBC-L2-002 | L2 | POTATO-BBC-L1-001/002/003/004/005/006（122条菜谱） | 一行一条菜谱 | 按rating_count降序排序；并列值使用竞赛排名 | 公式派生 | 本项目L1基础表 |
