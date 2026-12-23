@@ -1,14 +1,14 @@
 recipe_id,recipe_name_original,current_L1_category,proposed_dish_form_code_v1,proposed_dish_form_category_v1,assignment_status,candidate_basis,evidence_status,decision_note,evidence_url,evidence_summary,verified_cooking_method_tags,verified_meal_role_tags,evidence_detail_status
-R001,Leek & potato soup (Vichyssoise),汤羹,D01,汤羹,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,,,not_verified,not_verified,未逐条核验
-R002,"Creamy salmon, leek & potato sheet-pan bake",烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,,,not_verified,not_verified,未逐条核验
-R003,"Leek, bacon & potato soup",汤羹,D01,汤羹,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。,,,not_verified,not_verified,未逐条核验
-R004,Dauphinoise potatoes,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,,,not_verified,not_verified,未逐条核验
+R001,Leek & potato soup (Vichyssoise),汤羹,D01,汤羹,页面步骤已核验-待人工复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,https://www.bbcgoodfood.com/recipes/1731/darina-allens-winter-leek-and-potato-soup,页面评分4.8/528与L1一致；最终为韭葱土豆汤，步骤为黄油焖软蔬菜、加高汤煮沸后慢煮并打成细腻汤羹。,stewing;mashing,not_verified,页面评分与L1一致；原菜谱页面步骤已核验
+R002,"Creamy salmon, leek & potato sheet-pan bake",烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,页面步骤已核验-待人工复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,https://www.bbcgoodfood.com/recipes/creamy-salmon-leek-potato-traybake,页面评分4.7/527与L1一致；三文鱼、韭葱和土豆共同构成traybake，土豆先水煮再烤，最后与奶油韭葱和三文鱼一起烤/炙烤。,boiling;roasting;pan_frying;grilling,main,页面评分与L1一致；原菜谱页面步骤已核验
+R003,"Leek, bacon & potato soup",汤羹,D01,汤羹,页面步骤已核验-待人工复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。,https://www.bbcgoodfood.com/recipes/3505/leek-bacon-and-potato-soup,页面评分4.8/415与L1一致；培根和洋葱先煎香，加入韭葱土豆及高汤炖煮，最后搅打成汤。,pan_frying;stewing;mashing,not_verified,页面评分与L1一致；原菜谱页面步骤已核验
+R004,Dauphinoise potatoes,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,页面步骤已核验-待人工复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,https://www.bbcgoodfood.com/recipes/dauphinoise-potatoes,页面评分4.5/470与L1一致；薄切土豆在奶油中预煮后分层入烤箱烘烤，成品为dauphinoise焗烤土豆。,boiling;baking,side,页面评分与L1一致；原菜谱页面步骤已核验
 R005,Mushroom & potato soup,汤羹,D01,汤羹,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。,,,not_verified,not_verified,未逐条核验
-R006,Vegan shepherd's pie,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,,,not_verified,not_verified,未逐条核验
-R007,"Cauliflower, egg & potato curry",咖喱/炖煮,D05,咖喱／炖煮,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,,,not_verified,not_verified,未逐条核验
-R008,Potato & Savoy cabbage soup with bacon,汤羹,D01,汤羹,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。,,,not_verified,not_verified,未逐条核验
-R009,Asparagus & new potato frittata,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,,,not_verified,not_verified,未逐条核验
-R010,Cauliflower & potato curry,咖喱/炖煮,D05,咖喱／炖煮,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,,,not_verified,not_verified,未逐条核验
+R006,Vegan shepherd's pie,焗烤/派,D03,派／塔／焗烤与复合烘焙菜,页面步骤已核验-待人工复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,https://www.bbcgoodfood.com/recipes/vegan-shepherds-pie,页面评分4.1/142与L1一致；土豆水煮、部分压泥，蔬菜馅料铺入派盘后覆土豆并烘烤，成品为shepherd's pie。,boiling;mashing;baking,main,页面评分与L1一致；原菜谱页面步骤已核验
+R007,"Cauliflower, egg & potato curry",咖喱/炖煮,D05,咖喱／炖煮,页面步骤已核验-待人工复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,https://www.bbcgoodfood.com/recipes/1436/cauliflower-egg-and-potato-curry,页面评分4.6/134与L1一致；洋葱香料及土豆先炒，再加入椰奶等慢炖成咖喱，最后加入熟鸡蛋。,pan_frying;stewing,not_verified,页面评分与L1一致；原菜谱页面步骤已核验
+R008,Potato & Savoy cabbage soup with bacon,汤羹,D01,汤羹,页面步骤已核验-待人工复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。,https://www.bbcgoodfood.com/recipes/potato-savoy-cabbage-soup-bacon,页面评分4.5/132与L1一致；蔬菜土豆与高汤煮软并打成汤，另配煎/烤脆培根。,pan_frying;stewing;mashing;grilling,not_verified,页面评分与L1一致；原菜谱页面步骤已核验
+R009,Asparagus & new potato frittata,煎炒/薯饼/蛋料理,D06,成型薯饼／土豆蛋料理,页面步骤已核验-待人工复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,https://www.bbcgoodfood.com/recipes/asparagus-new-potato-frittata,页面评分4.6/129与L1一致；土豆先水煮，洋葱在煎锅中炒软，加入蛋液、芦笋和土豆后烤架加热定型。,boiling;pan_frying;grilling,main,页面评分与L1一致；原菜谱页面步骤已核验
+R010,Cauliflower & potato curry,咖喱/炖煮,D05,咖喱／炖煮,页面步骤已核验-待人工复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,https://www.bbcgoodfood.com/recipes/cauliflower-potato-curry,页面合集评分4.1/123与L1一致；土豆与花椰菜、番茄和香料在锅中加盖慢煮，页面称其为素食一锅主菜。,stewing,main,页面评分与L1一致；原菜谱页面步骤已核验
 R011,Curried chicken & new potato sheet-pan bake,烤盘/肉鱼搭配主菜,D02,完整肉鱼土豆主菜,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,,,not_verified,not_verified,未逐条核验
 R012,Air fryer baked potatoes,烘烤/整颗/切花,D04,整颗／块状土豆菜式,待逐条证据复核,提案已有样本映射,候选映射-待逐条核验,沿用此前47条记录的既有单标签编码，本轮未改写。,,,not_verified,not_verified,未逐条核验
 R013,Minty pea & potato soup,汤羹,D01,汤羹,待逐条证据复核,按现有L1类别推导的补充候选（未验证）,未核验-旧类别推导,沿用此前47条记录的既有单标签编码，本轮未改写。,,,not_verified,not_verified,未逐条核验
