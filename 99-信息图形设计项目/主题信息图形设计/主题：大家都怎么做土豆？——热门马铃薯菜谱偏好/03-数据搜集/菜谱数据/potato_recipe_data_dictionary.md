@@ -14,6 +14,9 @@
 | potato_recipe_tags_L1.csv | L1 | 一条菜谱与一个饮食标签的关系 | 一菜谱可对应多行 |
 | potato_preference_L2_derived.csv | L2 | 一个菜式类别 | 暂基于111条已赋七类标签的L1记录计算，仍待人工复核 |
 | potato_recipe_coding_review.csv | L1复核清单 | 一条待复核菜谱 | 记录现有七类未覆盖或标题信息不足的条目 |
+| potato_recipe_ranking_L2.csv | L2 | 一条菜谱 | 按页面评分数量降序排名，覆盖122条L1记录；相同评分数使用竞赛排名（1,2,2,4） |
+
+| POTATO-BBC-L2-002 | L2 | POTATO-BBC-L1-001/002/003/004/005/006（122条菜谱） | 一行一条菜谱 | 按rating_count降序排序；并列值使用竞赛排名 | 公式派生 | 本项目L1基础表 |
 
 ## L0–L3 数据血缘
 | dataset_id | data_level | source_dataset_id | record_grain | transformation | evidence_status | source_reference |
@@ -48,6 +51,7 @@
 | dietary_tag | 字符串 | 饮食标签 | 每行一个标签 | 标签关系表，页面转录 |
 
 ## L2计算口径
+- 排名表：按rating_count降序排列；相同rating_count赋相同竞赛排名，下一名次按排序位置跳号；并列时按recipe_id升序稳定排序展示。
 - 菜谱数：类别内recipe_id去重计数。
 - 评分数合计：类别内rating_count求和。
 - 平均评分：类别内rating_out_of_5算术平均。
