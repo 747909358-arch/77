@@ -16,11 +16,11 @@
 |---|---|---|---|
 | `potato_recipes_L1_base.csv` | L1 | 一条菜谱 | 原始采集快照；122条；不覆盖 |
 | `potato_recipe_tags_L1.csv` | L1 | 一条菜谱与一个饮食标签的关系 | 多值饮食标签拆行 |
-| `potato_recipe_reclassification_register_v1.csv` | 人工终审登记与证据记录 | 一条菜谱 | 122条记录；121条已人工终审纳入并赋D类，R106排除；阶段04冻结前的当前裁决依据 |
+| `potato_recipe_reclassification_register_v1.csv` | 人工终审登记与证据记录 | 一条菜谱 | 122条记录；121条已人工终审纳入并赋D类，R106排除；含辅助标签规范化字段；仍是过程登记，不是冻结版编码表 |
 | `potato_recipe_candidate_coding_review_122.csv` | 历史审查 | 一条菜谱 | F01–F12旧候选映射审计，不作为当前分类规则 |
 | `potato_taxonomy_structural_review.md` | 历史审查 | 一次结构审查 | F01–F12旧体系问题记录，供追溯 |
 | `potato_dish_form_taxonomy_v1.md` | 工作规则 | 一套分类规则 | D01–D13规则v1.0；D12已撤销 |
-| `potato_dish_form_taxonomy_v1.1_review.md` | 审查稿 | 一套边界澄清建议 | 解释D03/D04/D06/D11/D13边界；待人工确认 |
+| `potato_dish_form_taxonomy_v1.1_review.md` | 审查稿 | 一套边界澄清建议 | 解释D03/D04/D06/D11/D13边界；主类别人工终审已完成，辅助标签值域已规范化；仍非冻结编码手册 |
 | `potato_manual_adjudication_queue_v1.md` | 人工裁决队列 | 一条重点争议/例外 | 汇总专项边界、评分和样本资格裁决 |
 | `potato_recipe_ranking_L2.csv` | L2 | 一条菜谱 | 按评分数量排序；122条；类别旧字段标为legacy并附D类候选 |
 | `potato_preference_L2_legacy_7cat.csv` | 历史L2 | 一个旧类别 | 旧七类汇总，分母5,135；不可用于当前图表 |
@@ -69,7 +69,7 @@ D12已撤销并并入D04，当前有效类别为D01–D11与D13，共12类。以
 |---|---|---|---|---|---|---|
 | POTATO-BBC-L1-001/006 | L1 | BBC Good Food 合集分页 | 一行一条可评分菜谱 | 页面字段转录与标准化 | 页面列表字段直接转录 | https://www.bbcgoodfood.com/recipes/collection/potato-recipes |
 | POTATO-BBC-TAGS-001 | L1 | POTATO-BBC-L1-001/006 | 一行一条菜谱—标签关系 | 将多值饮食标签拆为多行 | 页面字段转录与关系拆分 | 同上 |
-| POTATO-BBC-REVIEW-001 | 候选复核 | POTATO-BBC-L1-001/006 | 一行一条菜谱 | 页面步骤核验、候选D类映射 | 页面证据登记，待人工终审 | `potato_recipe_reclassification_register_v1.csv` |
+| POTATO-BBC-REVIEW-001 | 人工终审登记 | POTATO-BBC-L1-001/006 | 一行一条菜谱 | 页面步骤核验、D类人工终审及辅助标签整理 | 121条已确认纳入，R106排除；过程登记尚未冻结 | `potato_recipe_reclassification_register_v1.csv` |
 | POTATO-BBC-RANK-001 | L2 | POTATO-BBC-L1-001/006 | 一行一条菜谱 | 按rating_count降序排序；并列使用竞赛排名 | 公式派生 | 本项目L1基础表 |
 | POTATO-BBC-CATEGORY-L2 | L2 | POTATO-BBC-L1-001/006 | 一行一个D类 | 分类聚合、均值、加权均值、占比 | **待人工冻结后生成** | 本项目L1及冻结编码表 |
 
