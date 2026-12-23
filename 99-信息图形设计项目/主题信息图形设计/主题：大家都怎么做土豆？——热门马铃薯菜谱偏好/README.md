@@ -25,6 +25,8 @@
 - [类别派生统计表 L2（暂定）](./03-数据搜集/菜谱数据/potato_preference_L2_derived.csv)
 - [评分数量排名表 L2](./03-数据搜集/菜谱数据/potato_recipe_ranking_L2.csv)
 - [类别编码复核清单](./03-数据搜集/菜谱数据/potato_recipe_coding_review.csv)
+- [F01–F12候选分类覆盖审计](./03-数据搜集/菜谱数据/potato_taxonomy_coverage_audit.md)
+- [候选分类覆盖审计明细 CSV](./03-数据搜集/菜谱数据/potato_taxonomy_coverage_audit.csv)
 - [数据逻辑判型与裁决](./02-主题内容分析/数据逻辑判型与裁决.md)
 - [类别编码记录与人工复核要求](./03-数据搜集/菜谱数据/potato_category_coding_notes.md)
 
