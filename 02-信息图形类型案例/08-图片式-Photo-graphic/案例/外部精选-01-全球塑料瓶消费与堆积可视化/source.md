@@ -4,7 +4,7 @@
 
 - 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `assets/alternative-open-license-01.jpg`，许可与 SHA-256 见下方 Imported asset 记录。
 - 作品线索：Reuters Graphics；作者 Simon Scarr、Marco Hernandez、Manas Sharma；获奖页链接见下方。
-- 权利边界：原作图像再分发许可未核实。当前仓库文件存在不代表取得复制、公开托管或再发布授权；不得标记为开放许可。
+- 权利边界：Reuters 原作图像再分发许可未核实，因此已移除；当前 CC0 塑料瓶照片为独立补充素材，不代表 Reuters 原作授权。
 
 
 - 作品/项目：全球塑料瓶消费与堆积可视化（Drowning in Plastic）
