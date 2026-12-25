@@ -4,7 +4,7 @@
 项目：大家都怎么做土豆？——热门马铃薯菜谱偏好  
 当前正式分析样本：121条；原始L1快照：122条；R106排除。
 
-> 本文件为当前数据字典与逻辑口径的权威版本。旧版 `potato_recipe_data_dictionary.md` 保留作过程档案，其“L2待生成/5,200评分数”等旧状态不再适用。
+> 本文件为当前数据字典与逻辑口径的权威版本。旧版 `potato_recipe_data_dictionary.md` 保留作过程档案，其“L2待生成/5,200条评分数”等旧状态不再适用。
 
 ## 1. 数据范围与口径
 - 来源：BBC Good Food Potato recipe ideas合集及对应单条菜谱页面。
@@ -20,56 +20,61 @@
 | dataset_id | data_level | source_dataset_id | record_grain | transformation | evidence_status | source_reference |
 |---|---|---|---|---|---|---|
 | POTATO-BBC-L0-SOURCE | L0 | BBC Good Food Potato recipe ideas | 合集页面/单条菜谱页面 | 记录来源URL、页面可见字段与采集快照；未将原站照片或完整正文复制为公开资产 | 来源页面可追溯；合集125与L1 122的2条差异仍未定位 | `https://www.bbcgoodfood.com/recipes/collection/potato-recipes` |
-| POTATO-BBC-L1-RECIPES | L1 | POTATO-BBC-L0-SOURCE | 一行一条可评分菜谱 | 人工转录并规范化菜名、页面评分、评分数量、总用时、难度与来源字段 | 122条原始快照；不覆盖 | `03-数据搜集/菜谱数据/potato_recipes_L1_base.csv` |
-| POTATO-BBC-L1-TAGS | L1 | POTATO-BBC-L1-RECIPES | 一行一条菜谱—饮食标签关系 | 将页面多值标签拆为关系记录 | 133条关系记录；允许一条菜谱对应多个标签 | `03-数据搜集/菜谱数据/potato_recipe_tags_L1.csv` |
+| POTATO-BBC-L1-RECIPES | L1 | POTATO-BBC-L0-SOURCE | 一行一条可评分菜谱 | 人工转录并保留原始页面字段 | 122条原始快照；不覆盖 | `03-数据搜集/菜谱数据/potato_recipes_L1_base.csv` |
+| POTATO-BBC-L1-TAGS | L1 | POTATO-BBC-L1-RECIPES | 一行一条菜谱—饮食标签关系 | 将页面多值饮食标签拆为关系记录 | 133条关系记录；允许一条菜谱对应多个标签 | `03-数据搜集/菜谱数据/potato_recipe_tags_L1.csv` |
 | POTATO-BBC-L1-ADJUDICATION | L1人工终审 | POTATO-BBC-L1-RECIPES | 一行一条菜谱 | 根据菜谱页面配料/步骤证据进行样本资格与D类人工终审 | 121条纳入，R106排除；开放待复核0 | `03-数据搜集/菜谱数据/potato_recipe_reclassification_register_v1.csv` |
 | POTATO-BBC-L1-FROZEN-CODE | L1冻结编码 | POTATO-BBC-L1-ADJUDICATION | 一行一条菜谱 | 将人工终审结果固化为D类代码与纳入/排除状态 | 122条登记；121条有效编码，R106排除；保留版本 | `03-数据搜集/菜谱数据/potato_recipe_Dcode_frozen_v1.csv` |
-| POTATO-BBC-L2-CATEGORY | L2 | POTATO-BBC-L1-FROZEN-CODE | 一行一个有效D类 | 按D类聚合菜谱数、评分数量、占比、加权评分与平均用时 | 12行；类别菜谱数合计121，累计评分数合计5,195 | `03-数据搜集/菜谱数据/potato_preference_L2_category_summary_v1.csv` |
-| POTATO-BBC-L2-RANK | L2 | POTATO-BBC-L1-RECIPES | 一行一条有效菜谱 | 按累计评分数量降序排名；用于Top10选取 | 121行有效样本；不改变L1原始顺序 | `03-数据搜集/菜谱数据/potato_preference_L2_recipe_ranked_v1.csv` |
+| POTATO-BBC-L2-CATEGORY | L2 | POTATO-BBC-L1-FROZEN-CODE | 一行一个有效D类 | 按D类聚合菜谱数、评分数量、占比、均值、加权均值与用时 | 12行；类别菜谱数合计121，累计评分数合计5,195 | `03-数据搜集/菜谱数据/potato_preference_L2_category_summary_v1.csv` |
+| POTATO-BBC-L2-RANK | L2 | POTATO-BBC-L1-RECIPES | 一行一条有效菜谱 | 按累计评分数量降序排名 | 121行有效样本；不改变L1原始顺序 | `03-数据搜集/菜谱数据/potato_preference_L2_recipe_ranked_v1.csv` |
 | POTATO-BBC-L2-TOP10 | L2 | POTATO-BBC-L2-RANK | 一行一条Top10菜谱 | 从完整排行取前10条 | 10行；累计评分数量合计2,996 | `03-数据搜集/菜谱数据/potato_preference_L2_top10_v1.csv` |
 | POTATO-BBC-L3-VISUAL | L3 | POTATO-BBC-L2-CATEGORY / POTATO-BBC-L2-TOP10 | 一张图表或一张最终长图 | 将冻结L2转为4组图表、12类图鉴、Top10与最终长图 | v9.1已由项目负责人认可；二进制文件本体尚待GitHub上传 | `06-最终完成稿/最终完成稿文件登记.md` |
 
-## 3. L1基础菜谱表字段字典
+## 3. L1基础菜谱表字段字典（与CSV表头逐项一致）
 
 | 字段 | 类型 | 含义 | 单位/口径 |
 |---|---|---|---|
 | recipe_id | 字符串 | 项目内部主键 | R001–R122，唯一 |
 | recipe_name_original | 字符串 | 页面菜谱原名 | 保留英文原文 |
+| dish_category_manual | 名义型 | 早期人工类别字段 | 历史字段，不作为当前正式D类代码 |
 | rating_out_of_5 | 数值 | 页面显示平均评分 | 0–5分 |
 | rating_count | 整数 | 页面累计评分条数 | 条；不是浏览量/销量/人数 |
 | total_time_minutes | 整数 | 页面显示总用时 | 分钟 |
-| difficulty_original | 名义/有序文本 | 页面难度原文 | 不擅自转为数值分 |
+| difficulty_original | 文本 | 页面难度原文 | 保留页面标签，不擅自转为数值分 |
 | source_page | 整数 | 合集分页编号 | 1–6 |
 | source_site | 字符串 | 来源平台 | BBC Good Food |
 | collection_name | 字符串 | 合集名称 | Potato recipe ideas |
 | collection_total_listed | 整数 | 合集页面显示结果数 | 125（采集快照） |
-| recipe_url | URL | 单条菜谱页面来源 | 逐条链接 |
-| recipe_sample_status | 名义型 | 是否纳入主题分析 | included / excluded |
-| sample_exclusion_note | 文本 | 排除原因 | R106说明保留 |
+| category_coding_status | 文本 | 早期类别编码状态 | 历史审计字段 |
+| category_coding_note | 文本 | 早期类别编码说明 | 历史审计字段 |
 
-辅助标签关系表另行记录dietary tags；人工终审登记表记录D类代码、证据摘要、烹饪方式、餐桌角色、用餐场景与成品子类。多标签关系允许重叠，不得将多标签条数直接相加为菜谱总数。
+冻结编码表 `potato_recipe_Dcode_frozen_v1.csv` 使用独立字段：recipe_id、recipe_name_original、dish_form_code、dish_form_category、assignment_status、evidence_url、evidence_summary、verified_cooking_method_tags、verified_meal_role_tags、verified_meal_occasion_tags、verified_product_subtype_tags。R106在该表中保留排除状态，不赋D类代码。
 
-## 4. D类分类结果与有效样本
+## 4. 正式D类分类结果与有效样本
 
-| D类 | 类别名称 | 菜谱数 | 样本占比 |
+| D类 | 正式类别名称 | 菜谱数 | 样本占比 |
 |---|---|---:|---:|
 | D01 | 汤羹 | 14 | 11.57% |
 | D02 | 完整肉鱼土豆主菜 | 16 | 13.22% |
-| D03 | 复合烘焙菜 | 25 | 20.66% |
+| D03 | 派／塔／焗烤与复合烘焙菜 | 25 | 20.66% |
 | D04 | 整颗／块状土豆菜式 | 25 | 20.66% |
 | D05 | 咖喱／炖煮 | 7 | 5.79% |
 | D06 | 成型薯饼／土豆蛋料理 | 11 | 9.09% |
-| D07 | 沙拉与冷食 | 7 | 5.79% |
-| D08 | 油炸薯条与脆片 | 5 | 4.13% |
-| D09 | 薯泥与泥状配菜 | 4 | 3.31% |
-| D10 | 土豆面食与团块 | 4 | 3.31% |
-| D11 | 土豆面包／发酵烘焙 | 2 | 1.65% |
-| D13 | 土豆片底／分享拼盘 | 1 | 0.83% |
+| D07 | 土豆泥／泥状土豆制品 | 7 | 5.79% |
+| D08 | 薯条／薯角／脆薯制品 | 5 | 4.13% |
+| D09 | 沙拉 | 4 | 3.31% |
+| D10 | 面食／土豆面团主食／饺类 | 4 | 3.31% |
+| D11 | 面包／发酵烘焙 | 2 | 1.65% |
+| D13 | 土豆片底的nachos／分享拼盘 | 1 | 0.83% |
 | **合计** | **12类** | **121** | **100.00%** |
 
 D11（n=2）与D13（n=1）为小样本；类别均值仅作描述性统计。
 
-## 5. L2派生计算口径
+## 5. L2文件字段与派生计算口径
+类别汇总CSV的主要字段：dish_form_code、dish_form_category、recipe_n、recipe_share、rating_count_sum、rating_count_share、mean_rating、rating_count_weighted_mean、mean_total_time_minutes、median_total_time_minutes、min_total_time_minutes、max_total_time_minutes、small_sample_flag。
+
+Top10 CSV字段：rank_by_rating_count、recipe_id、recipe_name_original、dish_form_code、dish_form_category、rating_out_of_5、rating_count、total_time_minutes、difficulty_original、source_page、source_site、evidence_url。
+
+计算口径：
 - 类别菜谱数：按有效样本中recipe_id去重计数。
 - 类别累计评分数量：类别内rating_count求和。
 - 菜谱数量占比：`category_recipe_n / 121 × 100%`。
@@ -91,7 +96,7 @@ D11（n=2）与D13（n=1）为小样本；类别均值仅作描述性统计。
 ## 7. 许可与公开范围
 项目负责人于2026-12-23明确确认：整理后的菜谱结构化数据可公开发布到GitHub。该确认不扩展至BBC原站照片或完整菜谱正文。详细边界见`03-数据搜集/BBC_Good_Food_许可范围核验记录.md`。当前仓库未附许可文件原文，不声称已独立审阅书面许可全文。
 
-## 8. 版本与权威文件
+## 8. 权威文件
 - L1原始快照：`potato_recipes_L1_base.csv`。
 - 冻结编码：`potato_recipe_Dcode_frozen_v1.csv`。
 - L2类别汇总：`potato_preference_L2_category_summary_v1.csv`。
