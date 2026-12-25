@@ -25,7 +25,7 @@
 - 许可：Public domain dedication by the author (worldwide, subject to mandatory local law)
 - 来源文件页：https://commons.wikimedia.org/wiki/File:Life_Cycle_of_a_Book.jpg
 - 署名建议：Pradyumna Challa, Life Cycle of a Book, 2009, Wikimedia Commons. Public domain dedication.
-- SHA-256：69607cdaf95f0bc72e41997b2ea8050a23385edf619c742ac1d495ea8b5d4b22
+- SHA-256：4d959b97dc66acb36225ee0f237e045c5ed558043651cb67df1aa7d873219f5b
 - 匹配说明：图示木材采伐、制浆、纸张与油墨制造、图书出版、运输、使用与回收的生命周期；可作为书籍制作流程的补充，不是原案例页面的原图。
 - 资产性质：开放许可补充素材；不得标注为原案例网页的原图。
 
