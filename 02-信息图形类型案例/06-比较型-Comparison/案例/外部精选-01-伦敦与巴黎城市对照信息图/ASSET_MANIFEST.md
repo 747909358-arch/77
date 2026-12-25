@@ -25,7 +25,7 @@
 - 许可：CC BY-SA 3.0 Unported
 - 来源文件页：https://commons.wikimedia.org/wiki/File:Paris_London_ring_roads_comparison.JPG
 - 署名建议：Struchnyak, Paris London ring roads comparison, 2012, Wikimedia Commons. CC BY-SA 3.0. License: https://creativecommons.org/licenses/by-sa/3.0/ .
-- SHA-256：59fb832c86eedb2f64f3195a04fd91b26062e9f895640d8aa13ce6019ae24293
+- SHA-256：9e7794d55ce116d73b9050492d9c2535b8c1d591ad21457c0cc7ae1a84068fe6
 - 匹配说明：比较巴黎与伦敦的环城道路系统（巴黎 Francilienne、A86、Périphérique；伦敦 M25、North/South Circular）；是交通结构维度的补充对照图，不代表两座城市的全面比较，也不是原案例网页原图。
 - 资产性质：开放许可补充素材；不得标注为原案例网页的原图。
 
