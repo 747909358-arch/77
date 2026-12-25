@@ -137,6 +137,28 @@ jobs:
                   "source": "https://commons.wikimedia.org/wiki/File:Paris_London_ring_roads_comparison.JPG",
                   "credit": "Struchnyak, Paris London ring roads comparison, 2012, Wikimedia Commons. CC BY-SA 3.0. License: https://creativecommons.org/licenses/by-sa/3.0/ .",
                   "note": "比较巴黎与伦敦的环城道路系统（巴黎 Francilienne、A86、Périphérique；伦敦 M25、North/South Circular）；是交通结构维度的补充对照图，不代表两座城市的全面比较，也不是原案例网页原图。"
+              },
+              {
+                  "case": "居家锻炼动作规范与常见错误",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Exercise.png",
+                  "path": "02-信息图形类型案例/04-示意图型-How-to/案例/外部精选-01-居家锻炼动作规范与常见错误/assets/alternative-open-license-01.png",
+                  "file": "Exercise.png",
+                  "creator": "U.S. federal government; National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS)",
+                  "license": "Public Domain in the United States (U.S. federal government work)",
+                  "source": "https://commons.wikimedia.org/wiki/File:Exercise.png",
+                  "credit": "National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS), NIH, Exercise diagram, 2015. Public domain in the United States.",
+                  "note": "展示力量训练、有氧运动和关节活动范围等运动类别；为居家锻炼主题补充图，不展示完整动作错误对照，也不是 Figma 原案例图。"
+              },
+              {
+                  "case": "居家锻炼动作规范与常见错误",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/OfficeExercisesS2apng.png",
+                  "path": "02-信息图形类型案例/04-示意图型-How-to/案例/外部精选-01-居家锻炼动作规范与常见错误/assets/alternative-open-license-02.png",
+                  "file": "OfficeExercisesS2apng.png",
+                  "creator": "TenarAiuola",
+                  "license": "CC BY-SA 4.0",
+                  "source": "https://commons.wikimedia.org/wiki/File:OfficeExercisesS2apng.png",
+                  "credit": "TenarAiuola, OfficeExercisesS2apng, 2015, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ .",
+                  "note": "展示办公室椅旁拉伸与活动动作，并附缓慢呼吸、背部挺直等提示；是动作规范补充素材，不含常见错误完整对照，也不是 Figma 原案例图。"
               }
           ]
 
