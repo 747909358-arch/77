@@ -27,3 +27,14 @@
 - 权利方/机构核验链接：https://www.olympics.com/ioc/faq/olympic-symbol-and-identity/can-i-use-the-olympic-rings
 - 权利方/机构核验链接：https://www.olympics.com/ioc/olympic-properties
 - 当前处理：不下载、不镜像、不公开托管未取得再分发许可的原图；保留来源链接和分析内容。若后续取得权利方明确许可，再导入原图并保存许可凭据。
+
+### 统一图片导入批次（2026-12-25）：original-replacement-diagram.png
+
+![原创教学替代示意图](assets/original-replacement-diagram.png)
+
+- 仓库路径：05-Gestalt视觉组织原则/03-经典案例研究/案例/03-简洁律-案例03-奥运五环标志/assets/original-replacement-diagram.png
+- 图像说明：简洁律：复杂形态归纳为简单几何
+- 图像性质：AI原创替代示意图，不是原案例截图，不冒充原作者、品牌、机构或出版物作品。
+- 使用边界：本图由本次重新生成的抽象教学图裁切整理，不含品牌标志、真实产品界面或受保护艺术作品的截图；仅用于解释视觉组织原则。
+- SHA-256：C55C77F8C82F39D7766C2A1EAC1C19BCF6BE00AB755D309BD3CAB2AD755C82AB
+- 文件大小：127467 bytes

@@ -15,3 +15,14 @@
 - 权利方/机构核验链接：https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/
 - 权利方/机构核验链接：https://content.tfl.gov.uk/tfl-ip-guidance-doc.pdf
 - 当前处理：不下载、不镜像、不公开托管未取得再分发许可的原图；保留来源链接和分析内容。若后续取得权利方明确许可，再导入原图并保存许可凭据。
+
+### 统一图片导入批次（2026-12-25）：original-replacement-diagram.png
+
+![原创教学替代示意图](assets/original-replacement-diagram.png)
+
+- 仓库路径：05-Gestalt视觉组织原则/05-设计实践与经验/风格克隆案例/01-哈里·贝克伦敦地铁图风格迁移/assets/original-replacement-diagram.png
+- 图像说明：原创拓扑线路图：曲线路径与节点
+- 图像性质：AI原创替代示意图，不是原案例截图，不冒充原作者、品牌、机构或出版物作品。
+- 使用边界：本图由本次重新生成的抽象教学图裁切整理，不含品牌标志、真实产品界面或受保护艺术作品的截图；仅用于解释视觉组织原则。
+- SHA-256：F24434CB4A6BED1219B8769C42AB0BC4720877C3FCC28950625F1E099200E500
+- 文件大小：127067 bytes

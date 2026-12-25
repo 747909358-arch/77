@@ -17,3 +17,14 @@
 - 权利方/机构核验链接：https://mcescher.com/licensing/
 - 权利方/机构核验链接：https://www.nga.gov/artworks/54215-sky-and-water-i
 - 当前处理：不下载、不镜像、不公开托管未取得再分发许可的原图；保留来源链接和分析内容。若后续取得权利方明确许可，再导入原图并保存许可凭据。
+
+### 统一图片导入批次（2026-12-25）：original-replacement-diagram.png
+
+![原创教学替代示意图](assets/original-replacement-diagram.png)
+
+- 仓库路径：05-Gestalt视觉组织原则/03-经典案例研究/案例/03-图底关系-案例03-埃舍尔天空与水/assets/original-replacement-diagram.png
+- 图像说明：图底关系：正负形相互转换
+- 图像性质：AI原创替代示意图，不是原案例截图，不冒充原作者、品牌、机构或出版物作品。
+- 使用边界：本图由本次重新生成的抽象教学图裁切整理，不含品牌标志、真实产品界面或受保护艺术作品的截图；仅用于解释视觉组织原则。
+- SHA-256：1E81DA309C2D1AB41DD15C209DD77D2C34F82BC2FF483A47BC8585B827DDA511
+- 文件大小：142513 bytes
