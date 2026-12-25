@@ -126,6 +126,17 @@ jobs:
                   "source": "https://commons.wikimedia.org/wiki/File:Map_of_India_from_1895_showing_various_mountain_ranges,_chief_rivers,_and_principal_territorial_divisions.jpg",
                   "credit": "F. S. Weller, map of India showing mountain ranges, chief rivers and territorial divisions, ca. 1895. Digitized by Panjab Digital Library; Wikimedia Commons Public Domain Mark.",
                   "note": "历史印度地图明确标注山脉、主要河流与行政区划；仅作地理索引类案例的历史补充，不是全球山脉河流总览，也不是原案例图。Commons 提示不同司法辖区的公有领域期限可能不同，公开再利用前需考虑当地法律。"
+              },
+              {
+                  "case": "伦敦与巴黎城市对照信息图",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Paris_London_ring_roads_comparison.JPG",
+                  "path": "02-信息图形类型案例/06-比较型-Comparison/案例/外部精选-01-伦敦与巴黎城市对照信息图/assets/alternative-open-license-01.jpg",
+                  "file": "Paris_London_ring_roads_comparison.JPG",
+                  "creator": "Struchnyak",
+                  "license": "CC BY-SA 3.0 Unported",
+                  "source": "https://commons.wikimedia.org/wiki/File:Paris_London_ring_roads_comparison.JPG",
+                  "credit": "Struchnyak, Paris London ring roads comparison, 2012, Wikimedia Commons. CC BY-SA 3.0. License: https://creativecommons.org/licenses/by-sa/3.0/ .",
+                  "note": "比较巴黎与伦敦的环城道路系统（巴黎 Francilienne、A86、Périphérique；伦敦 M25、North/South Circular）；是交通结构维度的补充对照图，不代表两座城市的全面比较，也不是原案例网页原图。"
               }
           ]
 
