@@ -4,7 +4,7 @@
 
 - 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `assets/alternative-open-license-01.png`，许可与 SHA-256 见下方 Imported asset 记录。
 - 作品线索：Wang 等人在 IEEE TVCG / InfoVis 2017 的 EdWordle 研究案例；论文/项目页面已登记。
-- 权利边界：学术论文和图像的版权/再分发许可未核实；当前文件存在不等于获得 IEEE 或作者授权。
+- 权利边界：IEEE TVCG 原作图像未找到公开再分发许可，因此已移除；当前 CC0 Online Services 词云为独立补充素材，不代表 BBC 语料或 IEEE 原作授权。
 
 
 - 作品/项目：BBC 新闻语料故事化词云编辑（EdWordle）
