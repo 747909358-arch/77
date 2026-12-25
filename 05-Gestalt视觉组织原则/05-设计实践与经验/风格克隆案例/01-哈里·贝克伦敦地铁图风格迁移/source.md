@@ -6,3 +6,12 @@
 - 版权/许可：遵循原始作品与机构页面的版权说明；本研究仅保存分析和链接。
 - 原图：未复制入库。
 - 迁移图：尚未生成。
+
+
+## 图片再分发许可复核（2026-12-25）
+
+- 案例对应作品：Harry Beck London Underground map
+- 许可核验结论：London Museum 记载 Beck 将地图版权转让给 London Transport；TfL 的 IP guidance 明确 Tube map 受版权保护。当前没有允许将原图公开托管至本仓库的许可。仓库已有 WebP 仍不等于可转换后公开分发；需先取得 TfL/权利方许可。
+- 权利方/机构核验链接：https://www.londonmuseum.org.uk/collections/london-stories/harry-beck-revolutionised-tube-map/
+- 权利方/机构核验链接：https://content.tfl.gov.uk/tfl-ip-guidance-doc.pdf
+- 当前处理：不下载、不镜像、不公开托管未取得再分发许可的原图；保留来源链接和分析内容。若后续取得权利方明确许可，再导入原图并保存许可凭据。
