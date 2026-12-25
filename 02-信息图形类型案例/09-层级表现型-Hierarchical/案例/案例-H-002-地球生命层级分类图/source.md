@@ -34,6 +34,14 @@
 - 许可：CC BY-SA 4.0
 - 来源文件页：https://commons.wikimedia.org/wiki/File:Tree_of_life_on_Earth_with_geological_timeline.jpg
 - 署名建议：Pablo Carlos Budassi, 2023, Wikimedia Commons. CC BY-SA 4.0. Attribution: Pablo Carlos Budassi; license link: https://creativecommons.org/licenses/by-sa/4.0/ .
-- SHA-256：cc1d5fb473f8bd05d99df016a9fe8bac9ad42fdf45f4718cf197d1047a52d320
+- SHA-256：1228230db711d3ecda46ce6344a7e2f1b2d0850f0d9a4474d43afc81588e7389
 - 匹配说明：展示生命演化分支与地质年代的补充图；不是原案例页面的原图。
 - 资产性质：开放许可补充素材；不得标注为原案例网页的原图。
+
+
+## 终审目视与文件校验补记（2026-12-25）
+
+- 已通过 Wikimedia Commons 文件页的 500px 预览目视检查：画面为从地球形成至今的生命演化树，左侧为地质年代，图面顶部标注当前时间；与本案例“地球生命层级分类图”主题匹配。
+- Commons 文件页标注作者 Pablo Carlos Budassi、作品日期 2023-08-09、许可 CC BY-SA 4.0。署名、许可链接和相同方式共享条件必须保留。
+- 仓库文件大小 4,093,403 bytes；SHA-1 与 Commons 页面公布值一致；重新计算 SHA-256 为 `1228230db711d3ecda46ce6344a7e2f1b2d0850f0d9a4474d43afc81588e7389`。
+- 资产性质仍为开放许可补充素材，不是原案例首发图；原始作者/出版物的案例来源仍待单独确认。
