@@ -36,3 +36,13 @@
 
 - 本清单用于区分“分析文档存在”“来源可追溯”“资产已托管”“许可已确认”四种不同状态。
 - 归档文件补齐不代表原图已归档，也不代表版权审核通过。
+
+
+## 补充候选图片资产（2026-12-25）
+
+- 候选图片文件页：https://commons.wikimedia.org/wiki/File:Olympic_rings.png
+- 原始图片文件：https://upload.wikimedia.org/wikipedia/commons/5/58/Olympic_rings.png
+- 图片作者/权利人标注：Pierre de Coubertin（原始标志）
+- Commons 页面许可标注：Commons 标注公有领域；奥林匹克标志受 IOC 特别保护/商标规则另行适用
+- 使用说明：虽然版权标注为公有领域，但奥林匹克标志存在特别保护及商标风险，先不列为可直接导入资产，须单独审查使用范围。
+- 当前状态：来源及许可标注已核验；二进制文件尚未下载/提交，**当前仍不计为本地 JPG/PNG 图片**。
