@@ -36,3 +36,16 @@
 
 - 本清单用于区分“分析文档存在”“来源可追溯”“资产已托管”“许可已确认”四种不同状态。
 - 归档文件补齐不代表原图已归档，也不代表版权审核通过。
+
+### Imported asset: alternative-open-license-01.jpg
+
+- 对应案例：界面卡片中的共同区域分组（共同区域律）
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/03-共同区域-案例03-界面卡片中的共同区域分组/assets/alternative-open-license-01.jpg
+- 原始文件名：LawofcommonRegion.jpg
+- 作者/机构：BE12M
+- 许可：CC BY-SA 4.0
+- 来源文件页：https://commons.wikimedia.org/wiki/File:LawofcommonRegion.jpg
+- 署名建议：BE12M, Law of common region, 2019, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ .
+- SHA-256：14dbf369b8072025fe0dd715642a4f536424dc93154921fab2ce92eaedbdf7b7
+- 匹配说明：以同一边界圈定的点群说明共同区域律；是界面卡片分组的原理补充图，不是实际软件界面截图。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。
