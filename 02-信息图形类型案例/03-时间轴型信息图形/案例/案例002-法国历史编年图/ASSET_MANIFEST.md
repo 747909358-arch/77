@@ -25,7 +25,7 @@
 - 许可：CC BY-SA 4.0
 - 来源文件页：https://commons.wikimedia.org/wiki/File:Timeline_of_French_history_in_19th_century_EN_by_shakko.jpg
 - 署名建议：Wikimedia Commons, author shakko, 2022. CC BY-SA 4.0. Attribution: shakko; license link: https://creativecommons.org/licenses/by-sa/4.0/ .
-- SHA-256：88a44a463fc3dd410a33992c88e0ce0aaf98a169189a6319d6b0b89d46de66b3
+- SHA-256：c2a18ca630dd9723796d3f15ca5f4f98954a4aa50f29b68ba88c94bd87936ea8
 - 匹配说明：19世纪法国历史时间线补充图；不是原案例页面的原图，也不覆盖法国全部历史时期。
 - 资产性质：开放许可补充素材；不得标注为原案例网页的原图。
 
