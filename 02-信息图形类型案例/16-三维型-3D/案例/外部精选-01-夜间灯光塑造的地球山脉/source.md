@@ -4,7 +4,7 @@
 
 - 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `assets/alternative-open-license-01.jpg`，许可与 SHA-256 见下方 Imported asset 记录。
 - 作品线索：Jacob Wasilkowski；Information is Beautiful Awards 页面已登记。
-- 权利边界：原作图像再分发许可未核实；当前文件存在不等于已取得公开托管或再发布授权。
+- 权利边界：Jacob Wasilkowski 原作图像未获公开再分发许可，因此已移除；当前 NASA Earth at Night 图像按 NASA 公有领域媒体指引独立登记，不代表原作授权。
 
 
 - 作品/项目：夜间灯光塑造的地球山脉（Earth at Night, Mountains of Light）
