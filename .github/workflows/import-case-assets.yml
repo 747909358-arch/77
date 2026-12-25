@@ -172,33 +172,41 @@ jobs:
           for item in records:
               target = Path(item["path"])
               target.parent.mkdir(parents=True, exist_ok=True)
-              request = Request(item["url"], headers={"User-Agent": "77-Infographic-Case-Asset-Importer/1.0"})
               data = None
-              for attempt in range(6):
-                  try:
-                      with urlopen(request, timeout=90) as response:
-                          data = response.read()
-                      break
-                  except HTTPError as exc:
-                      if exc.code != 429 and exc.code < 500:
-                          raise
-                      if attempt == 5:
-                          raise
-                      wait = min(60, 8 * (2 ** attempt))
-                      print(f"HTTP {exc.code} for {item['case']}; retrying in {wait}s")
-                      time.sleep(wait)
-                  except URLError:
-                      if attempt == 5:
-                          raise
-                      wait = min(60, 8 * (2 ** attempt))
-                      print(f"Network error for {item['case']}; retrying in {wait}s")
-                      time.sleep(wait)
-              time.sleep(3)
-              if data is None or not valid_image(data, target.suffix):
-                  raise SystemExit(f"Image signature validation failed: {target}")
-              if len(data) < 1000:
-                  raise SystemExit(f"Image unexpectedly small: {target}")
-              target.write_bytes(data)
+              if target.exists():
+                  existing = target.read_bytes()
+                  if valid_image(existing, target.suffix) and len(existing) >= 1000:
+                      data = existing
+                      print(f"Existing validated image; skip download: {target}")
+                  else:
+                      target.unlink()
+              if data is None:
+                  request = Request(item["url"], headers={"User-Agent": "77-Infographic-Case-Asset-Importer/1.0"})
+                  for attempt in range(6):
+                      try:
+                          with urlopen(request, timeout=90) as response:
+                              data = response.read()
+                          break
+                      except HTTPError as exc:
+                          if exc.code != 429 and exc.code < 500:
+                              raise
+                          if attempt == 5:
+                              raise
+                          wait = min(60, 8 * (2 ** attempt))
+                          print(f"HTTP {exc.code} for {item['case']}; retrying in {wait}s")
+                          time.sleep(wait)
+                      except URLError:
+                          if attempt == 5:
+                              raise
+                          wait = min(60, 8 * (2 ** attempt))
+                          print(f"Network error for {item['case']}; retrying in {wait}s")
+                          time.sleep(wait)
+                  time.sleep(5)
+                  if data is None or not valid_image(data, target.suffix):
+                      raise SystemExit(f"Image signature validation failed: {target}")
+                  if len(data) < 1000:
+                      raise SystemExit(f"Image unexpectedly small: {target}")
+                  target.write_bytes(data)
               digest = hashlib.sha256(data).hexdigest()
               print(f"Downloaded {item['case']}: {target} ({len(data)} bytes, SHA256 {digest})")
 
