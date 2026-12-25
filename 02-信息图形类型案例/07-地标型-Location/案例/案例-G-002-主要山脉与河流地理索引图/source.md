@@ -24,3 +24,16 @@
 - “用户上传”仅说明本库当前分析材料的输入来源，不等于原作品作者或首发来源。
 - 作品标题、图面文字和分析中的推测不得被改写成已确认的来源事实。
 - 未确认的信息统一标注“待核实”，不补造 URL、作者、日期、授权或数据来源。
+
+### Imported asset: alternative-open-license-01.jpg
+
+- 对应案例：主要山脉与河流地理索引图
+- 本地文件：02-信息图形类型案例/07-地标型-Location/案例/案例-G-002-主要山脉与河流地理索引图/assets/alternative-open-license-01.jpg
+- 原始文件名：Map_of_India_from_1895_showing_various_mountain_ranges_chief_rivers_and_principal_territorial_divisions.jpg
+- 作者/机构：F. S. Weller; Longmans, Green & Co.
+- 许可：Public Domain Mark on Wikimedia Commons; public-domain basis depends on source-country term and local law
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Map_of_India_from_1895_showing_various_mountain_ranges,_chief_rivers,_and_principal_territorial_divisions.jpg
+- 署名建议：F. S. Weller, map of India showing mountain ranges, chief rivers and territorial divisions, ca. 1895. Digitized by Panjab Digital Library; Wikimedia Commons Public Domain Mark.
+- SHA-256：71804d9e05a821ddc5d184fff5410531b0f8e61ac2a6e38d8f997df47826d2cf
+- 匹配说明：历史印度地图明确标注山脉、主要河流与行政区划；仅作地理索引类案例的历史补充，不是全球山脉河流总览，也不是原案例图。Commons 提示不同司法辖区的公有领域期限可能不同，公开再利用前需考虑当地法律。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。
