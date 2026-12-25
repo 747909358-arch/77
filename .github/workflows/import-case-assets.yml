@@ -313,7 +313,7 @@ jobs:
                   "source": "https://commons.wikimedia.org/wiki/File:Bakery_Menu.jpg",
                   "credit": "Thelosthistorian, Bakery Menu, 2017, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ .",
                   "note": "展示真实面包店菜单的分组、层级与间距；图像本身为英文菜单，不是双语菜单，故仅作菜单布局补充素材。"
-              }
+              },
               {
                   "case": "T-006 美国遣返数据复合信息图",
                   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Removals%2C_Returns_and_Expulsions_from_the_U.S.png",
