@@ -17,7 +17,7 @@
 4. 本清单中的“草案”不表示已通过 SC-IMG 六维图像验收。
 
 
-## 补充候选图片资产（2026-12-25）
+## 已入库补充图片资产（2026-12-25）
 
 - 候选图片文件页：https://commons.wikimedia.org/wiki/File:Google.png
 - 原始图片文件：https://upload.wikimedia.org/wikipedia/commons/5/51/Google.png
