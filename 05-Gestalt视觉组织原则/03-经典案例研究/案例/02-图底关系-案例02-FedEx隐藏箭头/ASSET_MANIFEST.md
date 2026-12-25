@@ -15,3 +15,13 @@
 2. 未明确许可的图片不复制、不生成可下载镜像、不用于再发布。
 3. 数据附件必须区分原始数据、公开数据的研究性子集和研究者重建数据。
 4. 本清单中的“草案”不表示已通过 SC-IMG 六维图像验收。
+
+
+## 补充候选图片资产（2026-12-25）
+
+- 候选图片文件页：https://commons.wikimedia.org/wiki/File:FedEx_logo.jpg
+- 原始图片文件：https://upload.wikimedia.org/wikipedia/commons/7/71/FedEx_logo.jpg
+- 图片作者/权利人标注：Bəhram Camalov
+- Commons 页面许可标注：CC BY-SA 4.0
+- 使用说明：可分享和改编，必须署名，改编内容须采用相同或兼容许可。该图片对应标志中的隐藏箭头分析。
+- 资产状态：来源及许可标注已核验；二进制文件尚未下载/提交，**当前仍不计为本地 JPG/PNG 图片**。
