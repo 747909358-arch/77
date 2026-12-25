@@ -6,7 +6,7 @@
 - 档案编号：GMDH02_50008
 - 出版物/年份：Gesellschaft und Wirtschaft，1930
 - 编辑/艺术指导：Otto Neurath / Gerd Arntz
-- 原图状态：档案条目和图像文件名已核对；图像二进制尚未成功打开，视觉编码细节待核验。
+- 原图状态：已打开核对历史仓库扫描件，画面标题为“Staatsausgaben”，与档案条目 State spending / GMDH02_50008 对应；该文件已于 2026-12-25 从当前 main 分支移除，未取得图像使用许可。
 - 数据状态：未取得可确认可再分发的历史原始数据附件。
 
 ## 一、案例概述
@@ -33,5 +33,5 @@ Gerd Arntz Web Archive 将该作品登记为《State spending》，收录于 193
 
 - 纠正来源：此前 source.md 误指 node/713；node/713 实际是《New York》（GMDH02_50009），正确 State spending 条目为 node/712（GMDH02_50008）。
 - 本轮仅核对档案元数据与条目编号，尚未完成原图二进制文件的视觉核验。
-- Gerd Arntz Web Archive 明确要求取得 Pictoright/Gerd Arntz Estate 许可后方可使用图像；本仓库未托管原图。
+- Gerd Arntz Web Archive 明确禁止未经 Pictoright/Gerd Arntz Estate 许可使用图像；仓库曾托管的扫描件已于 2026-12-25 从当前 main 分支移除，本库未取得图像使用许可。
 - 未取得可确认的原始数据文件，不将现代数据样本冒充 1930 年原始数据。
