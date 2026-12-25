@@ -1,0 +1,122 @@
+rank_by_rating_count,recipe_id,recipe_name_original,dish_form_code,dish_form_category,rating_out_of_5,rating_count,total_time_minutes,difficulty_original,source_page,source_site,evidence_url
+1,R001,Leek & potato soup (Vichyssoise),D01,汤羹,4.8,528,45,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/1731/darina-allens-winter-leek-and-potato-soup
+2,R002,"Creamy salmon, leek & potato sheet-pan bake",D02,完整肉鱼土豆主菜,4.7,527,40,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/creamy-salmon-leek-potato-traybake
+3,R004,Dauphinoise potatoes,D03,派／塔／焗烤与复合烘焙菜,4.5,470,65,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/dauphinoise-potatoes
+4,R003,"Leek, bacon & potato soup",D01,汤羹,4.8,415,60,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/3505/leek-bacon-and-potato-soup
+5,R066,One-pot mushroom & potato curry,D05,咖喱／炖煮,4.3,396,30,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/one-pot-mushroom-potato-curry
+6,R006,Vegan shepherd's pie,D03,派／塔／焗烤与复合烘焙菜,4.1,142,110,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/vegan-shepherds-pie
+7,R007,"Cauliflower, egg & potato curry",D05,咖喱／炖煮,4.6,134,60,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/1436/cauliflower-egg-and-potato-curry
+8,R008,Potato & Savoy cabbage soup with bacon,D01,汤羹,4.5,132,20,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/potato-savoy-cabbage-soup-bacon
+9,R009,Asparagus & new potato frittata,D06,成型薯饼／土豆蛋料理,4.6,129,22,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/asparagus-new-potato-frittata
+10,R010,Cauliflower & potato curry,D05,咖喱／炖煮,4.1,123,55,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/cauliflower-potato-curry
+11,R011,Curried chicken & new potato sheet-pan bake,D02,完整肉鱼土豆主菜,4.3,118,60,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/curried-chicken-new-potato-traybake
+12,R012,Air fryer baked potatoes,D04,整颗／块状土豆菜式,4.3,103,52,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/air-fryer-baked-potatoes
+13,R013,Minty pea & potato soup,D01,汤羹,4.2,93,30,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/minty-pea-potato-soup
+14,R014,Chicken piccata with garlicky greens & new potatoes,D02,完整肉鱼土豆主菜,4.7,91,20,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/chicken-piccata-garlicky-greens-new-potatoes
+15,R015,Salmon pesto sheet-pan dinner with baby roasted potatoes,D02,完整肉鱼土豆主菜,4.7,74,50,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/salmon-pesto-traybake-baby-roast-potatoes
+16,R018,Garlicky fondant potatoes,D04,整颗／块状土豆菜式,4.7,66,60,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/garlicky-fondant-potatoes
+17,R017,Fondant potatoes,D04,整颗／块状土豆菜式,4.4,65,48,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/fondant-potatoes
+18,R016,Cheesy leek & potato pie,D03,派／塔／焗烤与复合烘焙菜,4.8,63,70,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/cheesy-leek-potato-pie-0
+19,R020,Chicken & new potato sheet-pan bake,D02,完整肉鱼土豆主菜,4.3,58,90,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/chicken-new-potato-traybake
+20,R021,Perfect mashed potatoes,D07,土豆泥／泥状土豆制品,4.6,55,25,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/creamy-mash
+21,R019,"Creamy smoked salmon, leek & potato soup",D01,汤羹,4.8,53,40,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/creamy-smoked-salmon-leek-potato-soup
+22,R022,Garlic mashed potato bake,D07,土豆泥／泥状土豆制品,4.4,53,50,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/garlic-mash-potato-bake
+23,R024,Hasselback potatoes,D04,整颗／块状土豆菜式,4.5,47,75,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/hasselback-potatoes
+24,R023,Baked potato with whipped feta & sumac,D04,整颗／块状土豆菜式,4.5,44,85,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/jacket-potato-whipped-feta-sumac
+25,R025,"Cheese, onion & potato pie",D03,派／塔／焗烤与复合烘焙菜,4.0,44,130,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/deep-dish-cheese-onion-potato-pie
+26,R026,Mom's leek & potato soup with mustard toasts,D01,汤羹,4.6,42,40,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/mums-leek-potato-soup-mustard-toasts
+27,R027,Potato rösti,D06,成型薯饼／土豆蛋料理,4.4,41,30,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/potato-rosti-cakes-sage-leaves
+28,R028,"Apple, cheese & potato pie",D03,派／塔／焗烤与复合烘焙菜,4.7,40,100,More effort,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/apple-cheese-potato-pie
+29,R030,Beef pie with crisp potato crust,D03,派／塔／焗烤与复合烘焙菜,4.4,39,160,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/beef-pie-crisp-potato-crust
+30,R005,Mushroom & potato soup,D01,汤羹,4.2,33,45,Easy,1,BBC Good Food,https://www.bbcgoodfood.com/recipes/mushroom-potato-soup
+31,R107,Crispy hash browns,D06,成型薯饼／土豆蛋料理,3.9,33,30,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/us/recipes/hash-browns
+32,R029,Black pepper hasselback potatoes,D04,整颗／块状土豆菜式,4.7,31,105,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/black-pepper-hasselback-potatoes
+33,R057,Smashed roasted new potatoes,D04,整颗／块状土豆菜式,4.7,31,70,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/smashed-roasted-new-potatoes
+34,R086,Curried aubergine & potato pie,D03,派／塔／焗烤与复合烘焙菜,3.7,31,80,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/curried-aubergine-potato-pie
+35,R076,Air-fryer potato wedges,D08,薯条／薯角／脆薯制品,4.8,30,50,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/air-fryer-potato-wedges
+36,R111,"Leek, kale & potato soup topped with shoestring fries",D01,汤羹,4.3,27,45,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/leek-kale-potato-soup-topped-shoestring-fries
+37,R065,One-pan lamb with hasselback potatoes,D02,完整肉鱼土豆主菜,4.9,25,150,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/one-pan-lamb-hasselback-potatoes
+38,R046,Cheese and potato pie,D03,派／塔／焗烤与复合烘焙菜,4.0,24,75,More effort,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/melty-cheese-potato-pie
+39,R052,Prawn chowder with mashed potato,D01,汤羹,4.4,24,35,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/146606/prawn-chowder-with-mashed-potato
+40,R103,Air fryer roast potatoes,D04,整颗／块状土豆菜式,4.55,24,70,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/air-fried-roast-potatoes
+41,R037,Spicy jerk potato & pineapple hash,D06,成型薯饼／土豆蛋料理,4.2,21,50,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/spicy-jerk-potato-pineapple-hash
+42,R040,Cod with an orange & dill crumb and hasselback potato,D02,完整肉鱼土豆主菜,4.2,21,40,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/us/recipes/cod-orange-dill-crumb-and-hasselback-potato
+43,R041,"Domino potato, cod, shrimp & chorizo pie",D03,派／塔／焗烤与复合烘焙菜,4.6,20,115,More effort,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/domino-potato-cod-prawn-chorizo-pie
+44,R047,Mustard mashed potatoes,D07,土豆泥／泥状土豆制品,4.4,18,50,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/mustard-mash-0
+45,R067,"Creamy cashew, tomato & potato curry with easy homemade naans",D05,咖喱／炖煮,4.2,18,70,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/premium/creamy-cashew-tomato-potato-curry-with-easy-homemade-naans
+46,R117,"Honey mustard salmon, potato and long-stem broccoli traybake",D02,完整肉鱼土豆主菜,4.65,18,45,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/honey-mustard-salmon-potato-and-tenderstem-traybake
+47,R119,Lemon & herb chicken traybake with butter beans & potato wedges,D02,完整肉鱼土豆主菜,4.3,18,65,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/lemon-herb-chicken-traybake-with-butter-beans-potato-wedges
+48,R116,"Pollock, beetroot & potato traybake with lemony crème fraîche",D02,完整肉鱼土豆主菜,4.35,17,55,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/pollock-beetroot-potato-traybake-lemony-creme-fraiche
+49,R036,Triple cheese & bacon dauphinoise,D03,派／塔／焗烤与复合烘焙菜,4.8,16,125,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/triple-cheese-bacon-dauphinoise
+50,R087,Chicken & broccoli potato-topped pie,D03,派／塔／焗烤与复合烘焙菜,4.7,16,120,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/chicken-broccoli-potato-topped-pie
+51,R100,Indian oven chips,D08,薯条／薯角／脆薯制品,4.45,16,65,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/indian-oven-chips
+52,R110,"Leek, fennel & potato soup with cashel blue cheese",D01,汤羹,5,15,55,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/leek-fennel-potato-soup-cashel-blue-cheese
+53,R031,Easy roasted potatoes,D04,整颗／块状土豆菜式,4.5,14,130,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/best-ever-roast-potatoes
+54,R043,Broccoli & potato croquettes,D06,成型薯饼／土豆蛋料理,4.0,14,45,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/broccoli-potato-croquettes
+55,R044,Hasselback new potatoes with oregano,D04,整颗／块状土豆菜式,4.7,14,70,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/hasselback-new-potatoes-oregano
+56,R109,"Chunky sweetcorn, haddock & potato soup",D01,汤羹,5,13,35,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/chunky-sweetcorn-haddock-potato-soup
+57,R062,Hasselback potato gratin,D03,派／塔／焗烤与复合烘焙菜,4.9,12,100,More effort,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/hasselback-potato-gratin
+58,R085,"Chicken, ham, leek & roast potato pie",D03,派／塔／焗烤与复合烘焙菜,4.5,12,100,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/chicken-ham-leek-roast-potato-pie
+59,R120,BBQ beans with mashed potato tops,D03,派／塔／焗烤与复合烘焙菜,3.6,12,45,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/11689/bbq-beans-with-mashed-potato-tops
+60,R032,Crispy smashed potatoes,D04,整颗／块状土豆菜式,4.9,11,90,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/smashed-roasties
+61,R038,Domino dauphinoise,D03,派／塔／焗烤与复合烘焙菜,4.6,11,85,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/domino-dauphinoise
+62,R058,Smashed rosemary potatoes,D04,整颗／块状土豆菜式,4.9,11,55,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/1369643/smashed-rosemary-potatoes
+63,R084,"Beef, red wine & potato pie",D03,派／塔／焗烤与复合烘焙菜,4.4,11,240,More effort,5,BBC Good Food,https://www.bbcgoodfood.com/premium/beef-red-wine-potato-pie
+64,R093,Potato scones,D06,成型薯饼／土豆蛋料理,4.0,11,30,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/potato-scones
+65,R101,"Gnocchi with parsley, butter & samphire",D10,面食／土豆面团主食／饺类,4.8,11,75,More effort,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/gnocchi-parsley-butter-samphire
+66,R114,Peppered potato soup,D01,汤羹,3.75,11,35,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/peppered-potato-soup
+67,R034,Basic fondant potatoes,D04,整颗／块状土豆菜式,5.0,10,45,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/fondant-potatoes-0
+68,R035,Scalloped potatoes,D03,派／塔／焗烤与复合烘焙菜,4.8,10,130,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/scalloped-potatoes
+69,R060,Smashed new potato cheat's tart with asparagus & cheese,D03,派／塔／焗烤与复合烘焙菜,4.3,10,110,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/premium/smashed-new-potato-cheats-tart-with-asparagus-cheese
+70,R061,Roasted asparagus & smashed new potato salad,D09,沙拉,4.2,10,35,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/roasted-asparagus-smashed-new-potato-salad
+71,R069,Golden new potato & pea curry,D05,咖喱／炖煮,4.4,10,55,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/premium/golden-new-potato-pea-curry
+72,R113,Miso leek & potato soup with sesame cheese dunkers,D01,汤羹,4.4,10,45,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/premium/miso-leek-potato-soup-with-sesame-cheese-dunkers
+73,R118,"Trout, potato & olive traybake with parsley & lemon green sauce",D02,完整肉鱼土豆主菜,4.5,10,50,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/premium/trout-potato-olive-traybake-with-parsley-lemon-green-sauce
+74,R039,Sausage & kale hash,D06,成型薯饼／土豆蛋料理,5.0,9,30,Easy,2,BBC Good Food,https://www.bbcgoodfoodme.com/recipes/sausage-kale-hash/
+75,R072,"Jersey Royal, wild garlic & watercress tart with pink pickled onions",D03,派／塔／焗烤与复合烘焙菜,4.2,9,130,More effort,5,BBC Good Food,https://www.bbcgoodfood.com/us/recipes/jersey-royal-wild-garlic-watercress-tart-pink-pickled-onions
+76,R074,Baby potatoes in sea salt with herb salsa,D04,整颗／块状土豆菜式,4.1,9,55,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/baby-potatoes-sea-salt-herb-salsa
+77,R077,Garlic chicken with herbed potatoes,D02,完整肉鱼土豆主菜,4.4,9,120,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/garlic-chicken-herbed-potatoes
+78,R089,One-pan roast chicken & potatoes,D02,完整肉鱼土豆主菜,3.8,9,115,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/one-pan-roast-chicken-potatoes
+79,R102,Rumbledethumps,D03,派／塔／焗烤与复合烘焙菜,4.8,9,80,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/rumbledethumps
+80,R104,Air fryer French fries,D08,薯条／薯角／脆薯制品,3.65,9,21,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/us/recipes/air-fryer-french-fries
+81,R050,Crackling potato cake,D03,派／塔／焗烤与复合烘焙菜,3.8,8,110,More effort,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/crackling-potato-cake
+82,R071,Boulanger potatoes with bacon,D03,派／塔／焗烤与复合烘焙菜,4.4,8,135,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/boulanger-potatoes-bacon
+83,R079,Triple-cooked roast potatoes,D04,整颗／块状土豆菜式,3.9,8,130,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/triple-cooked-roast-potatoes
+84,R081,"Lemon, garlic & bay roasted potatoes",D04,整颗／块状土豆菜式,4.5,7,75,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/lemon-garlic-bay-roast-potatoes
+85,R091,One-pan paprika fish & potato stew,D05,咖喱／炖煮,5.0,7,60,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/one-pan-paprika-fish-potato-stew
+86,R105,Goat's cheese & bacon rosti,D06,成型薯饼／土豆蛋料理,5,7,45,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/goats-cheese-bacon-rosti
+87,R112,French fries,D08,薯条／薯角／脆薯制品,4,7,30,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/french-fries
+88,R033,Umami roasted potatoes,D04,整颗／块状土豆菜式,4.5,6,90,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/premium/umami-roast-potatoes
+89,R064,Potato scones with smoked salmon & soured cream,D06,成型薯饼／土豆蛋料理,4.9,6,55,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/potato-scones-with-smoked-salmon-soured-cream
+90,R068,Pierogi,D10,面食／土豆面团主食／饺类,4.7,6,125,More effort,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/pierogi-ruskie
+91,R088,Fish pie with potato crust,D03,派／塔／焗烤与复合烘焙菜,4.7,6,105,More effort,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/3019687/fish-pie-with-potato-crust
+92,R042,Lighter fennel & potato gratin,D03,派／塔／焗烤与复合烘焙菜,4.6,5,110,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/fennel-potato-gratin-2
+93,R045,Garlic roasted potatoes,D04,整颗／块状土豆菜式,5.0,5,110,Easy,2,BBC Good Food,https://www.bbcgoodfood.com/recipes/garlic-rosemary-roast-potatoes
+94,R048,Garlic mashed potatoes,D07,土豆泥／泥状土豆制品,4.8,5,40,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/garlic-mashed-potatoes
+95,R063,Brunch rosti,D06,成型薯饼／土豆蛋料理,5.0,5,35,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/brunch-rosti
+96,R073,Cepelinai (meat & potato dumplings),D10,面食／土豆面团主食／饺类,4.2,5,100,More effort,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/cepelinai-meat-potato-dumplings
+97,R080,Garlic roast lamb with hotpot potatoes,D02,完整肉鱼土豆主菜,4.2,5,160,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/garlic-roast-lamb-hotpot-potatoes
+98,R094,Potato skin tacos,D04,整颗／块状土豆菜式,3.8,5,30,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/potato-skin-tacos
+99,R121,Hasselback roast potatoes,D04,整颗／块状土豆菜式,4.8,5,85,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/hasselback-roast-potatoes
+100,R049,"Crispy smashed new potatoes with asparagus, jammy eggs & pickled radish",D09,沙拉,4.8,4,75,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/crispy-smashed-new-potatoes-with-asparagus-jammy-eggs-pickled-radish
+101,R051,Watercress mashed potato,D07,土豆泥／泥状土豆制品,4.0,4,30,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/watercress-mashed-potato
+102,R054,"Smashed potato, dill, feta & pickled red onion salad",D09,沙拉,5.0,4,55,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/smashed-potato-dill-feta-pickled-red-onion-salad
+103,R082,Hot paprika potatoes with garlic mayo,D04,整颗／块状土豆菜式,4.8,4,40,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/hot-paprika-potatoes-garlic-mayo
+104,R090,Hash browns with gruyère & pancetta,D06,成型薯饼／土豆蛋料理,4.3,4,70,More effort,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/hash-browns-gruyere-pancetta
+105,R092,"One-pot green bean, potato & pesto pasta",D10,面食／土豆面团主食／饺类,4.0,4,30,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/premium/one-pot-green-bean-potato-pesto-pasta
+106,R095,Red & white potato salad with pickled onions,D09,沙拉,3.5,4,35,Easy,6,BBC Good Food,https://www.bbcgoodfood.com/recipes/red-white-potato-salad-pickled-onions
+107,R096,New potato & rosemary focaccia,D11,面包／发酵烘焙,4.0,4,90,Easy,6,BBC Good Food,https://www.bbcgoodfood.com/recipes/new-potato-rosemary-focaccia
+108,R097,"Asparagus with peas, mint & Jersey Royals in wild garlic butter",D04,整颗／块状土豆菜式,4.3,4,40,Easy,6,BBC Good Food,https://www.bbcgoodfood.com/recipes/asparagus-peas-mint-jersey-royals-wild-garlic-butter
+109,R108,Potato soup,D01,汤羹,4.25,4,105,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/potato-soup
+110,R122,Black bean potato nachos,D13,土豆片底的nachos／分享拼盘,4.5,4,45,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/black-bean-potato-nachos
+111,R056,Cheat's real chips,D08,薯条／薯角／脆薯制品,4.0,3,40,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/cheats-real-chips
+112,R083,"Golden roasted potatoes, parsnips & garlic",D04,整颗／块状土豆菜式,5.0,3,75,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/golden-roasted-potatoes-parsnips-garlic
+113,R115,"Artichoke, garlic & potato mash",D07,土豆泥／泥状土豆制品,4.65,3,30,Easy,3,BBC Good Food,https://www.bbcgoodfood.com/recipes/artichoke-garlic-potato-mash
+114,R053,Rosemary & thyme smashed potatoes,D04,整颗／块状土豆菜式,5.0,2,40,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/rosemary-thyme-smashed-potatoes
+115,R070,Caramelised new potato & coconut curry,D05,咖喱／炖煮,4.5,2,55,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/premium/caramelised-new-potato-coconut-curry
+116,R078,Chilli potato stack with squash & garlic butter sauce,D03,派／塔／焗烤与复合烘焙菜,5.0,2,105,More effort,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/5042/chilli-potato-stack-with-squash-and-garlic-butter-
+117,R098,"Cheese, leek & potato pide",D11,面包／发酵烘焙,4.0,2,150,Challenge,6,BBC Good Food,https://www.bbcgoodfood.com/recipes/cheese-leek-potato-pide
+118,R099,Air fryer garlic & oregano lamb leg with crispy new potatoes,D02,完整肉鱼土豆主菜,4.0,2,75,Easy,6,BBC Good Food,https://www.bbcgoodfood.com/recipes/air-fryer-garlic-oregano-lamb-leg-with-crispy-new-potatoes
+119,R055,Smashed roast new potatoes with smoked mackerel pate,D04,整颗／块状土豆菜式,5.0,1,90,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/smashed-roast-new-potatoes-with-smoked-mackerel-pate
+120,R059,Tapenade skordalia,D07,土豆泥／泥状土豆制品,5.0,1,30,Easy,4,BBC Good Food,https://www.bbcgoodfood.com/recipes/tapenade-skordalia
+121,R075,Greek-style roast lamb & new potatoes with tomato & olive sauce,D02,完整肉鱼土豆主菜,5.0,1,130,Easy,5,BBC Good Food,https://www.bbcgoodfood.com/recipes/greek-style-roast-lamb-new-potatoes-with-tomato-olive-sauce
