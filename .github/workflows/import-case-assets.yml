@@ -24,7 +24,8 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
           from urllib.request import Request, urlopen
-          import hashlib
+          from urllib.error import HTTPError, URLError
+          import hashlib, time
 
           records = [
               {
@@ -117,9 +118,28 @@ jobs:
               target = Path(item["path"])
               target.parent.mkdir(parents=True, exist_ok=True)
               request = Request(item["url"], headers={"User-Agent": "77-Infographic-Case-Asset-Importer/1.0"})
-              with urlopen(request, timeout=60) as response:
-                  data = response.read()
-              if not valid_image(data, target.suffix):
+              data = None
+              for attempt in range(6):
+                  try:
+                      with urlopen(request, timeout=90) as response:
+                          data = response.read()
+                      break
+                  except HTTPError as exc:
+                      if exc.code != 429 and exc.code < 500:
+                          raise
+                      if attempt == 5:
+                          raise
+                      wait = min(60, 8 * (2 ** attempt))
+                      print(f"HTTP {exc.code} for {item['case']}; retrying in {wait}s")
+                      time.sleep(wait)
+                  except URLError:
+                      if attempt == 5:
+                          raise
+                      wait = min(60, 8 * (2 ** attempt))
+                      print(f"Network error for {item['case']}; retrying in {wait}s")
+                      time.sleep(wait)
+              time.sleep(3)
+              if data is None or not valid_image(data, target.suffix):
                   raise SystemExit(f"Image signature validation failed: {target}")
               if len(data) < 1000:
                   raise SystemExit(f"Image unexpectedly small: {target}")
