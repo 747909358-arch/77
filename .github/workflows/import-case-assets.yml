@@ -247,6 +247,50 @@ jobs:
                   "source": "https://commons.wikimedia.org/wiki/File:Fitness_logo_watchos.png",
                   "credit": "Apple Inc., Fitness app logo on Apple Watch, 2014, Wikimedia Commons. Public-domain copyright status for simple geometric artwork; trademark rights remain separate.",
                   "note": "Apple Watch Fitness应用的三色活动圆环图标，与案例主题直接相关；作为开放许可补充图，品牌商标权仍可能存在。"
+              },
+              {
+                  "case": "界面卡片中的共同区域分组（共同区域律）",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/LawofcommonRegion.jpg",
+                  "path": "05-Gestalt视觉组织原则/03-经典案例研究/案例/03-共同区域-案例03-界面卡片中的共同区域分组/assets/alternative-open-license-01.jpg",
+                  "file": "LawofcommonRegion.jpg",
+                  "creator": "BE12M",
+                  "license": "CC BY-SA 4.0",
+                  "source": "https://commons.wikimedia.org/wiki/File:LawofcommonRegion.jpg",
+                  "credit": "BE12M, Law of common region, 2019, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ .",
+                  "note": "以同一边界圈定的点群说明共同区域律；是界面卡片分组的原理补充图，不是实际软件界面截图。"
+              },
+              {
+                  "case": "缺口几何图形的整体识别（闭合律）",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Kanisza_Triangle.jpg",
+                  "path": "05-Gestalt视觉组织原则/03-经典案例研究/案例/03-闭合律-案例03-缺口几何图形的整体识别/assets/alternative-open-license-01.jpg",
+                  "file": "Kanisza_Triangle.jpg",
+                  "creator": "Baango",
+                  "license": "CC BY-SA 4.0",
+                  "source": "https://commons.wikimedia.org/wiki/File:Kanisza_Triangle.jpg",
+                  "credit": "Baango, Kanisza Triangle, 2016, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ .",
+                  "note": "Kanizsa三角形通过不完整圆形诱发未绘制三角形的整体知觉，直接说明闭合律。"
+              },
+              {
+                  "case": "交叉曲线的连续路径（连续律）",
+                  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Gestaltpsychologie_Gute_Fortsetzung.svg/500px-Gestaltpsychologie_Gute_Fortsetzung.svg.png",
+                  "path": "05-Gestalt视觉组织原则/03-经典案例研究/案例/03-连续律-案例03-交叉曲线的连续路径/assets/alternative-open-license-01.png",
+                  "file": "Gestaltpsychologie_Gute_Fortsetzung.svg.png",
+                  "creator": "Mabit1",
+                  "license": "CC BY-SA 4.0",
+                  "source": "https://commons.wikimedia.org/wiki/File:Gestaltpsychologie_Gute_Fortsetzung.svg",
+                  "credit": "Mabit1, Gesetz der guten Fortsetzung, 2022, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ . PNG preview generated from SVG.",
+                  "note": "两条线段在交叉处仍被感知为连续路径；适用于连续律案例。"
+              },
+              {
+                  "case": "表单标签与输入框（接近律）",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Gestalt_ley_de_proximidad.png",
+                  "path": "05-Gestalt视觉组织原则/03-经典案例研究/案例/02-接近律-案例02-表单标签与输入框/assets/alternative-open-license-01.png",
+                  "file": "Gestalt_ley_de_proximidad.png",
+                  "creator": "Not machine-identified on Commons file page; uploaded by Paua",
+                  "license": "Public domain (simple diagram/common information; Commons PD-ineligible marking)",
+                  "source": "https://commons.wikimedia.org/wiki/File:Gestalt_ley_de_proximidad.png",
+                  "credit": "Gestalt ley de proximidad, Wikimedia Commons. Public domain as a simple diagram; file page lists Paua as uploader and does not identify an author.",
+                  "note": "以点群距离说明接近律，是表单标签与输入框分组的原理补充图，不是实际表单UI截图。"
               }
           ]
 
