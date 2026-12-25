@@ -14,6 +14,6 @@
 
 - 候选图像文件页：https://commons.wikimedia.org/wiki/File:TeaprocessingZh.svg
 - 作者：Sjschen
-- 许可标注：GNU Free Documentation License 1.2 或更高版本（按 Commons 文件页声明），须遵守署名及许可证要求；SVG需转换为PNG才满足本库格式口径。
+- 许可标注：GNU Free Documentation License 1.2 或更高版本，且 Commons 文件页同时标注 CC BY-SA 3.0 Unported；须按所选许可遵守署名及相同方式共享要求。原文件为 SVG，需转换为 PNG 才满足本库格式口径。
 - 匹配说明：该图展示绿茶、白茶、乌龙茶、红茶及后发酵茶的加工路径，包含红茶相关加工分支，但不是原Figma六步采摘至分级信息图；仅可作为开放许可的补充流程图，不可冒充原作。
 - 当前状态：来源与许可标注已核验；原始文件为SVG，尚未下载、转换或提交到本案例目录，不计为本地 JPG/PNG。原Figma来源仍保留为原案例出处。
