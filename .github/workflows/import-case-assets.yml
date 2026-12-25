@@ -291,6 +291,28 @@ jobs:
                   "source": "https://commons.wikimedia.org/wiki/File:Gestalt_ley_de_proximidad.png",
                   "credit": "Gestalt ley de proximidad, Wikimedia Commons. Public domain as a simple diagram; file page lists Paua as uploader and does not identify an author.",
                   "note": "以点群距离说明接近律，是表单标签与输入框分组的原理补充图，不是实际表单UI截图。"
+              },
+              {
+                  "case": "统一样式的链接与导航元素（相似律）",
+                  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Gestalt_similarity.svg/960px-Gestalt_similarity.svg.png",
+                  "path": "05-Gestalt视觉组织原则/03-经典案例研究/案例/03-相似律-案例03-统一样式的链接与导航元素/assets/alternative-open-license-01.png",
+                  "file": "Gestalt_similarity.svg.png",
+                  "creator": "Kasufcgslfguhvsne",
+                  "license": "Public domain (simple explanatory diagram; Commons PD-ineligible marking)",
+                  "source": "https://commons.wikimedia.org/wiki/File:Gestalt_similarity.svg",
+                  "credit": "Kasufcgslfguhvsne, Gestalt similarity diagram, Wikimedia Commons. Public domain as a simple explanatory diagram; PNG preview generated from SVG.",
+                  "note": "以同形圆点说明相似律的分组机制；作为统一链接与导航样式的原理补充图，不是实际网页导航截图。"
+              },
+              {
+                  "case": "双语面包店菜单牌（接近律）",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Bakery_Menu.jpg",
+                  "path": "05-Gestalt视觉组织原则/03-经典案例研究/案例/03-接近律-案例03-双语面包店菜单牌/assets/alternative-open-license-01.jpg",
+                  "file": "Bakery_Menu.jpg",
+                  "creator": "Thelosthistorian",
+                  "license": "CC BY-SA 4.0",
+                  "source": "https://commons.wikimedia.org/wiki/File:Bakery_Menu.jpg",
+                  "credit": "Thelosthistorian, Bakery Menu, 2017, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ .",
+                  "note": "展示真实面包店菜单的分组、层级与间距；图像本身为英文菜单，不是双语菜单，故仅作菜单布局补充素材。"
               }
           ]
 
