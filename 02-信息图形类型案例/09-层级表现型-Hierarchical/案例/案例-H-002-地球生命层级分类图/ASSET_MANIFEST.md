@@ -15,3 +15,16 @@
 2. 未明确许可的图片不复制、不生成可下载镜像、不用于再发布。
 3. 数据附件必须区分原始数据、公开数据的研究性子集和研究者重建数据。
 4. 本清单中的“草案”不表示已通过 SC-IMG 六维图像验收。
+
+### Imported asset: alternative-open-license-01.jpg
+
+- 对应案例：地球生命层级分类图
+- 本地文件：02-信息图形类型案例/09-层级表现型-Hierarchical/案例/案例-H-002-地球生命层级分类图/assets/alternative-open-license-01.jpg
+- 原始文件名：Tree_of_life_on_Earth_with_geological_timeline.jpg
+- 作者/机构：Pablo Carlos Budassi
+- 许可：CC BY-SA 4.0
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Tree_of_life_on_Earth_with_geological_timeline.jpg
+- 署名建议：Pablo Carlos Budassi, 2023, Wikimedia Commons. CC BY-SA 4.0. Attribution: Pablo Carlos Budassi; license link: https://creativecommons.org/licenses/by-sa/4.0/ .
+- SHA-256：cc1d5fb473f8bd05d99df016a9fe8bac9ad42fdf45f4718cf197d1047a52d320
+- 匹配说明：展示生命演化分支与地质年代的补充图；不是原案例页面的原图。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

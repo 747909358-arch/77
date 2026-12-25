@@ -17,3 +17,16 @@
 - 许可标注：美国联邦政府作品，17 U.S.C. §105 公有领域标注
 - 匹配说明：这张图为人眼横切面，来源为美国国家眼科研究所；适合作为剖面结构补充图，但不是 Visme 案例原图。
 - 当前状态：来源页与许可信息已核验；文件尚未下载或提交至本案例目录，不计为本地 JPG/PNG。原案例来源与本候选图像必须分别标注，不能将候选素材冒充原作。
+
+### Imported asset: alternative-open-license-01.png
+
+- 对应案例：人眼外部与剖面结构
+- 本地文件：02-信息图形类型案例/12-解剖型-Anatomical/案例/外部精选-02-人眼外部与剖面结构/assets/alternative-open-license-01.png
+- 原始文件名：Human_eye_cross-sectional_view_grayscale.png
+- 作者/机构：National Eye Institute (NIH)
+- 许可：Public domain in the United States (U.S. federal government work)
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Human_eye_cross-sectional_view_grayscale.png
+- 署名建议：National Eye Institute, NIH. Public domain in the United States; credit requested by source.
+- SHA-256：ef544975236539d576444d6aa356773fddfc5679da64d92bad62d8e343995a4c
+- 匹配说明：人眼横截面开放素材补充图；不是 Cleveland Clinic 原图。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

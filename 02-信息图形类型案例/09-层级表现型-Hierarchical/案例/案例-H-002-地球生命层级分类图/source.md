@@ -24,3 +24,16 @@
 - “用户上传”仅说明本库当前分析材料的输入来源，不等于原作品作者或首发来源。
 - 作品标题、图面文字和分析中的推测不得被改写成已确认的来源事实。
 - 未确认的信息统一标注“待核实”，不补造 URL、作者、日期、授权或数据来源。
+
+### Imported asset: alternative-open-license-01.jpg
+
+- 对应案例：地球生命层级分类图
+- 本地文件：02-信息图形类型案例/09-层级表现型-Hierarchical/案例/案例-H-002-地球生命层级分类图/assets/alternative-open-license-01.jpg
+- 原始文件名：Tree_of_life_on_Earth_with_geological_timeline.jpg
+- 作者/机构：Pablo Carlos Budassi
+- 许可：CC BY-SA 4.0
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Tree_of_life_on_Earth_with_geological_timeline.jpg
+- 署名建议：Pablo Carlos Budassi, 2023, Wikimedia Commons. CC BY-SA 4.0. Attribution: Pablo Carlos Budassi; license link: https://creativecommons.org/licenses/by-sa/4.0/ .
+- SHA-256：cc1d5fb473f8bd05d99df016a9fe8bac9ad42fdf45f4718cf197d1047a52d320
+- 匹配说明：展示生命演化分支与地质年代的补充图；不是原案例页面的原图。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

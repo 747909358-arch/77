@@ -15,3 +15,16 @@
 2. 未明确许可的图片不复制、不生成可下载镜像、不用于再发布。
 3. 数据附件必须区分原始数据、公开数据的研究性子集和研究者重建数据。
 4. 本清单中的“草案”不表示已通过 SC-IMG 六维图像验收。
+
+### Imported asset: alternative-open-license-01.jpg
+
+- 对应案例：法国历史编年图
+- 本地文件：02-信息图形类型案例/03-时间轴型信息图形/案例/案例002-法国历史编年图/assets/alternative-open-license-01.jpg
+- 原始文件名：Timeline_of_French_history_in_19th_century_EN_by_shakko.jpg
+- 作者/机构：shakko
+- 许可：CC BY-SA 4.0
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Timeline_of_French_history_in_19th_century_EN_by_shakko.jpg
+- 署名建议：Wikimedia Commons, author shakko, 2022. CC BY-SA 4.0. Attribution: shakko; license link: https://creativecommons.org/licenses/by-sa/4.0/ .
+- SHA-256：88a44a463fc3dd410a33992c88e0ce0aaf98a169189a6319d6b0b89d46de66b3
+- 匹配说明：19世纪法国历史时间线补充图；不是原案例页面的原图，也不覆盖法国全部历史时期。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。
