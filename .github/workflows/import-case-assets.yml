@@ -1,0 +1,131 @@
+name: Import verified open-license case images
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/import-case-assets.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  import-images:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Download and validate selected images
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+          import hashlib
+
+          records = [
+              {
+                  "case": "法国历史编年图",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Timeline_of_French_history_in_19th_century_EN_by_shakko.jpg",
+                  "path": "02-信息图形类型案例/03-时间轴型信息图形/案例/案例002-法国历史编年图/assets/alternative-open-license-01.jpg",
+                  "file": "Timeline_of_French_history_in_19th_century_EN_by_shakko.jpg",
+                  "creator": "shakko",
+                  "license": "CC BY-SA 4.0",
+                  "source": "https://commons.wikimedia.org/wiki/File:Timeline_of_French_history_in_19th_century_EN_by_shakko.jpg",
+                  "credit": "Wikimedia Commons, author shakko, 2022. CC BY-SA 4.0. Attribution: shakko; license link: https://creativecommons.org/licenses/by-sa/4.0/ .",
+                  "note": "19世纪法国历史时间线补充图；不是原案例页面的原图，也不覆盖法国全部历史时期。"
+              },
+              {
+                  "case": "地球生命层级分类图",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Tree_of_life_on_Earth_with_geological_timeline.jpg",
+                  "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/案例-H-002-地球生命层级分类图/assets/alternative-open-license-01.jpg",
+                  "file": "Tree_of_life_on_Earth_with_geological_timeline.jpg",
+                  "creator": "Pablo Carlos Budassi",
+                  "license": "CC BY-SA 4.0",
+                  "source": "https://commons.wikimedia.org/wiki/File:Tree_of_life_on_Earth_with_geological_timeline.jpg",
+                  "credit": "Pablo Carlos Budassi, 2023, Wikimedia Commons. CC BY-SA 4.0. Attribution: Pablo Carlos Budassi; license link: https://creativecommons.org/licenses/by-sa/4.0/ .",
+                  "note": "展示生命演化分支与地质年代的补充图；不是原案例页面的原图。"
+              },
+              {
+                  "case": "人体组织结构与器官系统",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Human_Anatomy_%28NIH_BioArt_519_-_657946%29.png",
+                  "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/外部精选-01-人体组织结构与器官系统/assets/alternative-open-license-01.png",
+                  "file": "Human_Anatomy_(NIH_BioArt_519_-_657946).png",
+                  "creator": "Ryan Kissinger; courtesy of NIAID",
+                  "license": "Public domain in the United States (U.S. federal government work; Commons file statement)",
+                  "source": "https://commons.wikimedia.org/wiki/File:Human_Anatomy_(NIH_BioArt_519_-_657946).png",
+                  "credit": "Courtesy of NIAID, Ryan Kissinger. NIH BioArt 519. Public domain in the United States as identified on the Commons file page.",
+                  "note": "开放素材补充图；不是 National Geographic 原图。"
+              },
+              {
+                  "case": "人眼外部与剖面结构",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Human_eye_cross-sectional_view_grayscale.png",
+                  "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/外部精选-02-人眼外部与剖面结构/assets/alternative-open-license-01.png",
+                  "file": "Human_eye_cross-sectional_view_grayscale.png",
+                  "creator": "National Eye Institute (NIH)",
+                  "license": "Public domain in the United States (U.S. federal government work)",
+                  "source": "https://commons.wikimedia.org/wiki/File:Human_eye_cross-sectional_view_grayscale.png",
+                  "credit": "National Eye Institute, NIH. Public domain in the United States; credit requested by source.",
+                  "note": "人眼横截面开放素材补充图；不是 Cleveland Clinic 原图。"
+              }
+          ]
+
+          def valid_image(data, suffix):
+              if suffix.lower() in (".jpg", ".jpeg"):
+                  return data.startswith(bytes.fromhex("FFD8FF"))
+              if suffix.lower() == ".png":
+                  return data.startswith(bytes.fromhex("89504E470D0A1A0A"))
+              return False
+
+          for item in records:
+              target = Path(item["path"])
+              target.parent.mkdir(parents=True, exist_ok=True)
+              request = Request(item["url"], headers={"User-Agent": "77-Infographic-Case-Asset-Importer/1.0"})
+              with urlopen(request, timeout=60) as response:
+                  data = response.read()
+              if not valid_image(data, target.suffix):
+                  raise SystemExit(f"Image signature validation failed: {target}")
+              if len(data) < 1000:
+                  raise SystemExit(f"Image unexpectedly small: {target}")
+              target.write_bytes(data)
+              digest = hashlib.sha256(data).hexdigest()
+              print(f"Downloaded {item['case']}: {target} ({len(data)} bytes, SHA256 {digest})")
+
+              block = (
+                  f"\n\n### Imported asset: {target.name}\n\n"
+                  f"- 对应案例：{item['case']}\n"
+                  f"- 本地文件：{target.as_posix()}\n"
+                  f"- 原始文件名：{item['file']}\n"
+                  f"- 作者/机构：{item['creator']}\n"
+                  f"- 许可：{item['license']}\n"
+                  f"- 来源文件页：{item['source']}\n"
+                  f"- 署名建议：{item['credit']}\n"
+                  f"- SHA-256：{digest}\n"
+                  f"- 匹配说明：{item['note']}\n"
+                  f"- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。\n"
+              )
+              case_root = target.parent.parent
+              for filename in ("source.md", "ASSET_MANIFEST.md"):
+                  doc = case_root / filename
+                  text = doc.read_text(encoding="utf-8") if doc.exists() else f"# {item['case']}\n"
+                  marker = f"### Imported asset: {target.name}"
+                  if marker not in text:
+                      doc.write_text(text.rstrip() + block, encoding="utf-8")
+          PY
+
+      - name: Commit imported images and attribution records
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "02-信息图形类型案例/"
+          if git diff --cached --quiet; then
+            echo "No image changes to commit."
+            exit 0
+          fi
+          git commit -m "Import four verified open-license case images"
+          git push
