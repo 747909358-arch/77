@@ -2,7 +2,7 @@
 
 ## 仓库图片资产状态校正（2026-12-25）
 
-- 当前仓库文件：本目录存在 `assets/source-image-01.png`，文件大小与 SHA-256 已登记于 `ASSET_MANIFEST.md`。
+- 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `assets/alternative-open-license-01.png`，许可与 SHA-256 见下方 Imported asset 记录。
 - 作品线索：Wang 等人在 IEEE TVCG / InfoVis 2017 的 EdWordle 研究案例；论文/项目页面已登记。
 - 权利边界：学术论文和图像的版权/再分发许可未核实；当前文件存在不等于获得 IEEE 或作者授权。
 
