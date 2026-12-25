@@ -17,14 +17,14 @@
 4. 本清单中的“草案”不表示已通过 SC-IMG 六维图像验收。
 
 
-## 补充候选图片资产（2026-12-25）
+## 已入库补充图片资产（2026-12-25）
 
 - 候选图片文件页：https://commons.wikimedia.org/wiki/File:IBM_Logo_1967-1972.svg
 - 原始图片文件：https://upload.wikimedia.org/wikipedia/commons/f/f3/IBM_Logo_1967-1972.svg
 - 图片作者/权利人标注：Paul Rand / IBM
 - Commons 页面许可标注：Commons 标注为公有领域简单文字标志；商标权仍可能存在
 - 使用说明：原始文件为 SVG，不符合 JPG/PNG 统计口径；需在核对转换后保留矢量来源和转换说明。
-- 资产状态：来源及许可标注已核验；二进制文件尚未下载/提交，**当前仍不计为本地 JPG/PNG 图片**。
+- 资产状态：对应图片二进制已入库并于 2026-12-25 完成目视检查；该素材为开放许可补充图，不是原案例首发图。
 
 ### Imported asset: alternative-open-license-01.png
 
