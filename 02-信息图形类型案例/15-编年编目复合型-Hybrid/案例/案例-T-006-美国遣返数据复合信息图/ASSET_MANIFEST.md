@@ -26,3 +26,16 @@
 - 清理原因：South China Morning Post 原作图像；未取得书面再分发许可。
 - 当前状态：本目录不再托管上述原作二进制；保留案例分析与来源链接。未取得权利人明确许可或可验证开放许可前，不重新导入原作图片。
 - 历史说明：本次仅移除当前分支文件，未重写 Git 历史；旧提交仍可能保留历史对象。
+
+### Imported asset: alternative-open-license-01.png
+
+- 对应案例：T-006 美国遣返数据复合信息图
+- 本地文件：02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/案例-T-006-美国遣返数据复合信息图/assets/alternative-open-license-01.png
+- 原始文件名：Removals,_Returns_and_Expulsions_from_the_U.S.png
+- 作者/机构：Superb Owl
+- 许可：CC BY 4.0
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Removals,_Returns_and_Expulsions_from_the_U.S.png
+- 署名建议：Superb Owl, Removals, Returns and Expulsions from the U.S. (FY 2012-2022), 2024, Wikimedia Commons. CC BY 4.0. License: https://creativecommons.org/licenses/by/4.0/ .
+- SHA-256：c97f6b830cc46d7b97ffdd571937c3ec70e090537cdfb9fe3657caf9288b5f5a
+- 匹配说明：2012-2022财年美国遣返、退回与驱逐数据图；与美国遣返主题高度相关，可作为开放许可补充图，但不是 SCMP 原作。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

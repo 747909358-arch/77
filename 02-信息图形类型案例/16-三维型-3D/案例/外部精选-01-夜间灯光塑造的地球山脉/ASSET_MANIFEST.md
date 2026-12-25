@@ -26,3 +26,16 @@
 - 清理原因：Jacob Wasilkowski 作品图像；未找到允许公开再分发的许可。
 - 当前状态：本目录不再托管上述原作二进制；保留案例分析与来源链接。未取得权利人明确许可或可验证开放许可前，不重新导入原作图片。
 - 历史说明：本次仅移除当前分支文件，未重写 Git 历史；旧提交仍可能保留历史对象。
+
+### Imported asset: alternative-open-license-01.jpg
+
+- 对应案例：夜间灯光塑造的地球山脉
+- 本地文件：02-信息图形类型案例/16-三维型-3D/案例/外部精选-01-夜间灯光塑造的地球山脉/assets/alternative-open-license-01.jpg
+- 原始文件名：Earth_at_Night.jpg
+- 作者/机构：NASA
+- 许可：Public Domain in the United States (NASA-created image; page notes third-party exceptions)
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Earth_at_Night.jpg
+- 署名建议：NASA, Earth at Night, NASA public-domain image via Wikimedia Commons.
+- SHA-256：ed96a40b6d1b038e4f01bbd197e2fe17fc32b10c02145b58e7af250d8473a9ef
+- 匹配说明：NASA 地球夜间灯光全球图像，作为夜间灯光地理可视化补充；不是 Jacob Wasilkowski 的 Mountains of Light 原作。不得使用 NASA 标志暗示背书。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

@@ -26,3 +26,16 @@
 - 清理原因：Reuters Graphics 原作图像；未取得书面再分发许可。
 - 当前状态：本目录不再托管上述原作二进制；保留案例分析与来源链接。未取得权利人明确许可或可验证开放许可前，不重新导入原作图片。
 - 历史说明：本次仅移除当前分支文件，未重写 Git 历史；旧提交仍可能保留历史对象。
+
+### Imported asset: alternative-open-license-01.jpg
+
+- 对应案例：全球塑料瓶消费与堆积可视化
+- 本地文件：02-信息图形类型案例/08-图片式-Photo-graphic/案例/外部精选-01-全球塑料瓶消费与堆积可视化/assets/alternative-open-license-01.jpg
+- 原始文件名：Déchets_des_bouteilles_plastiques.jpg
+- 作者/机构：Merstel007
+- 许可：CC0 1.0 Universal Public Domain Dedication
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Déchets_des_bouteilles_plastiques.jpg
+- 署名建议：Merstel007, Déchets des bouteilles plastiques, 2025, Wikimedia Commons. CC0 1.0.
+- SHA-256：ec316a084db3fc14fa328951eada687a425530b6f142e5dbe0a12be57318d6cf
+- 匹配说明：2025年塑料瓶废弃物实拍照片，适合作为塑料瓶污染的开放许可照片补充；不是 Reuters Graphics 原图，也不是消费量统计图。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

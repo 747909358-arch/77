@@ -26,3 +26,16 @@
 - 清理原因：IEEE TVCG / 作者论文图像；未找到该图可公开再分发的许可。
 - 当前状态：本目录不再托管上述原作二进制；保留案例分析与来源链接。未取得权利人明确许可或可验证开放许可前，不重新导入原作图片。
 - 历史说明：本次仅移除当前分支文件，未重写 Git 历史；旧提交仍可能保留历史对象。
+
+### Imported asset: alternative-open-license-01.png
+
+- 对应案例：BBC新闻语料故事化词云编辑
+- 本地文件：02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/外部精选-01-BBC新闻语料故事化词云编辑/assets/alternative-open-license-01.png
+- 原始文件名：Online_Services_Word_Cloud.png
+- 作者/机构：The People's Internet
+- 许可：CC0 1.0 Universal Public Domain Dedication
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Online_Services_Word_Cloud.png
+- 署名建议：The People's Internet, Online Services Word Cloud, 2023, Wikimedia Commons. CC0 1.0.
+- SHA-256：92ce4a5e9158b622001500d3d8603b24974405634b8c4b15d9093e6ca1bca979
+- 匹配说明：3D在线服务词云，可作为词云视觉形式的开放许可补充图；词汇并非 BBC 新闻语料，不能标注为 BBC 原图。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

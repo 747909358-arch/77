@@ -26,3 +26,16 @@
 - 清理原因：Reuters Graphics 原作图像；未取得书面再分发许可。
 - 当前状态：本目录不再托管上述原作二进制；保留案例分析与来源链接。未取得权利人明确许可或可验证开放许可前，不重新导入原作图片。
 - 历史说明：本次仅移除当前分支文件，未重写 Git 历史；旧提交仍可能保留历史对象。
+
+### Imported asset: alternative-open-license-01.jpg
+
+- 对应案例：人体微塑料摄入的实物堆积可视化
+- 本地文件：02-信息图形类型案例/08-图片式-Photo-graphic/案例/外部精选-02-人体微塑料摄入的实物堆积可视化/assets/alternative-open-license-01.jpg
+- 原始文件名：bacteria_to_gut-liver.jpg
+- 作者/机构：Columbia Environmental Research Center, U.S. Geological Survey
+- 许可：Public Domain (USGS official page)
+- 来源文件页：https://www.usgs.gov/media/images/graphical-abstract-relationship-microplastics-and-human-body
+- 署名建议：Columbia Environmental Research Center, USGS, Graphical abstract of the relationship of microplastics and human body, September 2024 (approx.). Public Domain.
+- SHA-256：9acbd5645e8842e57ecd7e77203cf986fbd73c1b405e294d9caba8e58d9eb0b0
+- 匹配说明：展示微塑料经吸入、摄入和皮肤接触等路径进入人体，并说明肠-肝轴影响；作为人体微塑料主题补充图，不是 Reuters 原图。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。
