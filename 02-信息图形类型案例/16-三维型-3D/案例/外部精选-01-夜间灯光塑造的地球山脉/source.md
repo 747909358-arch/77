@@ -1,5 +1,12 @@
 # 夜间灯光塑造的地球山脉（Earth at Night, Mountains of Light）｜来源记录
 
+## 仓库图片资产状态校正（2026-12-25）
+
+- 当前仓库文件：本目录存在 `assets/source-image-01.jpeg`，文件大小与 SHA-256 已登记于 `ASSET_MANIFEST.md`。
+- 作品线索：Jacob Wasilkowski；Information is Beautiful Awards 页面已登记。
+- 权利边界：原作图像再分发许可未核实；当前文件存在不等于已取得公开托管或再发布授权。
+
+
 - 作品/项目：夜间灯光塑造的地球山脉（Earth at Night, Mountains of Light）
 - 发布方/作者：Jacob Wasilkowski；Information is Beautiful Awards
 - 原始页面：https://www.informationisbeautifulawards.com/showcase/4257-earth-at-night-mountains-of-light

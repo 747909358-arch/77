@@ -1,5 +1,12 @@
 # 来源记录｜T-006 美国遣返数据复合信息图
 
+## 仓库图片资产状态校正（2026-12-25）
+
+- 当前仓库文件：本目录存在 `assets/source-image-01.jpg`，文件大小与 SHA-256 已登记于 `ASSET_MANIFEST.md`。
+- 作品线索：Marcelo Duhalde / South China Morning Post；相关获奖页、论文和作品页面已列于下方。
+- 权利边界：原作图像及再分发许可未确认；当前文件存在不等于已取得公开托管或再发布授权。
+
+
 - 作品标题：Deportations from the US
 - 作者/机构：Marcelo Duhalde / South China Morning Post
 - 原始展示页：https://www.informationisbeautifulawards.com/showcase/1865-deportations-from-the-us

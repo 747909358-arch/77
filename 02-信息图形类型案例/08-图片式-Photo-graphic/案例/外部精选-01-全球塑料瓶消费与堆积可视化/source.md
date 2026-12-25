@@ -1,5 +1,12 @@
 # 全球塑料瓶消费与堆积可视化（Drowning in Plastic）｜来源记录
 
+## 仓库图片资产状态校正（2026-12-25）
+
+- 当前仓库文件：本目录存在 `assets/source-image-01.png`，文件大小与 SHA-256 已登记于 `ASSET_MANIFEST.md`。
+- 作品线索：Reuters Graphics；作者 Simon Scarr、Marco Hernandez、Manas Sharma；获奖页链接见下方。
+- 权利边界：原作图像再分发许可未核实。当前仓库文件存在不代表取得复制、公开托管或再发布授权；不得标记为开放许可。
+
+
 - 作品/项目：全球塑料瓶消费与堆积可视化（Drowning in Plastic）
 - 发布方/作者：Reuters Graphics；Information is Beautiful Awards
 - 原始页面：https://www.informationisbeautifulawards.com/showcase/4009-drowning-in-plastic-visualising-the-world-s-addiction-to-plastic-bottles
