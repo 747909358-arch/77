@@ -236,6 +236,17 @@ jobs:
                   "source": "https://commons.wikimedia.org/wiki/File:TargetCorporationLogo.png",
                   "credit": "Target Corporation, Target bullseye logo, 2006, Wikimedia Commons. Public-domain copyright status for simple geometric artwork; trademark rights remain separate.",
                   "note": "Target靶心标志由同心几何形构成，适用于对称与秩序原则分析；商标权仍可能存在。"
+              },
+              {
+                  "case": "Apple 活动圆环（简洁律）",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Fitness_logo_watchos.png",
+                  "path": "05-Gestalt视觉组织原则/03-经典案例研究/案例/01-简洁律-案例01-Apple活动圆环/assets/alternative-open-license-01.png",
+                  "file": "Fitness_logo_watchos.png",
+                  "creator": "Apple Inc.",
+                  "license": "Public domain (simple geometric/text logo threshold; trademark restrictions may still apply)",
+                  "source": "https://commons.wikimedia.org/wiki/File:Fitness_logo_watchos.png",
+                  "credit": "Apple Inc., Fitness app logo on Apple Watch, 2014, Wikimedia Commons. Public-domain copyright status for simple geometric artwork; trademark rights remain separate.",
+                  "note": "Apple Watch Fitness应用的三色活动圆环图标，与案例主题直接相关；作为开放许可补充图，品牌商标权仍可能存在。"
               }
           ]
 
