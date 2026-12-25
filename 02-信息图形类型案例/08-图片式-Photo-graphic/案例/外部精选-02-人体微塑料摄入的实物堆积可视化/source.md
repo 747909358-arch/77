@@ -2,7 +2,7 @@
 
 ## 仓库图片资产状态校正（2026-12-25）
 
-- 当前仓库文件：本目录存在 `assets/source-image-01.png`，文件大小与 SHA-256 已登记于 `ASSET_MANIFEST.md`。
+- 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `assets/alternative-open-license-01.jpg`，许可与 SHA-256 见下方 Imported asset 记录。
 - 作品线索：Reuters Graphics；Information is Beautiful Awards 页面列出作品 A Plateful of Plastic，来源链接见下方。
 - 权利边界：原作图像再分发许可未核实。当前仓库文件存在不代表取得复制、公开托管或再发布授权；不得标记为开放许可。
 
