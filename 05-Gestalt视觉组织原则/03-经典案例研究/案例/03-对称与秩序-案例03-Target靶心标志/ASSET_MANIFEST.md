@@ -46,3 +46,16 @@
 - Commons 页面许可标注：Commons 标注为公有领域简单几何标志；商标权仍可能存在
 - 使用说明：简单几何标志版权门槛判断为公有领域；商标及其他权利不因此自动消失。仅用于案例分析，不暗示品牌背书。
 - 资产状态：来源及许可标注已核验；二进制文件尚未下载/提交，**当前仍不计为本地 JPG/PNG 图片**。
+
+### Imported asset: alternative-open-license-01.png
+
+- 对应案例：Target 靶心标志（对称与秩序）
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/03-对称与秩序-案例03-Target靶心标志/assets/alternative-open-license-01.png
+- 原始文件名：TargetCorporationLogo.png
+- 作者/机构：Target Corporation
+- 许可：Public domain (simple geometric logo threshold; trademark restrictions may still apply)
+- 来源文件页：https://commons.wikimedia.org/wiki/File:TargetCorporationLogo.png
+- 署名建议：Target Corporation, Target bullseye logo, 2006, Wikimedia Commons. Public-domain copyright status for simple geometric artwork; trademark rights remain separate.
+- SHA-256：895f5b32950034c6f235a887968317e6a97820c35840cabcf75d17fbf9bab5e8
+- 匹配说明：Target靶心标志由同心几何形构成，适用于对称与秩序原则分析；商标权仍可能存在。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

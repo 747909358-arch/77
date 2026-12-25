@@ -25,3 +25,16 @@
 - Commons 页面许可标注：CC BY-SA 4.0
 - 使用说明：可分享和改编，必须署名，改编内容须采用相同或兼容许可。
 - 资产状态：来源及许可标注已核验；二进制文件尚未下载/提交，**当前仍不计为本地 JPG/PNG 图片**。
+
+### Imported asset: alternative-open-license-01.png
+
+- 对应案例：Rubin 花瓶双稳态图（图底关系）
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/01-图底关系-案例01-Rubin花瓶/assets/alternative-open-license-01.png
+- 原始文件名：Rubin's_Vase.png
+- 作者/机构：Anonymousracoon123
+- 许可：CC BY-SA 4.0
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Rubin%27s_Vase.png
+- 署名建议：Anonymousracoon123, Rubin's Vase, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ .
+- SHA-256：916774c821392bfc958fc965bf95c9ab3955b5dd4987dd9d86cfdba06a60c156
+- 匹配说明：经典图底双稳态示例，适用于Rubin花瓶案例。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

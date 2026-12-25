@@ -18,3 +18,16 @@
 - Commons 页面许可标注：Commons 标注为公有领域简单文字标志；商标权仍可能存在
 - 使用说明：原始文件为 SVG，不符合 JPG/PNG 统计口径；需在核对转换后保留矢量来源和转换说明。
 - 当前状态：已核验来源页和许可标注；**图片二进制尚未下载或提交至本案例目录**。不得将本条记录表述为图片已入库。
+
+### Imported asset: alternative-open-license-01.png
+
+- 对应案例：IBM 13条纹标志（闭合律）
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/01-闭合律-案例01-IBM条纹标志/assets/alternative-open-license-01.png
+- 原始文件名：IBM_Logo_1967-1972.svg.png
+- 作者/机构：Paul Rand / IBM
+- 许可：Public domain (simple geometric/text logo; trademark restrictions may still apply)
+- 来源文件页：https://commons.wikimedia.org/wiki/File:IBM_Logo_1967-1972.svg
+- 署名建议：Paul Rand / IBM, IBM 13-stripes logo (1967–1972), Wikimedia Commons. Public-domain copyright status for simple logo artwork; trademark rights remain separate.
+- SHA-256：539baf15caa6b907fd5d658f6ed780a334743e19718b480ac2f9f89de5326f03
+- 匹配说明：1967–1972年IBM 13条纹标志；Commons SVG文件的PNG预览转换图。仅作设计分析，不暗示品牌背书。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

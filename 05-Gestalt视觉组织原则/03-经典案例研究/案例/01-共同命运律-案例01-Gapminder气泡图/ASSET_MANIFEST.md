@@ -25,3 +25,16 @@
 - Commons 页面许可标注：CC BY 4.0
 - 使用说明：可分享和改编，必须署名。Commons 文件页记录该图片为 Gapminder Bubbles 示例图。
 - 资产状态：来源及许可标注已核验；二进制文件尚未下载/提交，**当前仍不计为本地 JPG/PNG 图片**。
+
+### Imported asset: alternative-open-license-01.png
+
+- 对应案例：Gapminder 动态气泡图（共同命运律）
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/01-共同命运律-案例01-Gapminder气泡图/assets/alternative-open-license-01.png
+- 原始文件名：Gapminder_sample.png
+- 作者/机构：Gapminder Foundation
+- 许可：CC BY 4.0
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Gapminder_sample.png
+- 署名建议：Gapminder Foundation, Gapminder sample, 2023. CC BY 4.0. Attribution: Gapminder Foundation; license: https://creativecommons.org/licenses/by/4.0/ .
+- SHA-256：2a01eb8609cd190478a8aca6bdf770f4facb3d893f5dbe2f292a04932a5e34e3
+- 匹配说明：Gapminder Bubbles 示例图，适用于共同命运律的动态群体趋势说明；为开放许可补充素材。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

@@ -25,3 +25,16 @@
 - Commons 页面许可标注：CC BY-SA 4.0
 - 使用说明：可分享和改编，必须署名，改编内容须采用相同或兼容许可。该图片对应标志中的隐藏箭头分析。
 - 资产状态：来源及许可标注已核验；二进制文件尚未下载/提交，**当前仍不计为本地 JPG/PNG 图片**。
+
+### Imported asset: alternative-open-license-01.jpg
+
+- 对应案例：FedEx 隐藏箭头（图底关系）
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/02-图底关系-案例02-FedEx隐藏箭头/assets/alternative-open-license-01.jpg
+- 原始文件名：FedEx_logo.jpg
+- 作者/机构：Bəhram Camalov
+- 许可：CC BY-SA 4.0
+- 来源文件页：https://commons.wikimedia.org/wiki/File:FedEx_logo.jpg
+- 署名建议：Bəhram Camalov, FedEx logo, 2016, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ .
+- SHA-256：13dc8fc5a1742478535e1ce243cc310b7a68c8e13449e57247e562455c081350
+- 匹配说明：FedEx字标中的隐藏箭头是图底关系分析重点；图片为开放许可补充素材，品牌商标权仍可能存在。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。
