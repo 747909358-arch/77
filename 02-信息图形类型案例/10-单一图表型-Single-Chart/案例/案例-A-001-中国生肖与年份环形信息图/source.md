@@ -24,3 +24,16 @@
 - “用户上传”仅说明本库当前分析材料的输入来源，不等于原作品作者或首发来源。
 - 作品标题、图面文字和分析中的推测不得被改写成已确认的来源事实。
 - 未确认的信息统一标注“待核实”，不补造 URL、作者、日期、授权或数据来源。
+
+### Imported asset: alternative-open-license-01.png
+
+- 对应案例：中国生肖与年份环形信息图
+- 本地文件：02-信息图形类型案例/10-单一图表型-Single-Chart/案例/案例-A-001-中国生肖与年份环形信息图/assets/alternative-open-license-01.png
+- 原始文件名：Chinese_Zodiac.png
+- 作者/机构：PapaRappa97
+- 许可：CC BY-SA 4.0
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Chinese_Zodiac.png
+- 署名建议：PapaRappa97, Chinese Zodiac, 2018, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ .
+- SHA-256：e96cf5c345557a85f9b6c6b507615969c3b98949bde3fe7cc8bb7e382af6cb8f
+- 匹配说明：十二生肖环形图，含阴阳符号及十二生肖动物；适合作为生肖环形图案例补充素材，不替代原案例页面的原图。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

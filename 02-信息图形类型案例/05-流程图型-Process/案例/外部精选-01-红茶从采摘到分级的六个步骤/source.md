@@ -17,3 +17,16 @@
 - 许可标注：GNU Free Documentation License 1.2 或更高版本，且 Commons 文件页同时标注 CC BY-SA 3.0 Unported；须按所选许可遵守署名及相同方式共享要求。原文件为 SVG，需转换为 PNG 才满足本库格式口径。
 - 匹配说明：该图展示绿茶、白茶、乌龙茶、红茶及后发酵茶的加工路径，包含红茶相关加工分支，但不是原Figma六步采摘至分级信息图；仅可作为开放许可的补充流程图，不可冒充原作。
 - 当前状态：来源与许可标注已核验；原始文件为SVG，尚未下载、转换或提交到本案例目录，不计为本地 JPG/PNG。原Figma来源仍保留为原案例出处。
+
+### Imported asset: alternative-open-license-01.png
+
+- 对应案例：红茶从采摘到分级的六个步骤
+- 本地文件：02-信息图形类型案例/05-流程图型-Process/案例/外部精选-01-红茶从采摘到分级的六个步骤/assets/alternative-open-license-01.png
+- 原始文件名：Tea_processing_chart.png
+- 作者/机构：Mvc
+- 许可：CC BY-SA 2.5 (also offered under GFDL 1.2 or later and other CC BY-SA versions on the file page)
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Tea_processing_chart.png
+- 署名建议：Mvc, Tea processing chart, 2007, Wikimedia Commons. CC BY-SA 2.5. License: https://creativecommons.org/licenses/by-sa/2.5/ .
+- SHA-256：f5357766d3c29da441ae90eb95c3fda31461832e377ec1c560301c41d2baeb53
+- 匹配说明：展示鲜叶整理、萎凋、揉捻/发酵、干燥等茶叶加工分支；可作为茶加工流程补充图，但不等同于原案例所称的完整六步采摘至分级原图。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

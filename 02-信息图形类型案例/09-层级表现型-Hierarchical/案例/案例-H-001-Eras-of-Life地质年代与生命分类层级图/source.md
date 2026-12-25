@@ -24,3 +24,16 @@
 - “用户上传”仅说明本库当前分析材料的输入来源，不等于原作品作者或首发来源。
 - 作品标题、图面文字和分析中的推测不得被改写成已确认的来源事实。
 - 未确认的信息统一标注“待核实”，不补造 URL、作者、日期、授权或数据来源。
+
+### Imported asset: alternative-open-license-01.jpg
+
+- 对应案例：Eras-of-Life地质年代与生命分类层级图
+- 本地文件：02-信息图形类型案例/09-层级表现型-Hierarchical/案例/案例-H-001-Eras-of-Life地质年代与生命分类层级图/assets/alternative-open-license-01.jpg
+- 原始文件名：geologic timescale.jpg
+- 作者/机构：U.S. Geological Survey, Earthquake Hazards Program
+- 许可：Public Domain (USGS source page)
+- 来源文件页：https://www.usgs.gov/media/images/geologic-timescalejpg
+- 署名建议：U.S. Geological Survey, Earthquake Hazards Program, Geologic Time Scale, ca. 2021. Public Domain.
+- SHA-256：1aa6057e74f68c9c7d7223b2ee2921656a073f00c44b242e7ee38a5379590bda
+- 匹配说明：按宙、代、纪、世及对应年代展示地质时间尺度；可作为地质年代层级结构补充图，但不呈现生物分类树本身。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。
