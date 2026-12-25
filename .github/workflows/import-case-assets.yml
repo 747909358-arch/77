@@ -104,6 +104,28 @@ jobs:
                   "source": "https://www.usgs.gov/media/images/geologic-timescalejpg",
                   "credit": "U.S. Geological Survey, Earthquake Hazards Program, Geologic Time Scale, ca. 2021. Public Domain.",
                   "note": "按宙、代、纪、世及对应年代展示地质时间尺度；可作为地质年代层级结构补充图，但不呈现生物分类树本身。"
+              },
+              {
+                  "case": "一本书如何制作",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Life_Cycle_of_a_Book.jpg",
+                  "path": "02-信息图形类型案例/05-流程图型-Process/案例/外部精选-02-一本书如何制作/assets/alternative-open-license-01.jpg",
+                  "file": "Life_Cycle_of_a_Book.jpg",
+                  "creator": "Pradyumna Challa",
+                  "license": "Public domain dedication by the author (worldwide, subject to mandatory local law)",
+                  "source": "https://commons.wikimedia.org/wiki/File:Life_Cycle_of_a_Book.jpg",
+                  "credit": "Pradyumna Challa, Life Cycle of a Book, 2009, Wikimedia Commons. Public domain dedication.",
+                  "note": "图示木材采伐、制浆、纸张与油墨制造、图书出版、运输、使用与回收的生命周期；可作为书籍制作流程的补充，不是原案例页面的原图。"
+              },
+              {
+                  "case": "主要山脉与河流地理索引图",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Map_of_India_from_1895_showing_various_mountain_ranges%2C_chief_rivers%2C_and_principal_territorial_divisions.jpg",
+                  "path": "02-信息图形类型案例/07-地标型-Location/案例/案例-G-002-主要山脉与河流地理索引图/assets/alternative-open-license-01.jpg",
+                  "file": "Map_of_India_from_1895_showing_various_mountain_ranges_chief_rivers_and_principal_territorial_divisions.jpg",
+                  "creator": "F. S. Weller; Longmans, Green & Co.",
+                  "license": "Public Domain Mark on Wikimedia Commons; public-domain basis depends on source-country term and local law",
+                  "source": "https://commons.wikimedia.org/wiki/File:Map_of_India_from_1895_showing_various_mountain_ranges,_chief_rivers,_and_principal_territorial_divisions.jpg",
+                  "credit": "F. S. Weller, map of India showing mountain ranges, chief rivers and territorial divisions, ca. 1895. Digitized by Panjab Digital Library; Wikimedia Commons Public Domain Mark.",
+                  "note": "历史印度地图明确标注山脉、主要河流与行政区划；仅作地理索引类案例的历史补充，不是全球山脉河流总览，也不是原案例图。Commons 提示不同司法辖区的公有领域期限可能不同，公开再利用前需考虑当地法律。"
               }
           ]
 
