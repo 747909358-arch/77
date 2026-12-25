@@ -1,5 +1,7 @@
 # 什么使政府有效（What Makes The Government Effective?）｜案例分析
 
+> **主记录说明（2026-12-25）：** 本目录作为 Eileen Huang《What Makes The Government Effective?》的正式案例主记录。该作品同时具有手稿式呈现与单一核心图表特征；单一图表型目录保留跨类型索引，不另计为独立作品。官方获奖页面确认其为 2019 World Data Visualization Prize 的 Napkin 类别 Winner。
+
 - 案例性质：外部精选案例
 - 所属类型：14-手稿型-Hand-drawn
 - 信息组织逻辑：C（多指标比较/关系；推断）

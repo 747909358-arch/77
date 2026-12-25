@@ -1,5 +1,7 @@
 # 政府效能与发展指标相关性图（What Makes The Government Effective?）｜案例分析
 
+> **跨类型去重说明（2026-12-25）：** 本作品与 `14-手稿型-Hand-drawn/案例/外部精选-01-什么使政府有效` 是同一件 Eileen Huang 作品。Information is Beautiful 官方页面将其列为 2019 World Data Visualization Prize 的 Napkin 类别 Winner。此目录保留“单一图表”视角的分析，作为跨类型索引，不另计一件独立作品。主记录见 [手稿型案例记录](../../../14-手稿型-Hand-drawn/案例/外部精选-01-什么使政府有效/analysis.md)。
+
 - 案例性质：外部精选案例
 - 所属类型：10-单一图表型-Single-Chart
 - 信息组织逻辑：C（跨国家指标集合；推断）

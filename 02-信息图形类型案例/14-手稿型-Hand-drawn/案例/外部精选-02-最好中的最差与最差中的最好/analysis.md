@@ -1,10 +1,12 @@
 # 最好中的最差与最差中的最好（Worst of the Best, and Best of the Worst）｜案例分析
 
+> **图片错配纠正（2026-12-25）：** 本目录此前的 `assets/source-image-01.png` 与 Eileen Huang《What Makes The Government Effective?》图片完全相同，不属于 Rasagy Sharma《Worst of the Best, and Best of the Worst》。该错配文件已从当前分支移除；本案例保留分析和官方获奖来源链接，原作图片仍未取得，不用其他作品图像替代。
+
 - 案例性质：外部精选案例
 - 所属类型：14-手稿型-Hand-drawn
 - 信息组织逻辑：C（国家/指标的对照编目；推断）
 - 来源依据：Information is Beautiful / World Data Visualization Prize
-- 原图状态：已提供来源页面；本仓库未复制或托管原图。
+- 原图状态：未托管。此前误放的 Eileen Huang 作品图片已移除；Rasagy Sharma 原作图片尚未取得。
 - 数据状态：官方获奖页列出该作品为 Napkin 类别 Runner Up。
 
 ## 一、案例概述
