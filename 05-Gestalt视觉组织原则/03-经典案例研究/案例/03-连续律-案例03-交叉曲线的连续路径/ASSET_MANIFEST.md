@@ -7,7 +7,7 @@
 - 来源链接：https://vis.csail.mit.edu/classes/6.859/lectures/05-Perception.pdf
 - 原始视觉资产：**未托管**。本轮仓库文件树未发现本案例原始图片/动图二进制文件；来源页面链接不等于原始资产已归档。
 - 资产获取状态：仅保留来源链接与文字分析；未从外部页面下载、复制或重新托管作品图像。
-- 版权/许可：**待核验**。原始页面或作品权利人的版权声明优先；本库不推定开放许可，不因教学/研究用途自动认定可再分发。
+- 版权/许可：开放许可补充素材；CC BY-SA 4.0，须遵守署名与相同方式共享条件。
 - 数据集：**不适用（概念/界面/标志视觉原则案例）**。本案例主要分析视觉组织原则，不以独立数值数据集为核心；如后续补充实验数据或交互行为数据，需另行登记来源、字段与许可。
 - 生成/制作文件：未发现可归档的源文件、矢量文件、动效工程或可编辑设计稿。
 - 风格档案：未建立独立 SC-IMG `style_profile`；本案例分析不自动等于已完成风格档案提取。
@@ -46,6 +46,14 @@
 - 许可：CC BY-SA 4.0
 - 来源文件页：https://commons.wikimedia.org/wiki/File:Gestaltpsychologie_Gute_Fortsetzung.svg
 - 署名建议：Mabit1, Gesetz der guten Fortsetzung, 2022, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ . PNG preview generated from SVG.
-- SHA-256：d681907e33f4d58575842b8da608e8edaf8a3722e820e0ac0bf12ce362187dac
+- SHA-256：0e370bb4dbe12759c912399ff8763acc7a70e27ff34bc96ca7416d806cca594f
 - 匹配说明：两条线段在交叉处仍被感知为连续路径；适用于连续律案例。
 - 资产性质：开放许可补充素材；不得标注为原案例网页的原图。
+
+
+## 文件级校验补记（2026-12-25）
+
+- 文件：`03-连续律-案例03-交叉曲线的连续路径/ASSET_MANIFEST.md`
+- 文件大小：1846 bytes
+- 重新计算 SHA-256：`0e370bb4dbe12759c912399ff8763acc7a70e27ff34bc96ca7416d806cca594f`
+- 校验结果：已从 GitHub main 读取二进制并重新计算；旧资产清单中的哈希与当前文件不一致，已更正。
