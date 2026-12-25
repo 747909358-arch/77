@@ -16,7 +16,7 @@
 - 作者/机构：NIH National Eye Institute
 - 许可标注：美国联邦政府作品，17 U.S.C. §105 公有领域标注
 - 匹配说明：这张图为人眼横切面，来源为美国国家眼科研究所；适合作为剖面结构补充图，但不是 Visme 案例原图。
-- 当前状态：来源页与许可信息已核验；文件尚未下载或提交至本案例目录，不计为本地 JPG/PNG。原案例来源与本候选图像必须分别标注，不能将候选素材冒充原作。
+- 当前状态：NIH National Eye Institute 人眼横切面补充图已下载并托管于 `assets/alternative-open-license-01.png`，已于 2026-12-25 完成目视检查；不是 Visme/Cleveland Clinic 原案例图。
 
 ### Imported asset: alternative-open-license-01.png
 
