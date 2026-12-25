@@ -36,3 +36,16 @@
 
 - 本清单用于区分“分析文档存在”“来源可追溯”“资产已托管”“许可已确认”四种不同状态。
 - 归档文件补齐不代表原图已归档，也不代表版权审核通过。
+
+### Imported asset: alternative-open-license-01.png
+
+- 对应案例：统一样式的链接与导航元素（相似律）
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/03-相似律-案例03-统一样式的链接与导航元素/assets/alternative-open-license-01.png
+- 原始文件名：Gestalt_similarity.svg.png
+- 作者/机构：Kasufcgslfguhvsne
+- 许可：Public domain (simple explanatory diagram; Commons PD-ineligible marking)
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Gestalt_similarity.svg
+- 署名建议：Kasufcgslfguhvsne, Gestalt similarity diagram, Wikimedia Commons. Public domain as a simple explanatory diagram; PNG preview generated from SVG.
+- SHA-256：f370270dc4121579494c3939500ec05f12fc5dbd18e9a0cf68244651cf85a73e
+- 匹配说明：以同形圆点说明相似律的分组机制；作为统一链接与导航样式的原理补充图，不是实际网页导航截图。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。

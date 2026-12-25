@@ -36,3 +36,16 @@
 
 - 本清单用于区分“分析文档存在”“来源可追溯”“资产已托管”“许可已确认”四种不同状态。
 - 归档文件补齐不代表原图已归档，也不代表版权审核通过。
+
+### Imported asset: alternative-open-license-01.jpg
+
+- 对应案例：双语面包店菜单牌（接近律）
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/03-接近律-案例03-双语面包店菜单牌/assets/alternative-open-license-01.jpg
+- 原始文件名：Bakery_Menu.jpg
+- 作者/机构：Thelosthistorian
+- 许可：CC BY-SA 4.0
+- 来源文件页：https://commons.wikimedia.org/wiki/File:Bakery_Menu.jpg
+- 署名建议：Thelosthistorian, Bakery Menu, 2017, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ .
+- SHA-256：575875165b99e25665b805110528b8cb78d4fba86bc0a799dcb91ea753b512a5
+- 匹配说明：展示真实面包店菜单的分组、层级与间距；图像本身为英文菜单，不是双语菜单，故仅作菜单布局补充素材。
+- 资产性质：开放许可补充素材；不得标注为原案例网页的原图。
