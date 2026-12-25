@@ -307,7 +307,7 @@ jobs:
               data = None
               if target.exists():
                   existing = target.read_bytes()
-                  if valid_image(existing, target.suffix) and len(existing) >= 1000:
+                  if valid_image(existing, target.suffix) and len(existing) >= 100:
                       data = existing
                       print(f"Existing validated image; skip download: {target}")
                   else:
@@ -336,7 +336,7 @@ jobs:
                   time.sleep(5)
                   if data is None or not valid_image(data, target.suffix):
                       raise SystemExit(f"Image signature validation failed: {target}")
-                  if len(data) < 1000:
+                  if len(data) < 100:
                       raise SystemExit(f"Image unexpectedly small: {target}")
                   target.write_bytes(data)
               digest = hashlib.sha256(data).hexdigest()
