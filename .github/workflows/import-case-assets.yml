@@ -70,6 +70,39 @@ jobs:
                   "source": "https://commons.wikimedia.org/wiki/File:Human_eye_cross-sectional_view_grayscale.png",
                   "credit": "National Eye Institute, NIH. Public domain in the United States; credit requested by source.",
                   "note": "人眼横截面开放素材补充图；不是 Cleveland Clinic 原图。"
+              },
+              {
+                  "case": "红茶从采摘到分级的六个步骤",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Tea_processing_chart.png",
+                  "path": "02-信息图形类型案例/05-流程图型-Process/案例/外部精选-01-红茶从采摘到分级的六个步骤/assets/alternative-open-license-01.png",
+                  "file": "Tea_processing_chart.png",
+                  "creator": "Mvc",
+                  "license": "CC BY-SA 2.5 (also offered under GFDL 1.2 or later and other CC BY-SA versions on the file page)",
+                  "source": "https://commons.wikimedia.org/wiki/File:Tea_processing_chart.png",
+                  "credit": "Mvc, Tea processing chart, 2007, Wikimedia Commons. CC BY-SA 2.5. License: https://creativecommons.org/licenses/by-sa/2.5/ .",
+                  "note": "展示鲜叶整理、萎凋、揉捻/发酵、干燥等茶叶加工分支；可作为茶加工流程补充图，但不等同于原案例所称的完整六步采摘至分级原图。"
+              },
+              {
+                  "case": "中国生肖与年份环形信息图",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Chinese_Zodiac.png",
+                  "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/案例-A-001-中国生肖与年份环形信息图/assets/alternative-open-license-01.png",
+                  "file": "Chinese_Zodiac.png",
+                  "creator": "PapaRappa97",
+                  "license": "CC BY-SA 4.0",
+                  "source": "https://commons.wikimedia.org/wiki/File:Chinese_Zodiac.png",
+                  "credit": "PapaRappa97, Chinese Zodiac, 2018, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ .",
+                  "note": "十二生肖环形图，含阴阳符号及十二生肖动物；适合作为生肖环形图案例补充素材，不替代原案例页面的原图。"
+              },
+              {
+                  "case": "Eras-of-Life地质年代与生命分类层级图",
+                  "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/geologic%20timescale.jpg",
+                  "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/案例-H-001-Eras-of-Life地质年代与生命分类层级图/assets/alternative-open-license-01.jpg",
+                  "file": "geologic timescale.jpg",
+                  "creator": "U.S. Geological Survey, Earthquake Hazards Program",
+                  "license": "Public Domain (USGS source page)",
+                  "source": "https://www.usgs.gov/media/images/geologic-timescalejpg",
+                  "credit": "U.S. Geological Survey, Earthquake Hazards Program, Geologic Time Scale, ca. 2021. Public Domain.",
+                  "note": "按宙、代、纪、世及对应年代展示地质时间尺度；可作为地质年代层级结构补充图，但不呈现生物分类树本身。"
               }
           ]
 
