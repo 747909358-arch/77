@@ -314,6 +314,61 @@ jobs:
                   "credit": "Thelosthistorian, Bakery Menu, 2017, Wikimedia Commons. CC BY-SA 4.0. License: https://creativecommons.org/licenses/by-sa/4.0/ .",
                   "note": "展示真实面包店菜单的分组、层级与间距；图像本身为英文菜单，不是双语菜单，故仅作菜单布局补充素材。"
               }
+              {
+                  "case": "T-006 美国遣返数据复合信息图",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Removals%2C_Returns_and_Expulsions_from_the_U.S.png",
+                  "path": "02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/案例-T-006-美国遣返数据复合信息图/assets/alternative-open-license-01.png",
+                  "file": "Removals,_Returns_and_Expulsions_from_the_U.S.png",
+                  "creator": "Superb Owl",
+                  "license": "CC BY 4.0",
+                  "source": "https://commons.wikimedia.org/wiki/File:Removals,_Returns_and_Expulsions_from_the_U.S.png",
+                  "credit": "Superb Owl, Removals, Returns and Expulsions from the U.S. (FY 2012-2022), 2024, Wikimedia Commons. CC BY 4.0. License: https://creativecommons.org/licenses/by/4.0/ .",
+                  "note": "2012-2022财年美国遣返、退回与驱逐数据图；与美国遣返主题高度相关，可作为开放许可补充图，但不是 SCMP 原作。"
+              },
+              {
+                  "case": "全球塑料瓶消费与堆积可视化",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/D%C3%A9chets_des_bouteilles_plastiques.jpg",
+                  "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/外部精选-01-全球塑料瓶消费与堆积可视化/assets/alternative-open-license-01.jpg",
+                  "file": "Déchets_des_bouteilles_plastiques.jpg",
+                  "creator": "Merstel007",
+                  "license": "CC0 1.0 Universal Public Domain Dedication",
+                  "source": "https://commons.wikimedia.org/wiki/File:Déchets_des_bouteilles_plastiques.jpg",
+                  "credit": "Merstel007, Déchets des bouteilles plastiques, 2025, Wikimedia Commons. CC0 1.0.",
+                  "note": "2025年塑料瓶废弃物实拍照片，适合作为塑料瓶污染的开放许可照片补充；不是 Reuters Graphics 原图，也不是消费量统计图。"
+              },
+              {
+                  "case": "人体微塑料摄入的实物堆积可视化",
+                  "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/bacteria%20to%20gut-liver.jpg",
+                  "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/外部精选-02-人体微塑料摄入的实物堆积可视化/assets/alternative-open-license-01.jpg",
+                  "file": "bacteria_to_gut-liver.jpg",
+                  "creator": "Columbia Environmental Research Center, U.S. Geological Survey",
+                  "license": "Public Domain (USGS official page)",
+                  "source": "https://www.usgs.gov/media/images/graphical-abstract-relationship-microplastics-and-human-body",
+                  "credit": "Columbia Environmental Research Center, USGS, Graphical abstract of the relationship of microplastics and human body, September 2024 (approx.). Public Domain.",
+                  "note": "展示微塑料经吸入、摄入和皮肤接触等路径进入人体，并说明肠-肝轴影响；作为人体微塑料主题补充图，不是 Reuters 原图。"
+              },
+              {
+                  "case": "夜间灯光塑造的地球山脉",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Earth_at_Night.jpg",
+                  "path": "02-信息图形类型案例/16-三维型-3D/案例/外部精选-01-夜间灯光塑造的地球山脉/assets/alternative-open-license-01.jpg",
+                  "file": "Earth_at_Night.jpg",
+                  "creator": "NASA",
+                  "license": "Public Domain in the United States (NASA-created image; page notes third-party exceptions)",
+                  "source": "https://commons.wikimedia.org/wiki/File:Earth_at_Night.jpg",
+                  "credit": "NASA, Earth at Night, NASA public-domain image via Wikimedia Commons.",
+                  "note": "NASA 地球夜间灯光全球图像，作为夜间灯光地理可视化补充；不是 Jacob Wasilkowski 的 Mountains of Light 原作。不得使用 NASA 标志暗示背书。"
+              },
+              {
+                  "case": "BBC新闻语料故事化词云编辑",
+                  "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Online_Services_Word_Cloud.png",
+                  "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/外部精选-01-BBC新闻语料故事化词云编辑/assets/alternative-open-license-01.png",
+                  "file": "Online_Services_Word_Cloud.png",
+                  "creator": "The People's Internet",
+                  "license": "CC0 1.0 Universal Public Domain Dedication",
+                  "source": "https://commons.wikimedia.org/wiki/File:Online_Services_Word_Cloud.png",
+                  "credit": "The People's Internet, Online Services Word Cloud, 2023, Wikimedia Commons. CC0 1.0.",
+                  "note": "3D在线服务词云，可作为词云视觉形式的开放许可补充图；词汇并非 BBC 新闻语料，不能标注为 BBC 原图。"
+              },
           ]
 
           def valid_image(data, suffix):
@@ -397,5 +452,5 @@ jobs:
             echo "No image changes to commit."
             exit 0
           fi
-          git commit -m "Import four verified open-license case images"
+          git commit -m "Import verified open-license case images"
           git push
