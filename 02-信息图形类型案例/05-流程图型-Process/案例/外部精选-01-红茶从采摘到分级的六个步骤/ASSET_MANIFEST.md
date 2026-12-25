@@ -34,7 +34,7 @@
 - 许可：CC BY-SA 2.5 (also offered under GFDL 1.2 or later and other CC BY-SA versions on the file page)
 - 来源文件页：https://commons.wikimedia.org/wiki/File:Tea_processing_chart.png
 - 署名建议：Mvc, Tea processing chart, 2007, Wikimedia Commons. CC BY-SA 2.5. License: https://creativecommons.org/licenses/by-sa/2.5/ .
-- SHA-256：f5357766d3c29da441ae90eb95c3fda31461832e377ec1c560301c41d2baeb53
+- SHA-256：c371e09248c7866ceda6e3625ee11d6f5b194aa0ecb1c318da0131a1912f285f
 - 匹配说明：展示鲜叶整理、萎凋、揉捻/发酵、干燥等茶叶加工分支；可作为茶加工流程补充图，但不等同于原案例所称的完整六步采摘至分级原图。
 - 资产性质：开放许可补充素材；不得标注为原案例网页的原图。
 
