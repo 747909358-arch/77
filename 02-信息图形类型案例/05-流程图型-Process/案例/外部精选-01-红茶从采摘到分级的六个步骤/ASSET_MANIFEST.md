@@ -23,7 +23,7 @@
 - 作者：Sjschen
 - 许可标注：GNU Free Documentation License 1.2 或更高版本，且 Commons 文件页同时标注 CC BY-SA 3.0 Unported；须按所选许可遵守署名及相同方式共享要求。原文件为 SVG，需转换为 PNG 才满足本库格式口径。
 - 匹配说明：该图展示绿茶、白茶、乌龙茶、红茶及后发酵茶的加工路径，包含红茶相关加工分支，但不是原Figma六步采摘至分级信息图；仅可作为开放许可的补充流程图，不可冒充原作。
-- 当前状态：来源与许可标注已核验；原始文件为SVG，尚未下载、转换或提交到本案例目录，不计为本地 JPG/PNG。原Figma来源仍保留为原案例出处。
+- 当前状态：原始 SVG 已转换为 PNG 并提交到本案例目录；已完成目视检查。该图为开放许可补充流程图，不是原 Figma 案例首发图。
 
 ### Imported asset: alternative-open-license-01.png
 
