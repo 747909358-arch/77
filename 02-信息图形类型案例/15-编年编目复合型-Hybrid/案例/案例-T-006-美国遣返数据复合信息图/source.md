@@ -2,7 +2,7 @@
 
 ## 仓库图片资产状态校正（2026-12-25）
 
-- 当前仓库文件：本目录存在 `assets/source-image-01.jpg`，文件大小与 SHA-256 已登记于 `ASSET_MANIFEST.md`。
+- 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `assets/alternative-open-license-01.png`，许可与 SHA-256 见下方 Imported asset 记录。
 - 作品线索：Marcelo Duhalde / South China Morning Post；相关获奖页、论文和作品页面已列于下方。
 - 权利边界：原作图像及再分发许可未确认；当前文件存在不等于已取得公开托管或再发布授权。
 
