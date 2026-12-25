@@ -38,14 +38,14 @@
 - 归档文件补齐不代表原图已归档，也不代表版权审核通过。
 
 
-## 补充候选图片资产（2026-12-25）
+## 已入库补充图片资产（2026-12-25）
 
 - 候选图片文件页：https://commons.wikimedia.org/wiki/File:TargetCorporationLogo.png
 - 原始图片文件：https://upload.wikimedia.org/wikipedia/commons/8/80/TargetCorporationLogo.png
 - 图片作者/权利人标注：Target Corporation
 - Commons 页面许可标注：Commons 标注为公有领域简单几何标志；商标权仍可能存在
 - 使用说明：简单几何标志版权门槛判断为公有领域；商标及其他权利不因此自动消失。仅用于案例分析，不暗示品牌背书。
-- 资产状态：来源及许可标注已核验；二进制文件尚未下载/提交，**当前仍不计为本地 JPG/PNG 图片**。
+- 资产状态：对应图片二进制已入库并于 2026-12-25 完成目视检查；该素材为开放许可补充图，不是原案例首发图。
 
 ### Imported asset: alternative-open-license-01.png
 
