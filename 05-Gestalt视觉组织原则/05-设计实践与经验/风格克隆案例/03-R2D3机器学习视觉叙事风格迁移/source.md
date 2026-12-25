@@ -1,5 +1,12 @@
 # 来源记录
 
+## 仓库图片资产状态校正（2026-12-25）
+
+- 当前仓库文件：本目录存在 `assets/source-image-01.png`，文件大小与 SHA-256 已登记于 `ASSET_MANIFEST.md`。
+- 作品线索：R2D3 / Stephanie Yee 与 Tony Chu；机构网站链接已登记。
+- 权利边界：原始作品页面的图像使用和再分发许可尚未核实；当前文件存在不等于已获许可。
+
+
 - 参考作品：R2D3 机器学习视觉叙事：滚动式概念解释风格迁移
 - 作者/机构：R2D3 / Stephanie Yee 与 Tony Chu
 - 来源：https://r2d3.us/

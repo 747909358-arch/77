@@ -1,5 +1,12 @@
 # 来源记录｜H-003 德语图形语法学习指南
 
+## 仓库图片资产状态校正（2026-12-25）
+
+- 当前仓库文件：本目录存在 `原图.jpg`（书籍页面/实物照片），文件大小与 SHA-256 已登记于 `ASSET_MANIFEST.md`。
+- 作品线索：Barbara Avila Vissirini；项目网站与奖项页面已登记，介绍称第一版于 2021 年出版并采用 Creative Commons 许可。
+- 权利边界：具体 CC 版本、照片拍摄者权利以及书中第三方素材许可仍待版权页核实；不能推断所有图片均可再分发。
+
+
 - 作品标题：A graphic grammar for learning German / Dieses kleine Buch ist für dich
 - 作者：Barbara Avila Vissirini
 - 奖项介绍：https://www.informationisbeautifulawards.com/showcase/5722-a-graphic-grammar-for-learning-german
