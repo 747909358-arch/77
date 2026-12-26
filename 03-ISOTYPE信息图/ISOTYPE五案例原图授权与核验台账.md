@@ -61,3 +61,12 @@ Gerd Arntz Web Archive 的官方版权页明确写明：网站图像未经 Picto
 - permission_pending：已明确权利人/许可渠道，但尚未提交申请或未获回复。
 - permission_granted：收到覆盖目标用途的书面许可，并已将许可文件存档。
 - repo_hosted：只有在 permission_granted 且许可明确允许公开托管后，才可将原图二进制文件加入仓库。
+
+
+## 2026-12-26替代教学图更新
+
+- 五件Gerd Arntz原作的授权状态均保持“未授权”，不得上传公开GitHub。
+- 每个案例目录已增加`assets/teaching-schematic.svg`原创教学示意图。
+- 这些SVG只用于解释ISOTYPE图符重复、分组和关系表达语法；不含原作图像、原作符号、真实历史数据或真实数值。
+- 教学替代图不改变原作许可状态，也不能在提交清单中写成“原作图片已补齐”。
+- 逐案例资产与说明见五个案例目录中的`source.md`和`ASSET_MANIFEST.md`。
