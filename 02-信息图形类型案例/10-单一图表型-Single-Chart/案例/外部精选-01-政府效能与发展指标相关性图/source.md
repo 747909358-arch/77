@@ -1,16 +1,18 @@
-# 政府效能与发展指标相关性图（What Makes The Government Effective?）｜来源记录
+# 来源记录｜GOV | DNA
 
-- 作品/项目：政府效能与发展指标相关性图（What Makes The Government Effective?）
-- 发布方/作者：Information is Beautiful / World Data Visualization Prize
-- 原始页面：https://informationisbeautiful.net/2019/winners-of-the-world-data-visualization-prize/
-- 访问方式：在线来源链接
-- 来源说明：官方获奖页列出 Eileen Huang 的 What Makes The Government Effective? 为 Napkin 类别获奖作品。
-- 仓库图片：本目录存在 `assets/source-image-01.png`；其 Git blob SHA 为 `8fd0dcf2524bb633d373e1dbf7cc0e184db763a9`，与手稿型主记录中的图片完全相同。当前只确认图片内容与作品描述大体相符；原始文件来源、完整性及再分发许可仍待核验。
-- 版权/许可：以原始页面声明为准；本库仅保存研究性文字分析与链接，不推定开放许可。
-- 数据文件：未发现可直接确认可再分发的原始数据附件；不以推测数据代替。
+- 作品标题：GOV | DNA
+- 作者/设计：Werner Helmich（becommon对2019年获奖作品的报道署名）
+- 项目性质：World Government Summit治理数据探索工具；多指标交互分析与可视化。
+- 项目介绍：https://www.sudox.nl/project/gov-dna/
+- 原始交互入口：https://govdna.frontwise.com/
+- 奖项索引：https://www.informationisbeautifulawards.com/showcase?acategory=humanitarian-global&award=2019&page=3&pcategory=data-journalism&type=awards
+- 外部作者报道：https://becommon.co/world/world-data-visualization-prize-2019/
+- 核验事实：SUDOX项目页称其为治理数据探索工具，整合多个治理指标，可用于比较与解释；项目页标注World Data Visualization Prize 1st prize winner。becommon报道将GOV | DNA署名为Werner Helmich。
+- 候选截图：用户提供`interactive_winner.webp`，截图中可见GOV | DNA标识及一个国家指标散点/气泡视图。
+- 版权/许可：原作与截图再分发许可尚未核实；本库仅保留来源与分析，不因收到用户截图而推定获得公开托管授权。
+- 数据附件：未发现可确认可再分发的原始数据附件。
+- 记录日期：2026-12-26
 
+## 纠错说明
 
-## 终审版权清理补记（2026-12-25）
-
-- 原仓库中的作品图片副本已从当前 main 分支移除；该作品的公开再分发许可未核实。保留 Information is Beautiful 官方来源链接与文字分析，不将图片存在视为授权。
-- 历史说明：本次仅移除当前分支文件，未重写 Git 历史；旧提交仍可能保留历史对象。
+此前本目录错误引用Eileen Huang的`What Makes The Government Effective?`。该作品是另一件Napkin手绘获奖作品，已在`14-手稿型/外部精选-01-什么使政府有效`单独记录。GOV | DNA为独立的交互式项目，二者不得混为同一作品。
