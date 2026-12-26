@@ -1,5 +1,0 @@
-const fs=require('fs'), crypto=require('crypto')
-process.chdir(__dirname)
-const svg=fs.readFileSync('v22.svg','utf8').replace(/v192(-art[2-8])?\.png/g,n=>'data:image/png;base64,'+fs.readFileSync(n).toString('base64'))
-if(crypto.createHash('sha256').update(svg).digest('hex')!=='319c5c7c40fa82488014be23ff638504ab3e0764c379402d7a99490f955a6454')throw Error('请检查对应的 SVG 与八张 PNG 是否齐全、匹配')
-fs.writeFileSync('v22-embedded.svg',svg,{flag:'wx'})
