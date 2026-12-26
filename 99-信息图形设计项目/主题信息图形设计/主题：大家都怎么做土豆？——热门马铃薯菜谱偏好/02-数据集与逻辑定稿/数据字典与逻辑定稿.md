@@ -39,7 +39,7 @@
 | POTATO-BBC-L2-CATEGORY | L2 | POTATO-BBC-L1-FROZEN-CODE | 一行一个有效D类 | 按D类聚合菜谱数、评分数量、占比、均值、加权均值与用时 | 12行；类别菜谱数合计121，累计评分数合计5,195 | `03-数据搜集/菜谱数据/potato_preference_L2_category_summary_v1.csv` |
 | POTATO-BBC-L2-RANK | L2 | POTATO-BBC-L1-RECIPES | 一行一条有效菜谱 | 按累计评分数量降序排名 | 121行有效样本；不改变L1原始顺序 | `03-数据搜集/菜谱数据/potato_preference_L2_recipe_ranked_v1.csv` |
 | POTATO-BBC-L2-TOP10 | L2 | POTATO-BBC-L2-RANK | 一行一条Top10菜谱 | 从完整排行取前10条 | 10行；累计评分数量合计2,996 | `03-数据搜集/菜谱数据/potato_preference_L2_top10_v1.csv` |
-| POTATO-BBC-L3-VISUAL | L3 | POTATO-BBC-L2-CATEGORY / POTATO-BBC-L2-TOP10 | 一张图表或一张最终长图 | 将冻结L2转为4组图表、12类图鉴、Top10与最终长图 | v9.1已由项目负责人认可；二进制文件本体尚待GitHub上传 | `06-最终完成稿/最终完成稿文件登记.md` |
+| POTATO-BBC-L3-VISUAL | L3 | POTATO-BBC-L2-CATEGORY / POTATO-BBC-L2-TOP10 | 一张图表或一张最终长图 | 将冻结L2转为4组图表、12类图鉴、Top10与最终长图 | v9.1已由项目负责人认可；二进制文件本体尚待GitHub上传 | `05-装配初稿与12极轮盘终测/历史版本/最终完成稿文件登记.md` |
 
 ## 3. L1基础菜谱表字段字典（与CSV表头逐项一致）
 
@@ -124,6 +124,6 @@ Top10 CSV字段：rank_by_rating_count、recipe_id、recipe_name_original、dish
 - L2完整排行：`potato_preference_L2_recipe_ranked_v1.csv`。
 - L2 Top10：`potato_preference_L2_top10_v1.csv`。
 - L2计算说明：`potato_preference_L2_methodology.md`。
-- v9.1视觉成品登记：`06-最终完成稿/最终完成稿文件登记.md`。
+- v9.1视觉成品登记：`05-装配初稿与12极轮盘终测/历史版本/最终完成稿文件登记.md`。
 
 以上文件共同构成当前正式数据链。历史旧七类汇总仅供审计，不用于v9.1图表。
