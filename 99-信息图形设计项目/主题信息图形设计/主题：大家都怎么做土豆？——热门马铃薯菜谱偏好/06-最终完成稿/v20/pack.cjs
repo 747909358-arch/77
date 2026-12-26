@@ -1,5 +1,0 @@
-const fs=require('node:fs'),crypto=require('node:crypto')
-process.chdir(__dirname)
-const svg=fs.readFileSync('v20.svg','utf8').replace(/v192(-art[2-8])?\.png/g,n=>'data:image/png;base64,'+fs.readFileSync(n).toString('base64'))
-if(crypto.createHash('sha256').update(svg).digest('hex')!=='ae764c998c76a644beb99b6d861c80615504d45e11efb7e2f9c7a898e74871ee')throw Error('文件不符，请检查素材与原稿版本。')
-fs.writeFileSync('v20-embedded.svg',svg,{flag:'wx'})

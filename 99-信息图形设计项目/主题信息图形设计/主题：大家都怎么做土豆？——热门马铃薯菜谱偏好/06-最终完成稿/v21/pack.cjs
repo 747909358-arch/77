@@ -1,0 +1,5 @@
+const fs=require('fs'), crypto=require('crypto')
+process.chdir(__dirname)
+const svg=fs.readFileSync('v21.svg','utf8').replace(/v192(-art[2-8])?\.png/g,n=>'data:image/png;base64,'+fs.readFileSync(n).toString('base64'))
+if(crypto.createHash('sha256').update(svg).digest('hex')!=='2be40bfd32f7be8fb50f992d9edd7805781b9030abc5bff5f428240686786f87')throw Error('请检查对应的 SVG 与八张 PNG 是否齐全、匹配')
+fs.writeFileSync('v21-embedded.svg',svg,{flag:'wx'})
