@@ -6,11 +6,11 @@
 
 | 案例 | 已归档文件 | 来源与核验 |
 |---|---|---|
-| [01-世界商船船队](./案例/01-世界商船船队/00-案例概览与原图来源.md) | [原图.jpg](./案例/01-世界商船船队/原图.jpg) | [分析](./案例/01-世界商船船队/analysis.md) · [来源](./案例/01-世界商船船队/source.md) · [官方图](https://gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50002.jpg) |
-| [02-世界汽车拥有情况](./案例/02-世界汽车拥有情况/00-案例概览与原图来源.md) | [原图.jpg](./案例/02-世界汽车拥有情况/原图.jpg) | [分析](./案例/02-世界汽车拥有情况/analysis.md) · [来源](./案例/02-世界汽车拥有情况/source.md) · [官方图](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50003.jpg) |
-| [03-国家财政支出](./案例/03-国家财政支出/00-案例概览与原图来源.md) | [原图.jpg](./案例/03-国家财政支出/原图.jpg) | [分析](./案例/03-国家财政支出/analysis.md) · [来源](./案例/03-国家财政支出/source.md) · [官方图](https://gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50008.jpg) |
-| [04-主要城市人口密度](./案例/04-主要城市人口密度/00-案例概览与原图来源.md) | [原图.jpg](./案例/04-主要城市人口密度/原图.jpg) | [分析](./案例/04-主要城市人口密度/analysis.md) · [来源](./案例/04-主要城市人口密度/source.md) · [官方图](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50010.jpg) |
-| [05-婴儿死亡率与收入](./案例/05-婴儿死亡率与收入/00-案例概览与原图来源.md) | [原图.jpg](./案例/05-婴儿死亡率与收入/原图.jpg) | [分析](./案例/05-婴儿死亡率与收入/analysis.md) · [来源](./案例/05-婴儿死亡率与收入/source.md) · [官方图](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50017.jpg) |
+| [01-世界商船船队](案例/01-世界商船船队/00-案例概览与原图来源.md) | [原图.jpg](案例/01-世界商船船队/世界商船船队－来源.jpg) | [分析](案例/01-世界商船船队/analysis.md) · [来源](案例/01-世界商船船队/source.md) · [官方图](https://gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50002.jpg) |
+| [02-世界汽车拥有情况](案例/02-世界汽车拥有情况/00-案例概览与原图来源.md) | [原图.jpg](案例/02-世界汽车拥有情况/世界汽车拥有情况－来源.jpg) | [分析](案例/02-世界汽车拥有情况/analysis.md) · [来源](案例/02-世界汽车拥有情况/source.md) · [官方图](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50003.jpg) |
+| [03-国家财政支出](案例/03-国家财政支出/00-案例概览与原图来源.md) | [原图.jpg](案例/03-国家财政支出/国家财政支出－来源.jpg) | [分析](案例/03-国家财政支出/analysis.md) · [来源](案例/03-国家财政支出/source.md) · [官方图](https://gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50008.jpg) |
+| [04-主要城市人口密度](案例/04-主要城市人口密度/00-案例概览与原图来源.md) | [原图.jpg](案例/04-主要城市人口密度/主要城市人口密度－来源.jpg) | [分析](案例/04-主要城市人口密度/analysis.md) · [来源](案例/04-主要城市人口密度/source.md) · [官方图](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50010.jpg) |
+| [05-婴儿死亡率与收入](案例/05-婴儿死亡率与收入/00-案例概览与原图来源.md) | [原图.jpg](案例/05-婴儿死亡率与收入/婴儿死亡率与收入－来源.jpg) | [分析](案例/05-婴儿死亡率与收入/analysis.md) · [来源](案例/05-婴儿死亡率与收入/source.md) · [官方图](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50017.jpg) |
 
 <details><summary>归档前记录（旧状态，仅供追溯）</summary>
 

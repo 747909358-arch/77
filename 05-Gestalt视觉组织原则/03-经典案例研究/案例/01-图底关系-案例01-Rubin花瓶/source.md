@@ -1,6 +1,6 @@
 # Rubin 花瓶双稳态图｜来源记录
 
-本目录图片 · [替代图.png](assets/替代图.png)
+本目录图片 · [图底关系-案例01-Rubin花瓶－替代图.png](图底关系-案例01-Rubin花瓶－替代图.png)
 
 - 作品/项目：Rubin 花瓶双稳态图
 - 发布方/作者：MIT course material
@@ -21,10 +21,10 @@
 - 使用说明：可分享和改编，必须署名，改编内容须采用相同或兼容许可。
 - 当前状态：对应补充图二进制已入库，并于 2026-12-25 完成目视检查；它不是原案例网页的首发图。
 
-### Imported asset: 替代图.png
+### Imported asset: 图底关系-案例01-Rubin花瓶－替代图.png
 
 - 对应案例：Rubin 花瓶双稳态图（图底关系）
-- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/01-图底关系-案例01-Rubin花瓶/assets/替代图.png
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/01-图底关系-案例01-Rubin花瓶/图底关系-案例01-Rubin花瓶－替代图.png
 - 原始文件名：Rubin's_Vase.png
 - 作者/机构：Anonymousracoon123
 - 许可：CC BY-SA 4.0

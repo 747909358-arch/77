@@ -1,10 +1,10 @@
 # BBC 新闻语料故事化词云编辑（EdWordle）｜来源记录
 
-本目录图片 · [替代图.png](assets/替代图.png)
+本目录图片 · [新闻语料故事化词云编辑－替代图.png](新闻语料故事化词云编辑－替代图.png)
 
 ## 仓库图片资产状态校正（2026-12-25）
 
-- 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `assets/替代图.png`，许可与 SHA-256 见下方 Imported asset 记录。
+- 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `新闻语料故事化词云编辑－替代图.png`，许可与 SHA-256 见下方 Imported asset 记录。
 - 作品线索：Wang 等人在 IEEE TVCG / InfoVis 2017 的 EdWordle 研究案例；论文/项目页面已登记。
 - 权利边界：IEEE TVCG 原作图像未找到公开再分发许可，因此已移除；当前 CC0 Online Services 词云为独立补充素材，不代表 BBC 语料或 IEEE 原作授权。
 
@@ -24,10 +24,10 @@
 - 论文/作品图像副本已从当前 main 分支移除；尚未找到 IEEE TVCG Figure 1 的公开再分发许可。保留作者项目页、论文来源与文字分析。
 - 历史说明：本次仅移除当前分支文件，未重写 Git 历史；旧提交仍可能保留历史对象。
 
-### Imported asset: 替代图.png
+### Imported asset: 新闻语料故事化词云编辑－替代图.png
 
 - 对应案例：BBC新闻语料故事化词云编辑
-- 本地文件：02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/外部精选-01-BBC新闻语料故事化词云编辑/assets/替代图.png
+- 本地文件：02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/外部精选-01-BBC新闻语料故事化词云编辑/新闻语料故事化词云编辑－替代图.png
 - 原始文件名：Online_Services_Word_Cloud.png
 - 作者/机构：The People's Internet
 - 许可：CC0 1.0 Universal Public Domain Dedication

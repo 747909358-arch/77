@@ -4,7 +4,7 @@
 - 所属类型：ISOTYPE 历史图像统计案例
 - 信息组织逻辑：C+G（船队类别与世界区域；按原图复核）
 - 来源依据：Gerd Arntz Web Archive；Otto Neurath 编《Gesellschaft und Wirtschaft》
-- 原图状态：[仓库 JPG](原图.jpg) · [官方 JPG](https://gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50002.jpg) · [档案页](https://gerdarntz.org/node/705/)
+- 原图状态：[仓库 JPG](世界商船船队－来源.jpg) · [官方 JPG](https://gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50002.jpg) · [档案页](https://gerdarntz.org/node/705/)
 - 数据状态：档案标注标题 Commercial fleets of the world，出版物《Gesellschaft und Wirtschaft》，1930，艺术指导 Gerd Arntz。
 
 ## 一、案例概述

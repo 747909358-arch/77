@@ -1,6 +1,6 @@
 # Google 标志简化｜来源记录
 
-本目录图片 · [替代图.png](assets/替代图.png)
+本目录图片 · [简洁律·Google标志简化－替代图.png](简洁律·Google标志简化－替代图.png)
 
 - 作品/项目：Google 标志简化
 - 发布方/作者：Gestalt Principles interactive guide
@@ -21,10 +21,10 @@
 - 使用说明：这是2010年5月前使用的旧版Google标志，不是当前标志；仅用于历史标志分析，不暗示品牌背书。
 - 当前状态：对应补充图二进制已入库，并于 2026-12-25 完成目视检查；它不是原案例网页的首发图。
 
-### Imported asset: 替代图.png
+### Imported asset: 简洁律·Google标志简化－替代图.png
 
 - 对应案例：Google 历史标志（简洁律）
-- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/02-简洁律-案例02-Google标志简化/assets/替代图.png
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/02-简洁律-案例02-Google标志简化/简洁律·Google标志简化－替代图.png
 - 原始文件名：Google.png
 - 作者/机构：Google Inc.
 - 许可：Public domain (simple text/logo threshold; trademark restrictions may still apply)

@@ -1,6 +1,6 @@
 # 来源记录｜主要山脉与河流地理索引图
 
-本目录图片 · [替代图.jpg](assets/替代图.jpg)
+本目录图片 · [主要山脉与河流地理索引图－替代图.jpg](主要山脉与河流地理索引图－替代图.jpg)
 
 - 案例编号：G-002
 - 作品/主题：主要山脉与河流地理索引图
@@ -8,7 +8,7 @@
 - 原始作者/发布机构：待核实
 - 原始发布页面/永久链接：待核实；当前不以搜索结果或相似作品替代原始出处。
 - 首次发布日期/出版信息：待核实
-- 图像文件状态：原案例首发图未托管；当前目录已托管 Wikimedia Commons 的 F. S. Weller 约1895年印度地图作为开放许可补充素材，文件路径为 `assets/替代图.jpg`。
+- 图像文件状态：原案例首发图未托管；当前目录已托管 Wikimedia Commons 的 F. S. Weller 约1895年印度地图作为开放许可补充素材，文件路径为 `主要山脉与河流地理索引图－替代图.jpg`。
 - 数据来源/底层数据：以 `analysis.md` 中“待核实”及数据集状态为准；尚未取得可确认可再分发的原始数据附件时，不创建推测数据集。
 - 版权与许可：补充素材的 Wikimedia Commons 文件页标注 Public Domain Mark；公有领域判断受来源国保护期限及本地法律影响。该图不是原案例原图。
 - 核验状态：**待核验（来源记录占位版）**。
@@ -27,10 +27,10 @@
 - 作品标题、图面文字和分析中的推测不得被改写成已确认的来源事实。
 - 未确认的信息统一标注“待核实”，不补造 URL、作者、日期、授权或数据来源。
 
-### Imported asset: 替代图.jpg
+### Imported asset: 主要山脉与河流地理索引图－替代图.jpg
 
 - 对应案例：主要山脉与河流地理索引图
-- 本地文件：02-信息图形类型案例/07-地标型-Location/案例/案例-G-002-主要山脉与河流地理索引图/assets/替代图.jpg
+- 本地文件：02-信息图形类型案例/07-地标型-Location/案例/案例-G-002-主要山脉与河流地理索引图/主要山脉与河流地理索引图－替代图.jpg
 - 原始文件名：Map_of_India_from_1895_showing_various_mountain_ranges_chief_rivers_and_principal_territorial_divisions.jpg
 - 作者/机构：F. S. Weller; Longmans, Green & Co.
 - 许可：Public Domain Mark on Wikimedia Commons; public-domain basis depends on source-country term and local law

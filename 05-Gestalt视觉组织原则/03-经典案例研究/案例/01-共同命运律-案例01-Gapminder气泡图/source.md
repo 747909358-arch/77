@@ -1,6 +1,6 @@
 # Gapminder 动态气泡图｜来源记录
 
-本目录图片 · [替代图.png](assets/替代图.png)
+本目录图片 · [共同命运律-案例01-Gapminder气泡图－替代图.png](共同命运律-案例01-Gapminder气泡图－替代图.png)
 
 - 作品/项目：Gapminder 动态气泡图
 - 发布方/作者：IIT Madras data visualization lecture
@@ -21,10 +21,10 @@
 - 使用说明：可分享和改编，必须署名。Commons 文件页记录该图片为 Gapminder Bubbles 示例图。
 - 当前状态：对应补充图二进制已入库，并于 2026-12-25 完成目视检查；它不是原案例网页的首发图。
 
-### Imported asset: 替代图.png
+### Imported asset: 共同命运律-案例01-Gapminder气泡图－替代图.png
 
 - 对应案例：Gapminder 动态气泡图（共同命运律）
-- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/01-共同命运律-案例01-Gapminder气泡图/assets/替代图.png
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/01-共同命运律-案例01-Gapminder气泡图/共同命运律-案例01-Gapminder气泡图－替代图.png
 - 原始文件名：Gapminder_sample.png
 - 作者/机构：Gapminder Foundation
 - 许可：CC BY 4.0

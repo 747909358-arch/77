@@ -1,6 +1,12 @@
+# 对称与秩序·Target靶心标志｜文件清单
+
+[对称与秩序·Target靶心标志－替代图.png](<对称与秩序·Target靶心标志－替代图.png>)
+
+原作仅保留来源线索。本地替代图不代表该作品，不能用于还原原始数值。 
+
 # 资产清单｜03-对称与秩序-案例03-Target靶心标志
 
-本目录图片 · [替代图.png](assets/替代图.png)
+本目录图片 · [对称与秩序·Target靶心标志－替代图.png](对称与秩序·Target靶心标志－替代图.png)
 
 - 案例目录：`05-Gestalt视觉组织原则/03-经典案例研究/案例/03-对称与秩序-案例03-Target靶心标志`
 - Gestalt 原则：对称与秩序
@@ -49,10 +55,10 @@
 - 使用说明：简单几何标志版权门槛判断为公有领域；商标及其他权利不因此自动消失。仅用于案例分析，不暗示品牌背书。
 - 资产状态：对应图片二进制已入库并于 2026-12-25 完成目视检查；该素材为开放许可补充图，不是原案例首发图。
 
-### Imported asset: 替代图.png
+### Imported asset: 对称与秩序·Target靶心标志－替代图.png
 
 - 对应案例：Target 靶心标志（对称与秩序）
-- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/03-对称与秩序-案例03-Target靶心标志/assets/替代图.png
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/03-对称与秩序-案例03-Target靶心标志/对称与秩序·Target靶心标志－替代图.png
 - 原始文件名：TargetCorporationLogo.png
 - 作者/机构：Target Corporation
 - 许可：Public domain (simple geometric logo threshold; trademark restrictions may still apply)

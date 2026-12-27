@@ -4,8 +4,8 @@
 
 ## 当前档案
 
-- [档案索引](./PROFILE_INDEX.md)
-- [63 个案例资产与 DNA 总索引](./63_CASE_ASSET_AND_DNA_INDEX.md)
+- [档案索引](PROFILE_INDEX.md)
+- [63 个案例资产与 DNA 总索引](63_CASE_ASSET_AND_DNA_INDEX.md)
 - `profiles/STYLE-0001.json`：哈里·贝克式地铁线路拓扑图
 - `profiles/STYLE-0002.json`：马西莫·维涅里式网格化地铁线路图
 - `profiles/STYLE-0003.json`：R2D3 式滚动渐进视觉叙事

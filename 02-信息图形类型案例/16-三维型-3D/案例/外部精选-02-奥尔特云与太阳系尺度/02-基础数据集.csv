@@ -1,3 +1,3 @@
-dataset_id,record_grain,field_name,field_type,value,unit,evidence_status,source_reference
-外部精选-02-L1,待定,待转录,待定,,待定,未取得原始数据,外部精选-02/analysis.md
-# 说明：本案未取得可再分发/可原子化转录的原始数据，故仅提供表头与占位说明行，未填任何虚构数值。
+作品,观察项,摘录,依据
+"奥尔特云与太阳系尺度","阅读单元","天体区域","analysis.md"
+"奥尔特云与太阳系尺度","信息组织逻辑","G（天体空间尺度与位置）","analysis.md"

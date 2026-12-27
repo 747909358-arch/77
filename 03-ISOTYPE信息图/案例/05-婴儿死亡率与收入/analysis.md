@@ -4,7 +4,7 @@
 - 所属类型：ISOTYPE 历史图像统计案例
 - 信息组织逻辑：C（国家间指标关系比较）
 - 来源依据：Gerd Arntz Web Archive；《Gesellschaft und Wirtschaft》
-- 原图状态：[仓库 JPG](原图.jpg) · [官方 JPG](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50017.jpg) · [档案页](https://www.gerdarntz.org/node/721/)
+- 原图状态：[仓库 JPG](婴儿死亡率与收入－来源.jpg) · [官方 JPG](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50017.jpg) · [档案页](https://www.gerdarntz.org/node/721/)
 - 数据状态：档案明确标注 Infant deaths and income，描述棺木符号代表婴儿死亡，并比较各国平均收入。
 
 ## 一、案例概述

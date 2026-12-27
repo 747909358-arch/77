@@ -4,7 +4,7 @@
 - 所属类型：ISOTYPE 历史图像统计案例
 - 信息组织逻辑：G+C（城市地理位置与数量比较）
 - 来源依据：Gerd Arntz Web Archive；《Gesellschaft und Wirtschaft》
-- 原图状态：[仓库 JPG](原图.jpg) · [官方 JPG](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50010.jpg) · [档案页](https://www.gerdarntz.org/node/714/)
+- 原图状态：[仓库 JPG](主要城市人口密度－来源.jpg) · [官方 JPG](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50010.jpg) · [档案页](https://www.gerdarntz.org/node/714/)
 - 数据状态：档案条目标注 Population density in major cities，1930；页面提及 Neurath 早期社会住房主题。
 
 ## 一、案例概述

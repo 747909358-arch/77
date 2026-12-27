@@ -1,10 +1,10 @@
 # 奥尔特云与太阳系尺度信息图｜来源记录
 
-本目录图片 · [原图.jpg](assets/原图.jpg)
+本目录图片 · [奥尔特云与太阳系尺度－来源.jpg](奥尔特云与太阳系尺度－来源.jpg)
 
 ## 终审核验补记（2026-12-25）
 
-- 当前仓库图片：`assets/原图.jpg`，已进行目视检查。
+- 当前仓库图片：`奥尔特云与太阳系尺度－来源.jpg`，已进行目视检查。
 - 图文匹配：图片内容与 NASA 的 “Oort Cloud and Scale of the Solar System (Infographic)” 一致，展示太阳、行星、日球层、星际空间、奥尔特云及距离刻度；作为该案例的配图匹配。
 - 原始页面：https://science.nasa.gov/resource/oort-cloud-and-scale-of-the-solar-system-infographic/
 - 页面署名：NASA/JPL-Caltech；NASA 页面列出 PIA22921，发布日期 2018-12-10。

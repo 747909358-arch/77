@@ -1,3 +1,4 @@
-dataset_id,record_grain,field_name,field_type,value,unit,evidence_status,source_reference
-外部精选-01-L1,待定,待转录,待定,,待定,未取得原始数据,外部精选-01/analysis.md
-# 说明：本案未取得可再分发/可原子化转录的原始数据，故仅提供表头与占位说明行，未填任何虚构数值。
+作品,观察项,摘录,依据
+"全球塑料瓶消费与堆积可视化","阅读单元","塑料瓶","analysis.md"
+"全球塑料瓶消费与堆积可视化","信息组织逻辑","C（数量与时间分组；次级含 T）","analysis.md"
+"全球塑料瓶消费与堆积可视化","数据状态","获奖页说明以塑料瓶销售数据表现不同时间跨度下的堆积；页面列出作者 Simon Scarr、Marco Hernandez、Manas Sharma。","analysis.md"

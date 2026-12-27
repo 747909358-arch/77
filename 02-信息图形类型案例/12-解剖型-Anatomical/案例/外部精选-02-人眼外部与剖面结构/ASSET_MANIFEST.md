@@ -1,6 +1,12 @@
+# 人眼外部与剖面结构｜文件清单
+
+[人眼外部与剖面结构－替代图.png](<人眼外部与剖面结构－替代图.png>)
+
+原作仅保留来源线索。本地替代图不代表该作品，不能用于还原原始数值。 
+
 # 资产与许可清单
 
-本目录图片 · [替代图.png](assets/替代图.png)
+本目录图片 · [人眼外部与剖面结构－替代图.png](人眼外部与剖面结构－替代图.png)
 
 - 案例目录：`02-信息图形类型案例/12-解剖型-Anatomical/案例/外部精选-02-人眼外部与剖面结构`
 - 分析文件：已存在
@@ -27,10 +33,10 @@
 - 匹配说明：这张图为人眼横切面，来源为美国国家眼科研究所；适合作为剖面结构补充图，但不是 Visme 案例原图。
 - 当前状态：对应 NIH National Eye Institute 人眼横切面补充图已入库并于 2026-12-25 完成目视检查；它不是 Visme/Cleveland Clinic 原案例首发图。
 
-### Imported asset: 替代图.png
+### Imported asset: 人眼外部与剖面结构－替代图.png
 
 - 对应案例：人眼外部与剖面结构
-- 本地文件：02-信息图形类型案例/12-解剖型-Anatomical/案例/外部精选-02-人眼外部与剖面结构/assets/替代图.png
+- 本地文件：02-信息图形类型案例/12-解剖型-Anatomical/案例/外部精选-02-人眼外部与剖面结构/人眼外部与剖面结构－替代图.png
 - 原始文件名：Human_eye_cross-sectional_view_grayscale.png
 - 作者/机构：National Eye Institute (NIH)
 - 许可：Public domain in the United States (U.S. federal government work)

@@ -1,8 +1,8 @@
 # 风险投资与互联网交易（1995–2011） · 来源
 
-本目录图片 · [原图.jpg](原图.jpg)
+本目录图片 · [风险投资泡沫与投资趋势复合图－来源.jpg](风险投资泡沫与投资趋势复合图－来源.jpg)
 
-[作品页面](https://www.informationisbeautifulawards.com/showcase/369-venture-capital-investments-1995-2011) · [查看图片](原图.jpg) · [文件校验](ASSET_MANIFEST.md)
+[作品页面](https://www.informationisbeautifulawards.com/showcase/369-venture-capital-investments-1995-2011) · [查看图片](风险投资泡沫与投资趋势复合图－来源.jpg) · [文件校验](ASSET_MANIFEST.md)
 
 2026-12-27 按负责人提供的画面核对并归档复合图。项目负责人确认这五张案例图可公开上传 GitHub。未查验许可原件，未推定商用或改编权限。
 
@@ -14,7 +14,7 @@
 
 ## 仓库图片资产状态校正（2026-12-25）
 
-- 当前仓库文件：本目录存在 `原图.jpg`，文件大小与 SHA-256 已登记于 `ASSET_MANIFEST.md`。
+- 当前仓库文件：本目录存在 `风险投资泡沫与投资趋势复合图－来源.jpg`，文件大小与 SHA-256 已登记于 `ASSET_MANIFEST.md`。
 - 来源线索：作品作者 Natesh Daniel，Information is Beautiful Awards 展示页已登记。
 - 权利边界：作品图像及数据再分发许可尚未确认；当前文件存在不等于已取得公开托管或再分发授权。不得标记为开放许可。
 

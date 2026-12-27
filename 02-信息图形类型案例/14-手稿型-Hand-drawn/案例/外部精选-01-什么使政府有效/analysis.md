@@ -1,6 +1,6 @@
 # 什么使政府有效（What Makes The Government Effective?）｜案例分析
 
-[查看图片](原图.png) · [素材清单](ASSET_MANIFEST.md)
+[查看图片](什么使政府有效.png) · [素材清单](ASSET_MANIFEST.md)
 
 左页和右页相接形成 16 × 16 的对称矩阵。按行列交点读取皮尔逊相关系数，暖色表示负相关，冷色表示正相关，深色对角线为自相关。右侧将政府效能对应的指标按正负分组。图下注明数据来自 2017 年及以前，相关性不能证明因果。
 
@@ -10,7 +10,7 @@
 - 所属类型：14-手稿型-Hand-drawn
 - 信息组织逻辑：C（多指标比较/关系；推断）
 - 来源依据：Information is Beautiful / World Data Visualization Prize
-- [查看图片](原图.png) · 手稿照片已归档，权限见 [来源记录](source.md)。
+- [查看图片](什么使政府有效.png) · 手稿照片已归档，权限见 [来源记录](source.md)。
 - 数据状态：官方获奖页列出该作品为 Napkin 类别 Winner。
 
 ## 一、案例概述

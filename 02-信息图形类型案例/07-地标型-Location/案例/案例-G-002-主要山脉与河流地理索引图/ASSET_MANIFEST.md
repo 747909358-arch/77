@@ -1,6 +1,12 @@
+# 主要山脉与河流地理索引图｜文件清单
+
+[主要山脉与河流地理索引图－替代图.jpg](<主要山脉与河流地理索引图－替代图.jpg>)
+
+原作仅保留来源线索。本地替代图不代表该作品，不能用于还原原始数值。 
+
 # 资产与许可清单
 
-本目录图片 · [替代图.jpg](assets/替代图.jpg)
+本目录图片 · [主要山脉与河流地理索引图－替代图.jpg](主要山脉与河流地理索引图－替代图.jpg)
 
 - 案例目录：`02-信息图形类型案例/07-地标型-Location/案例/案例-G-002-主要山脉与河流地理索引图`
 - 分析文件：已存在
@@ -18,10 +24,10 @@
 3. 数据附件必须区分原始数据、公开数据的研究性子集和研究者重建数据。
 4. 本清单中的“草案”不表示已通过 SC-IMG 六维图像验收。
 
-### Imported asset: 替代图.jpg
+### Imported asset: 主要山脉与河流地理索引图－替代图.jpg
 
 - 对应案例：主要山脉与河流地理索引图
-- 本地文件：02-信息图形类型案例/07-地标型-Location/案例/案例-G-002-主要山脉与河流地理索引图/assets/替代图.jpg
+- 本地文件：02-信息图形类型案例/07-地标型-Location/案例/案例-G-002-主要山脉与河流地理索引图/主要山脉与河流地理索引图－替代图.jpg
 - 原始文件名：Map_of_India_from_1895_showing_various_mountain_ranges_chief_rivers_and_principal_territorial_divisions.jpg
 - 作者/机构：F. S. Weller; Longmans, Green & Co.
 - 许可：Public Domain Mark on Wikimedia Commons; public-domain basis depends on source-country term and local law

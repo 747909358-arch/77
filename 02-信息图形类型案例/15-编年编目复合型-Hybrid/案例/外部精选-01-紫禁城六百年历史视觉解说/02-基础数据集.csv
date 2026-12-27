@@ -1,3 +1,4 @@
-dataset_id,record_grain,field_name,field_type,value,unit,evidence_status,source_reference
-外部精选-01-L1,待定,待转录,待定,,待定,未取得原始数据,外部精选-01/analysis.md
-# 说明：本案未取得可再分发/可原子化转录的原始数据，故仅提供表头与占位说明行，未填任何虚构数值。
+作品,观察项,摘录,依据
+"紫禁城六百年历史视觉解说","阅读单元","历史时期","analysis.md"
+"紫禁城六百年历史视觉解说","信息组织逻辑","T+C（时间轴与主题编目复合）","analysis.md"
+"紫禁城六百年历史视觉解说","数据状态","来源页包含 1420 至 1987 年的紫禁城时间轴及相关事件说明。","analysis.md"
