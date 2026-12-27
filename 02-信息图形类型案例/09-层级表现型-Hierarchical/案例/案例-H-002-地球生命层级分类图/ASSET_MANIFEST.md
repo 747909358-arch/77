@@ -1,5 +1,7 @@
 # 资产与许可清单
 
+本目录图片 · [替代图.jpg](assets/替代图.jpg)
+
 - 案例目录：`02-信息图形类型案例/09-层级表现型-Hierarchical/案例/案例-H-002-地球生命层级分类图`
 - 分析文件：已存在
 - 来源记录：已存在（source.md）
@@ -16,10 +18,10 @@
 3. 数据附件必须区分原始数据、公开数据的研究性子集和研究者重建数据。
 4. 本清单中的“草案”不表示已通过 SC-IMG 六维图像验收。
 
-### Imported asset: alternative-open-license-01.jpg
+### Imported asset: 替代图.jpg
 
 - 对应案例：地球生命层级分类图
-- 本地文件：02-信息图形类型案例/09-层级表现型-Hierarchical/案例/案例-H-002-地球生命层级分类图/assets/alternative-open-license-01.jpg
+- 本地文件：02-信息图形类型案例/09-层级表现型-Hierarchical/案例/案例-H-002-地球生命层级分类图/assets/替代图.jpg
 - 原始文件名：Tree_of_life_on_Earth_with_geological_timeline.jpg
 - 作者/机构：Pablo Carlos Budassi
 - 许可：CC BY-SA 4.0

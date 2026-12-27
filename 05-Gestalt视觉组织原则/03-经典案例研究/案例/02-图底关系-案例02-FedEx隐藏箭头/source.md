@@ -1,5 +1,7 @@
 # FedEx 标志中的隐藏箭头｜来源记录
 
+本目录图片 · [替代图.jpg](assets/替代图.jpg)
+
 - 作品/项目：FedEx 标志中的隐藏箭头
 - 发布方/作者：Ke et al., 2023, open-access research
 - 原始页面：https://pmc.ncbi.nlm.nih.gov/articles/PMC10317936/
@@ -19,10 +21,10 @@
 - 使用说明：可分享和改编，必须署名，改编内容须采用相同或兼容许可。该图片对应标志中的隐藏箭头分析。
 - 当前状态：对应补充图二进制已入库，并于 2026-12-25 完成目视检查；它不是原案例网页的首发图。
 
-### Imported asset: alternative-open-license-01.jpg
+### Imported asset: 替代图.jpg
 
 - 对应案例：FedEx 隐藏箭头（图底关系）
-- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/02-图底关系-案例02-FedEx隐藏箭头/assets/alternative-open-license-01.jpg
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/02-图底关系-案例02-FedEx隐藏箭头/assets/替代图.jpg
 - 原始文件名：FedEx_logo.jpg
 - 作者/机构：Bəhram Camalov
 - 许可：CC BY-SA 4.0

@@ -1,9 +1,11 @@
 # 资产与许可清单
 
+本目录图片 · [替代图.jpg](assets/替代图.jpg)
+
 - 案例目录：`02-信息图形类型案例/03-时间轴型信息图形/案例/案例002-法国历史编年图`
 - 分析文件：已存在
 - 来源记录：已存在（见 `source.md`）
-- 原案例原图状态：未托管；当前托管的是 CC BY-SA 4.0 开放许可补充素材 `assets/alternative-open-license-01.jpg`，不是原案例首发图。
+- 原案例原图状态：未托管；当前托管的是 CC BY-SA 4.0 开放许可补充素材 `assets/替代图.jpg`，不是原案例首发图。
 - 版权/许可状态：补充素材作者 shakko，Wikimedia Commons，CC BY-SA 4.0；按许可署名并遵守相同方式共享要求。
 - 数据附件状态：未取得可确认可再分发的数据附件；不以推测数据代替。
 - 视觉 DNA 状态：尚未形成可调用 style_profile；单个案例分析不自动等于艺术家/流派风格档案。
@@ -16,10 +18,10 @@
 3. 数据附件必须区分原始数据、公开数据的研究性子集和研究者重建数据。
 4. 本清单中的“草案”不表示已通过 SC-IMG 六维图像验收。
 
-### Imported asset: alternative-open-license-01.jpg
+### Imported asset: 替代图.jpg
 
 - 对应案例：法国历史编年图
-- 本地文件：02-信息图形类型案例/03-时间轴型信息图形/案例/案例002-法国历史编年图/assets/alternative-open-license-01.jpg
+- 本地文件：02-信息图形类型案例/03-时间轴型信息图形/案例/案例002-法国历史编年图/assets/替代图.jpg
 - 原始文件名：Timeline_of_French_history_in_19th_century_EN_by_shakko.jpg
 - 作者/机构：shakko
 - 许可：CC BY-SA 4.0

@@ -1,5 +1,7 @@
 # 资产与许可清单
 
+本目录图片 · [替代图.png](assets/替代图.png)
+
 - 案例目录：`05-Gestalt视觉组织原则/03-经典案例研究/案例/01-闭合律-案例01-IBM条纹标志`
 - 分析文件：已存在
 - 来源记录：已存在（请见 source.md）
@@ -26,10 +28,10 @@
 - 使用说明：原始文件为 SVG，不符合 JPG/PNG 统计口径；需在核对转换后保留矢量来源和转换说明。
 - 资产状态：对应图片二进制已入库并于 2026-12-25 完成目视检查；该素材为开放许可补充图，不是原案例首发图。
 
-### Imported asset: alternative-open-license-01.png
+### Imported asset: 替代图.png
 
 - 对应案例：IBM 13条纹标志（闭合律）
-- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/01-闭合律-案例01-IBM条纹标志/assets/alternative-open-license-01.png
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/01-闭合律-案例01-IBM条纹标志/assets/替代图.png
 - 原始文件名：IBM_Logo_1967-1972.svg.png
 - 作者/机构：Paul Rand / IBM
 - 许可：Public domain (simple geometric/text logo; trademark restrictions may still apply)

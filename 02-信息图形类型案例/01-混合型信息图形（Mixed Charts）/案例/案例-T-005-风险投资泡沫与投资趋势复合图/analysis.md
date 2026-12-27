@@ -1,6 +1,6 @@
 # 案例 T-005｜风险投资泡沫与投资趋势复合图（Venture Capital Investments: 1995–2011）
 
-[查看图片](large.jpg) · [素材清单](ASSET_MANIFEST.md)
+[查看图片](原图.jpg) · [素材清单](ASSET_MANIFEST.md)
 
 先沿内圈定位季度，再对照投资金额与交易笔数。总投资额和互联网投资额各有刻度，单位均为十亿美元。右上角的绿色圆点图例表示互联网交易笔数，不能把圆的大小读成投资金额。
 
@@ -14,7 +14,7 @@
 - **原始出处**：Information is Beautiful Awards，2013年 Kantar Information is Beautiful Awards 展示案例。
 - **来源 URL**：https://www.informationisbeautifulawards.com/showcase/369-venture-capital-investments-1995-2011
 - **获取日期**：2026-11-22。
-- [查看图片](large.jpg) · 复合图已归档，权限见 [来源记录](source.md)。
+- [查看图片](原图.jpg) · 复合图已归档，权限见 [来源记录](source.md)。
 - **基础数据集**：未取得可合法再分发的原始逐季度数据文件；数据来源指向风险投资行业统计，详见 source.md。
 
 ## B. 图形特性

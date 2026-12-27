@@ -1,8 +1,10 @@
 # 来源记录｜T-006 美国遣返数据复合信息图
 
+本目录图片 · [替代图.png](assets/替代图.png)
+
 ## 仓库图片资产状态校正（2026-12-25）
 
-- 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `assets/alternative-open-license-01.png`，许可与 SHA-256 见下方 Imported asset 记录。
+- 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `assets/替代图.png`，许可与 SHA-256 见下方 Imported asset 记录。
 - 作品线索：Marcelo Duhalde / South China Morning Post；相关获奖页、论文和作品页面已列于下方。
 - 权利边界：原 SCMP 作品图像未获公开再分发许可，因此已移除；当前补充图的 CC BY 4.0 许可单独记录，不代表 SCMP 原作授权。
 
@@ -25,10 +27,10 @@
 - 原 SCMP 作品图片副本已从当前 main 分支移除。SCMP 条款保留其内容权利，并禁止未经事先书面许可复制、发布或分发；本目录仅保留来源链接与文字分析。
 - 历史说明：本次仅移除当前分支文件，未重写 Git 历史；旧提交仍可能保留历史对象。
 
-### Imported asset: alternative-open-license-01.png
+### Imported asset: 替代图.png
 
 - 对应案例：T-006 美国遣返数据复合信息图
-- 本地文件：02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/案例-T-006-美国遣返数据复合信息图/assets/alternative-open-license-01.png
+- 本地文件：02-信息图形类型案例/15-编年编目复合型-Hybrid/案例/案例-T-006-美国遣返数据复合信息图/assets/替代图.png
 - 原始文件名：Removals,_Returns_and_Expulsions_from_the_U.S.png
 - 作者/机构：Superb Owl
 - 许可：CC BY 4.0

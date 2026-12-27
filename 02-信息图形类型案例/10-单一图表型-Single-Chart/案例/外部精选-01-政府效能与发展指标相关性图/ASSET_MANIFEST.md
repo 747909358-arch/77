@@ -1,6 +1,8 @@
 # GOV｜DNA · 新闻自由与幸福评分 · 素材清单
 
-- [interactive_winner.jpg](interactive_winner.jpg) · 交互界面截图 · 1920 × 1080 px · 153515 字节
+本目录图片 · [原图-截图01.jpg](原图-截图01.jpg)
+
+- [原图-截图01.jpg](原图-截图01.jpg) · 交互界面截图 · 1920 × 1080 px · 153515 字节
 - SHA-256 `BA9DB2F8AF8EED7DD71F649F44D2E28FE1587AFA8C53A68A6CE3E9CA01E7E00F`
 - 2026-12-27 从负责人本机素材归档，保留文件原始字节。对照附件为 `interactive_winner(1).webp`，画面相符，格式不同。
 - 项目负责人确认这五张案例图可公开上传 GitHub。未查验许可原件，未推定商用或改编权限。

@@ -1,5 +1,7 @@
 # 来源记录｜法国历史编年图
 
+本目录图片 · [替代图.jpg](assets/替代图.jpg)
+
 - 案例编号：案例002
 - 作品/主题：法国历史编年图
 - 当前可追溯来源：本案例的现有 `analysis.md` 记载为用户提供/上传的案例图；具体说明：用户上传案例图；图面标题可辨识为 HISTOIRE DE FRANCE，并出现“les jolies planches”字样；原始发布者待核验。
@@ -25,10 +27,10 @@
 - 作品标题、图面文字和分析中的推测不得被改写成已确认的来源事实。
 - 未确认的信息统一标注“待核实”，不补造 URL、作者、日期、授权或数据来源。
 
-### Imported asset: alternative-open-license-01.jpg
+### Imported asset: 替代图.jpg
 
 - 对应案例：法国历史编年图
-- 本地文件：02-信息图形类型案例/03-时间轴型信息图形/案例/案例002-法国历史编年图/assets/alternative-open-license-01.jpg
+- 本地文件：02-信息图形类型案例/03-时间轴型信息图形/案例/案例002-法国历史编年图/assets/替代图.jpg
 - 原始文件名：Timeline_of_French_history_in_19th_century_EN_by_shakko.jpg
 - 作者/机构：shakko
 - 许可：CC BY-SA 4.0

@@ -1,6 +1,6 @@
 # 最好中的最差与最差中的最好（Worst of the Best, and Best of the Worst）｜案例分析
 
-[查看图片](napkin_runnerup-e1549883159471.png) · [素材清单](ASSET_MANIFEST.md)
+[查看图片](原图.png) · [素材清单](ASSET_MANIFEST.md)
 
 沿圆周按人均 GDP 排列国家，再沿径向比较各项排名。蓝点与红点分别标记领先和落后的指标，紫色批注指出尼日尔教育支出这一例外。图片下缘截断，仅记录可见部分，不补绘其余国家。
 
@@ -10,7 +10,7 @@
 - 所属类型：14-手稿型-Hand-drawn
 - 信息组织逻辑：C（国家/指标的对照编目；推断）
 - 来源依据：Information is Beautiful / World Data Visualization Prize
-- [查看图片](napkin_runnerup-e1549883159471.png) · 局部手稿照片已归档，权限见 [来源记录](source.md)。
+- [查看图片](原图.png) · 局部手稿照片已归档，权限见 [来源记录](source.md)。
 - 数据状态：官方获奖页列出该作品为 Napkin 类别 Runner Up。
 
 ## 一、案例概述

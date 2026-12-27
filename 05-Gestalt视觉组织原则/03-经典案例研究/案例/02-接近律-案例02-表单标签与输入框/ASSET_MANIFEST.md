@@ -1,5 +1,7 @@
 # 资产与许可清单
 
+本目录图片 · [替代图.png](assets/替代图.png)
+
 - 案例目录：`05-Gestalt视觉组织原则/03-经典案例研究/案例/02-接近律-案例02-表单标签与输入框`
 - 分析文件：已存在
 - 来源记录：已存在（请见 source.md）
@@ -16,10 +18,10 @@
 3. 数据附件必须区分原始数据、公开数据的研究性子集和研究者重建数据。
 4. 本清单中的“草案”不表示已通过 SC-IMG 六维图像验收。
 
-### Imported asset: alternative-open-license-01.png
+### Imported asset: 替代图.png
 
 - 对应案例：表单标签与输入框（接近律）
-- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/02-接近律-案例02-表单标签与输入框/assets/alternative-open-license-01.png
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/02-接近律-案例02-表单标签与输入框/assets/替代图.png
 - 原始文件名：Gestalt_ley_de_proximidad.png
 - 作者/机构：Not machine-identified on Commons file page; uploaded by Paua
 - 许可：Public domain (simple diagram/common information; Commons PD-ineligible marking)

@@ -6,7 +6,7 @@
 - 档案编号：GMDH02_50008
 - 出版物/年份：Gesellschaft und Wirtschaft，1930
 - 编辑/艺术指导：Otto Neurath / Gerd Arntz
-- 原图状态：[仓库 JPG](GMDH02_50008.jpg) · [官方 JPG](https://gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50008.jpg) · [档案页](https://gerdarntz.org/node/712/)
+- 原图状态：[仓库 JPG](原图.jpg) · [官方 JPG](https://gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50008.jpg) · [档案页](https://gerdarntz.org/node/712/)
 - 数据状态：未取得可确认可再分发的历史原始数据附件。
 
 ## 一、案例概述

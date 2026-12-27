@@ -1,5 +1,7 @@
 # 资产与许可清单
 
+本目录图片 · [替代图.jpg](assets/替代图.jpg)
+
 - 案例目录：`02-信息图形类型案例/06-比较型-Comparison/案例/外部精选-01-伦敦与巴黎城市对照信息图`
 - 分析文件：已存在
 - 来源记录：已存在（请见 source.md）
@@ -16,10 +18,10 @@
 3. 数据附件必须区分原始数据、公开数据的研究性子集和研究者重建数据。
 4. 本清单中的“草案”不表示已通过 SC-IMG 六维图像验收。
 
-### Imported asset: alternative-open-license-01.jpg
+### Imported asset: 替代图.jpg
 
 - 对应案例：伦敦与巴黎城市对照信息图
-- 本地文件：02-信息图形类型案例/06-比较型-Comparison/案例/外部精选-01-伦敦与巴黎城市对照信息图/assets/alternative-open-license-01.jpg
+- 本地文件：02-信息图形类型案例/06-比较型-Comparison/案例/外部精选-01-伦敦与巴黎城市对照信息图/assets/替代图.jpg
 - 原始文件名：Paris_London_ring_roads_comparison.JPG
 - 作者/机构：Struchnyak
 - 许可：CC BY-SA 3.0 Unported
@@ -32,7 +34,7 @@
 
 ## 文件级校验补记（2026-12-25）
 
-- 文件：`alternative-open-license-01.jpg`
+- 文件：`替代图.jpg`
 - 文件大小：41321 bytes
 - 重新计算 SHA-256：`9e7794d55ce116d73b9050492d9c2535b8c1d591ad21457c0cc7ae1a84068fe6`
 - 校验方法：从 GitHub main 读取当前二进制内容后重新计算。

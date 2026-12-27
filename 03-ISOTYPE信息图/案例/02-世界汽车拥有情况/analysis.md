@@ -4,7 +4,7 @@
 - 所属类型：ISOTYPE 历史图像统计案例
 - 信息组织逻辑：C+G（国家/地区比较）
 - 来源依据：Gerd Arntz Web Archive；《Gesellschaft und Wirtschaft》
-- 原图状态：[仓库 JPG](GMDH02_50003.jpg) · [官方 JPG](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50003.jpg) · [档案页](https://www.gerdarntz.org/node/706/)
+- 原图状态：[仓库 JPG](原图.jpg) · [官方 JPG](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50003.jpg) · [档案页](https://www.gerdarntz.org/node/706/)
 - 数据状态：档案记录标题 Car ownership in the world，1930；页面说明汽车方向与当时奥地利交通方向有关。
 
 ## 一、案例概述

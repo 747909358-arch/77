@@ -1,5 +1,7 @@
 # 资产与许可清单
 
+本目录图片 · [替代图.png](assets/替代图.png)
+
 - 案例目录：`02-信息图形类型案例/12-解剖型-Anatomical/案例/外部精选-01-人体组织结构与器官系统`
 - 分析文件：已存在
 - 来源记录：已存在（请见 source.md）
@@ -25,10 +27,10 @@
 - 匹配说明：这是一张人体主要器官示意图，主题相符，但它是开放许可替代素材，不是 National Geographic 原页面的原图。可作为补充/替代案例图，并在分析中明确区分。
 - 当前状态：来源页与许可信息已核验；文件尚未下载或提交至本案例目录，不计为本地 JPG/PNG。原案例来源与本候选图像必须分别标注，不能将候选素材冒充原作。
 
-### Imported asset: alternative-open-license-01.png
+### Imported asset: 替代图.png
 
 - 对应案例：人体组织结构与器官系统
-- 本地文件：02-信息图形类型案例/12-解剖型-Anatomical/案例/外部精选-01-人体组织结构与器官系统/assets/alternative-open-license-01.png
+- 本地文件：02-信息图形类型案例/12-解剖型-Anatomical/案例/外部精选-01-人体组织结构与器官系统/assets/替代图.png
 - 原始文件名：Human_Anatomy_(NIH_BioArt_519_-_657946).png
 - 作者/机构：Ryan Kissinger; courtesy of NIAID
 - 许可：Public domain in the United States (U.S. federal government work; Commons file statement)

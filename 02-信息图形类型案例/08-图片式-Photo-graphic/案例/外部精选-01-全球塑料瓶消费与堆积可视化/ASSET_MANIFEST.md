@@ -1,5 +1,7 @@
 # 资产与许可清单
 
+本目录图片 · [替代图.jpg](assets/替代图.jpg)
+
 - 案例目录：`02-信息图形类型案例/08-图片式-Photo-graphic/案例/外部精选-01-全球塑料瓶消费与堆积可视化`
 - 分析文件：已存在
 - 来源记录：已存在（请见 source.md）
@@ -9,7 +11,7 @@
 - 视觉 DNA 状态：尚未形成可调用 style_profile；单个案例分析不自动等于艺术家/流派风格档案。
 - 下次处理：核对原始来源、作者/机构、许可文本、原图版本、分辨率、署名要求；如有数据，记录数据源、字段、单位、年份、清洗与许可。
 
-- 当前仓库图片资产：`assets/alternative-open-license-01.jpg`（开放许可补充素材；不是原案例首发图）。
+- 当前仓库图片资产：`assets/替代图.jpg`（开放许可补充素材；不是原案例首发图）。
 - 历史已移除原作副本（不在当前 main）：SHA-256 `f0f32a8629b5b1c4db1bc5dc06b672bb51ad55880d49e2ebddbc589e9e1a820e`；文件大小：261302 bytes。
 
 ## 使用规则
@@ -27,10 +29,10 @@
 - 当前状态：本目录不再托管上述原作二进制；保留案例分析与来源链接。未取得权利人明确许可或可验证开放许可前，不重新导入原作图片。
 - 历史说明：本次仅移除当前分支文件，未重写 Git 历史；旧提交仍可能保留历史对象。
 
-### Imported asset: alternative-open-license-01.jpg
+### Imported asset: 替代图.jpg
 
 - 对应案例：全球塑料瓶消费与堆积可视化
-- 本地文件：02-信息图形类型案例/08-图片式-Photo-graphic/案例/外部精选-01-全球塑料瓶消费与堆积可视化/assets/alternative-open-license-01.jpg
+- 本地文件：02-信息图形类型案例/08-图片式-Photo-graphic/案例/外部精选-01-全球塑料瓶消费与堆积可视化/assets/替代图.jpg
 - 原始文件名：Déchets_des_bouteilles_plastiques.jpg
 - 作者/机构：Merstel007
 - 许可：CC0 1.0 Universal Public Domain Dedication

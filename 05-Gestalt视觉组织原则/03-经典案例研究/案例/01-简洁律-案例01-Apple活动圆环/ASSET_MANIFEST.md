@@ -1,5 +1,7 @@
 # 资产与许可清单
 
+本目录图片 · [替代图.png](assets/替代图.png)
+
 - 案例目录：`05-Gestalt视觉组织原则/03-经典案例研究/案例/01-简洁律-案例01-Apple活动圆环`
 - 分析文件：已存在
 - 来源记录：已存在（请见 source.md）
@@ -16,10 +18,10 @@
 3. 数据附件必须区分原始数据、公开数据的研究性子集和研究者重建数据。
 4. 本清单中的“草案”不表示已通过 SC-IMG 六维图像验收。
 
-### Imported asset: alternative-open-license-01.png
+### Imported asset: 替代图.png
 
 - 对应案例：Apple 活动圆环（简洁律）
-- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/01-简洁律-案例01-Apple活动圆环/assets/alternative-open-license-01.png
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/01-简洁律-案例01-Apple活动圆环/assets/替代图.png
 - 原始文件名：Fitness_logo_watchos.png
 - 作者/机构：Apple Inc.
 - 许可：Public domain (simple geometric/text logo threshold; trademark restrictions may still apply)

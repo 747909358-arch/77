@@ -1,12 +1,14 @@
 # 来源记录｜Eras of Life：地质年代与生命分类层级图
 
+本目录图片 · [替代图.jpg](assets/替代图.jpg)
+
 - 案例编号：H-001
 - 作品/主题：Eras of Life：地质年代与生命分类层级图
 - 当前可追溯来源：本案例的现有 `analysis.md` 记载为用户提供/上传的案例图；具体说明：用户上传案例图；图面标题为 Eras of Life — Geological Time Scale，作者及出版物出处待核验。
 - 原始作者/发布机构：待核实
 - 原始发布页面/永久链接：待核实；当前不以搜索结果或相似作品替代原始出处。
 - 首次发布日期/出版信息：待核实
-- 图像文件状态：原案例首发图未托管；当前目录已托管 USGS 地质年代图作为开放许可补充素材，文件路径为 `assets/alternative-open-license-01.jpg`。
+- 图像文件状态：原案例首发图未托管；当前目录已托管 USGS 地质年代图作为开放许可补充素材，文件路径为 `assets/替代图.jpg`。
 - 数据来源/底层数据：以 `analysis.md` 中“待核实”及数据集状态为准；尚未取得可确认可再分发的原始数据附件时，不创建推测数据集。
 - 版权与许可：补充素材来自 U.S. Geological Survey，按其官方来源页面标注为美国公有领域政府作品；该图展示地质年代层级，不呈现生物分类树本身。
 - 核验状态：**待核验（来源记录占位版）**。
@@ -25,10 +27,10 @@
 - 作品标题、图面文字和分析中的推测不得被改写成已确认的来源事实。
 - 未确认的信息统一标注“待核实”，不补造 URL、作者、日期、授权或数据来源。
 
-### Imported asset: alternative-open-license-01.jpg
+### Imported asset: 替代图.jpg
 
 - 对应案例：Eras-of-Life地质年代与生命分类层级图
-- 本地文件：02-信息图形类型案例/09-层级表现型-Hierarchical/案例/案例-H-001-Eras-of-Life地质年代与生命分类层级图/assets/alternative-open-license-01.jpg
+- 本地文件：02-信息图形类型案例/09-层级表现型-Hierarchical/案例/案例-H-001-Eras-of-Life地质年代与生命分类层级图/assets/替代图.jpg
 - 原始文件名：geologic timescale.jpg
 - 作者/机构：U.S. Geological Survey, Earthquake Hazards Program
 - 许可：Public Domain (USGS source page)

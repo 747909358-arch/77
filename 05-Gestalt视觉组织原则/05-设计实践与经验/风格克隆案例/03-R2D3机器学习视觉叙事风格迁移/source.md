@@ -1,8 +1,10 @@
 # R2D3 来源记录
 
+本目录图片 · [原图-截图01.png](assets/原图-截图01.png) · [原图-截图02.png](assets/原图-截图02.png) · [教学示意图.svg](assets/教学示意图.svg)
+
 Stephanie Yee 与 Tony Chu · R2D3 · [A Visual Introduction to Machine Learning, Part 1](https://r2d3.us/visual-intro-to-machine-learning-part-1/)
 
-[分类边界](assets/r2d3-city-boundaries.png) · [散点图矩阵](assets/r2d3-scatterplot-matrix.png) · [文件校验](ASSET_MANIFEST.md)
+[分类边界](assets/原图-截图01.png) · [散点图矩阵](assets/原图-截图02.png) · [文件校验](ASSET_MANIFEST.md)
 
 2026-12-27，项目负责人确认这两张截图均已获权利人许可，可公开上传 GitHub。未查验许可原件，未推定其他用途。
 
@@ -35,7 +37,7 @@ Stephanie Yee 与 Tony Chu · R2D3 · [A Visual Introduction to Machine Learning
 
 ## 2026-12-26原创教学替代图归档
 
-- 新增`assets/teaching-schematic.svg`：原创滚动叙事结构示意，展示章节节点、图表状态与阅读推进关系。
+- 新增`assets/教学示意图.svg`：原创滚动叙事结构示意，展示章节节点、图表状态与阅读推进关系。
 - 该图不是R2D3原作截图、重绘或衍生复制，不包含原作画面、品牌标识或真实数据；只用于说明scrollytelling的基本结构。
 - 原作截图的公开再分发许可仍未核实；本仓库不托管R2D3原作图像。
 - 当前资产状态：教学替代SVG已归档；原作图片仍为外链，不能将替代图标记为原图已补齐。

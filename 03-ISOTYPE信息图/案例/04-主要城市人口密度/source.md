@@ -1,8 +1,10 @@
 # 主要城市人口密度（Population Density in Major Cities）｜来源记录
 
+本目录图片 · [原图.jpg](原图.jpg) · [教学示意图.svg](assets/教学示意图.svg)
+
 《Gesellschaft und Wirtschaft》（1930） · Otto Neurath 编 · Gerd Arntz 艺术指导 · Gerd Arntz Web Archive
 
-[仓库 JPG](GMDH02_50010.jpg) · [官方 JPG](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50010.jpg) · [档案页](https://www.gerdarntz.org/node/714/) · [素材清单](ASSET_MANIFEST.md)
+[仓库 JPG](原图.jpg) · [官方 JPG](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50010.jpg) · [档案页](https://www.gerdarntz.org/node/714/) · [素材清单](ASSET_MANIFEST.md)
 
 © Gerd Arntz c/o Pictoright Amsterdam。2026-12-27 项目负责人确认这五张图均已获权利人许可，可公开上传 GitHub。许可原件未查验，未推定商用、改编或其他再分发权限。
 
@@ -24,7 +26,7 @@
 
 ## 2026-12-26原创教学替代图归档
 
-- 新增文件：`assets/teaching-schematic.svg`。
+- 新增文件：`assets/教学示意图.svg`。
 - 说明：空间分布与图符间距示意。SVG为原创教学图，不对应任何真实城市人口密度。
 - 该SVG为本仓库原创教学示意图，不是Gerd Arntz作品截图、重绘或衍生复制；不包含原作符号、原始数值或历史数据。
 - 原作权利状态不变：Gerd Arntz Web Archive版权页要求取得Pictoright/Gerd Arntz Estate许可；五件原图仍未获书面许可，不上传、不公开托管。

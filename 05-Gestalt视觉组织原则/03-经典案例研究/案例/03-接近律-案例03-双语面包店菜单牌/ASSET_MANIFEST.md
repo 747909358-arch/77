@@ -1,5 +1,7 @@
 # 资产清单｜03-接近律-案例03-双语面包店菜单牌
 
+本目录图片 · [替代图.jpg](assets/替代图.jpg)
+
 - 案例目录：`05-Gestalt视觉组织原则/03-经典案例研究/案例/03-接近律-案例03-双语面包店菜单牌`
 - Gestalt 原则：接近律
 - 分析文件：`analysis.md` 已存在（本次未改写）。
@@ -37,10 +39,10 @@
 - 本清单用于区分“分析文档存在”“来源可追溯”“资产已托管”“许可已确认”四种不同状态。
 - 归档文件补齐不代表原图已归档，也不代表版权审核通过。
 
-### Imported asset: alternative-open-license-01.jpg
+### Imported asset: 替代图.jpg
 
 - 对应案例：双语面包店菜单牌（接近律）
-- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/03-接近律-案例03-双语面包店菜单牌/assets/alternative-open-license-01.jpg
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/03-接近律-案例03-双语面包店菜单牌/assets/替代图.jpg
 - 原始文件名：Bakery_Menu.jpg
 - 作者/机构：Thelosthistorian
 - 许可：CC BY-SA 4.0

@@ -1,5 +1,7 @@
 # 人眼外部与剖面结构｜来源记录
 
+本目录图片 · [替代图.png](assets/替代图.png)
+
 - 作品/项目：人眼外部与剖面结构
 - 发布方/作者：Visme 对 Cleveland Clinic 人眼信息图的案例说明
 - 原始页面：https://visme.co/blog/types-of-infographics/
@@ -16,12 +18,12 @@
 - 作者/机构：NIH National Eye Institute
 - 许可标注：美国联邦政府作品，17 U.S.C. §105 公有领域标注
 - 匹配说明：这张图为人眼横切面，来源为美国国家眼科研究所；适合作为剖面结构补充图，但不是 Visme 案例原图。
-- 当前状态：NIH National Eye Institute 人眼横切面补充图已下载并托管于 `assets/alternative-open-license-01.png`，已于 2026-12-25 完成目视检查；不是 Visme/Cleveland Clinic 原案例图。
+- 当前状态：NIH National Eye Institute 人眼横切面补充图已下载并托管于 `assets/替代图.png`，已于 2026-12-25 完成目视检查；不是 Visme/Cleveland Clinic 原案例图。
 
-### Imported asset: alternative-open-license-01.png
+### Imported asset: 替代图.png
 
 - 对应案例：人眼外部与剖面结构
-- 本地文件：02-信息图形类型案例/12-解剖型-Anatomical/案例/外部精选-02-人眼外部与剖面结构/assets/alternative-open-license-01.png
+- 本地文件：02-信息图形类型案例/12-解剖型-Anatomical/案例/外部精选-02-人眼外部与剖面结构/assets/替代图.png
 - 原始文件名：Human_eye_cross-sectional_view_grayscale.png
 - 作者/机构：National Eye Institute (NIH)
 - 许可：Public domain in the United States (U.S. federal government work)

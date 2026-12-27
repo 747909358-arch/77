@@ -1,8 +1,10 @@
 # 全球塑料瓶消费与堆积可视化（Drowning in Plastic）｜来源记录
 
+本目录图片 · [替代图.jpg](assets/替代图.jpg)
+
 ## 仓库图片资产状态校正（2026-12-25）
 
-- 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `assets/alternative-open-license-01.jpg`，许可与 SHA-256 见下方 Imported asset 记录。
+- 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `assets/替代图.jpg`，许可与 SHA-256 见下方 Imported asset 记录。
 - 作品线索：Reuters Graphics；作者 Simon Scarr、Marco Hernandez、Manas Sharma；获奖页链接见下方。
 - 权利边界：Reuters 原作图像再分发许可未核实，因此已移除；当前 CC0 塑料瓶照片为独立补充素材，不代表 Reuters 原作授权。
 
@@ -22,10 +24,10 @@
 - Reuters Graphics 原作图片副本已从当前 main 分支移除。Reuters/Thomson Reuters 官方版权说明要求未经事先书面同意不得再版或再分发内容；本目录仅保留作品来源链接与文字分析。
 - 历史说明：本次仅移除当前分支文件，未重写 Git 历史；旧提交仍可能保留历史对象。
 
-### Imported asset: alternative-open-license-01.jpg
+### Imported asset: 替代图.jpg
 
 - 对应案例：全球塑料瓶消费与堆积可视化
-- 本地文件：02-信息图形类型案例/08-图片式-Photo-graphic/案例/外部精选-01-全球塑料瓶消费与堆积可视化/assets/alternative-open-license-01.jpg
+- 本地文件：02-信息图形类型案例/08-图片式-Photo-graphic/案例/外部精选-01-全球塑料瓶消费与堆积可视化/assets/替代图.jpg
 - 原始文件名：Déchets_des_bouteilles_plastiques.jpg
 - 作者/机构：Merstel007
 - 许可：CC0 1.0 Universal Public Domain Dedication

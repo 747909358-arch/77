@@ -1,5 +1,7 @@
 # 资产清单｜03-连续律-案例03-交叉曲线的连续路径
 
+本目录图片 · [替代图.png](assets/替代图.png)
+
 - 案例目录：`05-Gestalt视觉组织原则/03-经典案例研究/案例/03-连续律-案例03-交叉曲线的连续路径`
 - Gestalt 原则：连续律
 - 分析文件：`analysis.md` 已存在（本次未改写）。
@@ -37,10 +39,10 @@
 - 本清单用于区分“分析文档存在”“来源可追溯”“资产已托管”“许可已确认”四种不同状态。
 - 归档文件补齐不代表原图已归档，也不代表版权审核通过。
 
-### Imported asset: alternative-open-license-01.png
+### Imported asset: 替代图.png
 
 - 对应案例：交叉曲线的连续路径（连续律）
-- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/03-连续律-案例03-交叉曲线的连续路径/assets/alternative-open-license-01.png
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/03-连续律-案例03-交叉曲线的连续路径/assets/替代图.png
 - 原始文件名：Gestaltpsychologie_Gute_Fortsetzung.svg.png
 - 作者/机构：Mabit1
 - 许可：CC BY-SA 4.0

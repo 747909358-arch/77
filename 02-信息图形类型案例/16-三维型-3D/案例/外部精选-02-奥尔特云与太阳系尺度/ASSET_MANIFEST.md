@@ -1,9 +1,11 @@
 # 资产与许可清单
 
+本目录图片 · [原图.jpg](assets/原图.jpg)
+
 - 案例目录：`02-信息图形类型案例/16-三维型-3D/案例/外部精选-02-奥尔特云与太阳系尺度`
 - 分析文件：已存在
 - 来源记录：已存在（请见 source.md）
-- 当前仓库图片资产：`assets/source-image-01.jpg`
+- 当前仓库图片资产：`assets/原图.jpg`
 - 资产性质：NASA/JPL-Caltech 官方信息图的教育/信息用途配图，不是 CC 许可素材。
 - 视觉核验：已打开检查；太阳、行星、日球层、星际空间、奥尔特云与距离刻度均与 NASA 页面作品相符。
 - 来源页面：https://science.nasa.gov/resource/oort-cloud-and-scale-of-the-solar-system-infographic/

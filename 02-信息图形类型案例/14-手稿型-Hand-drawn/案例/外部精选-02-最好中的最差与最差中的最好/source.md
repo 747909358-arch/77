@@ -1,6 +1,8 @@
 # 最好中的最差与最差中的最好 · 来源
 
-[作品页面](https://informationisbeautiful.net/2019/winners-of-the-world-data-visualization-prize/) · [查看图片](napkin_runnerup-e1549883159471.png) · [文件校验](ASSET_MANIFEST.md)
+本目录图片 · [原图.png](原图.png)
+
+[作品页面](https://informationisbeautiful.net/2019/winners-of-the-world-data-visualization-prize/) · [查看图片](原图.png) · [文件校验](ASSET_MANIFEST.md)
 
 2026-12-27 按负责人提供的画面核对并归档局部手稿照片。项目负责人确认这五张案例图可公开上传 GitHub。未查验许可原件，未推定商用或改编权限。
 

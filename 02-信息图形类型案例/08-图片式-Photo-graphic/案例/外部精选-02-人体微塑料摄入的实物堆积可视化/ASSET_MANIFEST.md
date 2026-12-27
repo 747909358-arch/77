@@ -1,5 +1,7 @@
 # 资产与许可清单
 
+本目录图片 · [替代图.jpg](assets/替代图.jpg)
+
 - 案例目录：`02-信息图形类型案例/08-图片式-Photo-graphic/案例/外部精选-02-人体微塑料摄入的实物堆积可视化`
 - 分析文件：已存在
 - 来源记录：已存在（请见 source.md）
@@ -9,7 +11,7 @@
 - 视觉 DNA 状态：尚未形成可调用 style_profile；单个案例分析不自动等于艺术家/流派风格档案。
 - 下次处理：核对原始来源、作者/机构、许可文本、原图版本、分辨率、署名要求；如有数据，记录数据源、字段、单位、年份、清洗与许可。
 
-- 当前仓库图片资产：`assets/alternative-open-license-01.jpg`（开放许可补充素材；不是原案例首发图）。
+- 当前仓库图片资产：`assets/替代图.jpg`（开放许可补充素材；不是原案例首发图）。
 - 历史已移除原作副本（不在当前 main）：SHA-256 `a167d64d5e516adfb078ed7132ae46094418c0ae2eb1b561570a60f746cdf247`；文件大小：796166 bytes。
 
 ## 使用规则
@@ -27,10 +29,10 @@
 - 当前状态：本目录不再托管上述原作二进制；保留案例分析与来源链接。未取得权利人明确许可或可验证开放许可前，不重新导入原作图片。
 - 历史说明：本次仅移除当前分支文件，未重写 Git 历史；旧提交仍可能保留历史对象。
 
-### Imported asset: alternative-open-license-01.jpg
+### Imported asset: 替代图.jpg
 
 - 对应案例：人体微塑料摄入的实物堆积可视化
-- 本地文件：02-信息图形类型案例/08-图片式-Photo-graphic/案例/外部精选-02-人体微塑料摄入的实物堆积可视化/assets/alternative-open-license-01.jpg
+- 本地文件：02-信息图形类型案例/08-图片式-Photo-graphic/案例/外部精选-02-人体微塑料摄入的实物堆积可视化/assets/替代图.jpg
 - 原始文件名：bacteria_to_gut-liver.jpg
 - 作者/机构：Columbia Environmental Research Center, U.S. Geological Survey
 - 许可：Public Domain (USGS official page)

@@ -1,8 +1,10 @@
 # 夜间灯光塑造的地球山脉（Earth at Night, Mountains of Light）｜来源记录
 
+本目录图片 · [替代图.jpg](assets/替代图.jpg)
+
 ## 仓库图片资产状态校正（2026-12-25）
 
-- 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `assets/alternative-open-license-01.jpg`，许可与 SHA-256 见下方 Imported asset 记录。
+- 原作图片副本：已从当前 main 移除；本目录当前托管的补充素材为 `assets/替代图.jpg`，许可与 SHA-256 见下方 Imported asset 记录。
 - 作品线索：Jacob Wasilkowski；Information is Beautiful Awards 页面已登记。
 - 权利边界：Jacob Wasilkowski 原作图像未获公开再分发许可，因此已移除；当前 NASA Earth at Night 图像按 NASA 公有领域媒体指引独立登记，不代表原作授权。
 
@@ -22,10 +24,10 @@
 - Jacob Wasilkowski 作品图片副本已从当前 main 分支移除；尚未找到允许公开再分发的许可。保留获奖页来源链接与文字分析。
 - 历史说明：本次仅移除当前分支文件，未重写 Git 历史；旧提交仍可能保留历史对象。
 
-### Imported asset: alternative-open-license-01.jpg
+### Imported asset: 替代图.jpg
 
 - 对应案例：夜间灯光塑造的地球山脉
-- 本地文件：02-信息图形类型案例/16-三维型-3D/案例/外部精选-01-夜间灯光塑造的地球山脉/assets/alternative-open-license-01.jpg
+- 本地文件：02-信息图形类型案例/16-三维型-3D/案例/外部精选-01-夜间灯光塑造的地球山脉/assets/替代图.jpg
 - 原始文件名：Earth_at_Night.jpg
 - 作者/机构：NASA
 - 许可：Public Domain in the United States (NASA-created image; page notes third-party exceptions)

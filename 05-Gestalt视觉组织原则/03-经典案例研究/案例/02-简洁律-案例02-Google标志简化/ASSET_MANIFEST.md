@@ -1,5 +1,7 @@
 # 资产与许可清单
 
+本目录图片 · [替代图.png](assets/替代图.png)
+
 - 案例目录：`05-Gestalt视觉组织原则/03-经典案例研究/案例/02-简洁律-案例02-Google标志简化`
 - 分析文件：已存在
 - 来源记录：已存在（请见 source.md）
@@ -26,10 +28,10 @@
 - 使用说明：这是2010年5月前使用的旧版Google标志，不是当前标志；仅用于历史标志分析，不暗示品牌背书。
 - 当前状态：旧版 Google 标志图片二进制已入库并于 2026-12-25 完成目视检查；仅用于历史标志分析，商标权仍可能存在。
 
-### Imported asset: alternative-open-license-01.png
+### Imported asset: 替代图.png
 
 - 对应案例：Google 历史标志（简洁律）
-- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/02-简洁律-案例02-Google标志简化/assets/alternative-open-license-01.png
+- 本地文件：05-Gestalt视觉组织原则/03-经典案例研究/案例/02-简洁律-案例02-Google标志简化/assets/替代图.png
 - 原始文件名：Google.png
 - 作者/机构：Google Inc.
 - 许可：Public domain (simple text/logo threshold; trademark restrictions may still apply)

@@ -1,6 +1,8 @@
 # 风险投资与互联网交易（1995–2011） · 来源
 
-[作品页面](https://www.informationisbeautifulawards.com/showcase/369-venture-capital-investments-1995-2011) · [查看图片](large.jpg) · [文件校验](ASSET_MANIFEST.md)
+本目录图片 · [原图.jpg](原图.jpg)
+
+[作品页面](https://www.informationisbeautifulawards.com/showcase/369-venture-capital-investments-1995-2011) · [查看图片](原图.jpg) · [文件校验](ASSET_MANIFEST.md)
 
 2026-12-27 按负责人提供的画面核对并归档复合图。项目负责人确认这五张案例图可公开上传 GitHub。未查验许可原件，未推定商用或改编权限。
 

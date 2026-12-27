@@ -1,5 +1,7 @@
 # 资产与许可清单
 
+本目录图片 · [替代图.png](assets/替代图.png)
+
 - 案例目录：`02-信息图形类型案例/10-单一图表型-Single-Chart/案例/案例-A-001-中国生肖与年份环形信息图`
 - 分析文件：已存在
 - 来源记录：已存在（请见 source.md）
@@ -16,10 +18,10 @@
 3. 数据附件必须区分原始数据、公开数据的研究性子集和研究者重建数据。
 4. 本清单中的“草案”不表示已通过 SC-IMG 六维图像验收。
 
-### Imported asset: alternative-open-license-01.png
+### Imported asset: 替代图.png
 
 - 对应案例：中国生肖与年份环形信息图
-- 本地文件：02-信息图形类型案例/10-单一图表型-Single-Chart/案例/案例-A-001-中国生肖与年份环形信息图/assets/alternative-open-license-01.png
+- 本地文件：02-信息图形类型案例/10-单一图表型-Single-Chart/案例/案例-A-001-中国生肖与年份环形信息图/assets/替代图.png
 - 原始文件名：Chinese_Zodiac.png
 - 作者/机构：PapaRappa97
 - 许可：CC BY-SA 4.0

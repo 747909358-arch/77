@@ -1,5 +1,7 @@
 # 资产与许可清单
 
+本目录图片 · [替代图.png](assets/替代图.png)
+
 - 案例目录：`02-信息图形类型案例/05-流程图型-Process/案例/外部精选-01-红茶从采摘到分级的六个步骤`
 - 分析文件：已存在
 - 来源记录：已存在（请见 source.md）
@@ -25,10 +27,10 @@
 - 匹配说明：该图展示绿茶、白茶、乌龙茶、红茶及后发酵茶的加工路径，包含红茶相关加工分支，但不是原Figma六步采摘至分级信息图；仅可作为开放许可的补充流程图，不可冒充原作。
 - 当前状态：原始 SVG 已转换为 PNG 并提交到本案例目录；已完成目视检查。该图为开放许可补充流程图，不是原 Figma 案例首发图。
 
-### Imported asset: alternative-open-license-01.png
+### Imported asset: 替代图.png
 
 - 对应案例：红茶从采摘到分级的六个步骤
-- 本地文件：02-信息图形类型案例/05-流程图型-Process/案例/外部精选-01-红茶从采摘到分级的六个步骤/assets/alternative-open-license-01.png
+- 本地文件：02-信息图形类型案例/05-流程图型-Process/案例/外部精选-01-红茶从采摘到分级的六个步骤/assets/替代图.png
 - 原始文件名：Tea_processing_chart.png
 - 作者/机构：Mvc
 - 许可：CC BY-SA 2.5 (also offered under GFDL 1.2 or later and other CC BY-SA versions on the file page)
@@ -41,7 +43,7 @@
 
 ## 文件级校验补记（2026-12-25）
 
-- 文件：`alternative-open-license-01.png`
+- 文件：`替代图.png`
 - 文件大小：71282 bytes
 - 重新计算 SHA-256：`c371e09248c7866ceda6e3625ee11d6f5b194aa0ecb1c318da0131a1912f285f`
 - 校验方法：从 GitHub main 读取当前二进制内容后重新计算。

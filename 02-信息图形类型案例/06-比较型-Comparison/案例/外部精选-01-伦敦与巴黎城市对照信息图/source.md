@@ -1,5 +1,7 @@
 # 伦敦与巴黎城市对照信息图｜来源记录
 
+本目录图片 · [替代图.jpg](assets/替代图.jpg)
+
 - 作品/项目：伦敦与巴黎城市对照信息图
 - 发布方/作者：Figma Resource Library
 - 原始页面：https://www.figma.com/resource-library/infographic-examples/
@@ -9,10 +11,10 @@
 - 版权/许可：以原始页面声明为准；本库仅保存研究性文字分析与链接，不推定开放许可。
 - 数据文件：未发现可直接确认可再分发的原始数据附件；不以推测数据代替。
 
-### Imported asset: alternative-open-license-01.jpg
+### Imported asset: 替代图.jpg
 
 - 对应案例：伦敦与巴黎城市对照信息图
-- 本地文件：02-信息图形类型案例/06-比较型-Comparison/案例/外部精选-01-伦敦与巴黎城市对照信息图/assets/alternative-open-license-01.jpg
+- 本地文件：02-信息图形类型案例/06-比较型-Comparison/案例/外部精选-01-伦敦与巴黎城市对照信息图/assets/替代图.jpg
 - 原始文件名：Paris_London_ring_roads_comparison.JPG
 - 作者/机构：Struchnyak
 - 许可：CC BY-SA 3.0 Unported
