@@ -1,3 +1,15 @@
+# R2D3 来源记录
+
+Stephanie Yee 与 Tony Chu · R2D3 · [A Visual Introduction to Machine Learning, Part 1](https://r2d3.us/visual-intro-to-machine-learning-part-1/)
+
+[分类边界](assets/r2d3-city-boundaries.png) · [散点图矩阵](assets/r2d3-scatterplot-matrix.png) · [文件校验](ASSET_MANIFEST.md)
+
+2026-12-27，项目负责人确认这两张截图均已获权利人许可，可公开上传 GitHub。未查验许可原件，未推定其他用途。
+
+本次归档使用与两份聊天附件同名主干、画面一致的本机 PNG，保留原始字节。没有恢复此前移除的旧截图。截图仅证明两个可见状态，不据此反推每套住房的数据或滚动动画参数。
+
+<details><summary>历史记录（旧截图已移除，以下状态仅供追溯）</summary>
+
 # 来源记录
 
 ## 仓库图片资产状态校正（2026-12-25）
@@ -27,3 +39,5 @@
 - 该图不是R2D3原作截图、重绘或衍生复制，不包含原作画面、品牌标识或真实数据；只用于说明scrollytelling的基本结构。
 - 原作截图的公开再分发许可仍未核实；本仓库不托管R2D3原作图像。
 - 当前资产状态：教学替代SVG已归档；原作图片仍为外链，不能将替代图标记为原图已补齐。
+
+</details>
