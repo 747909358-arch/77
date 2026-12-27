@@ -1,12 +1,16 @@
 # 最好中的最差与最差中的最好（Worst of the Best, and Best of the Worst）｜案例分析
 
-> **图片错配纠正（2026-12-25）：** 本目录此前的 `assets/source-image-01.png` 与 Eileen Huang《What Makes The Government Effective?》图片完全相同，不属于 Rasagy Sharma《Worst of the Best, and Best of the Worst》。该错配文件已从当前分支移除；本案例保留分析和官方获奖来源链接，原作图片仍未取得，不用其他作品图像替代。
+[查看图片](napkin_runnerup-e1549883159471.png) · [素材清单](ASSET_MANIFEST.md)
+
+沿圆周按人均 GDP 排列国家，再沿径向比较各项排名。蓝点与红点分别标记领先和落后的指标，紫色批注指出尼日尔教育支出这一例外。图片下缘截断，仅记录可见部分，不补绘其余国家。
+
+> **图片错配纠正（2026-12-25）：** 本目录此前的 `assets/source-image-01.png` 与 Eileen Huang《What Makes The Government Effective?》图片完全相同，不属于 Rasagy Sharma《Worst of the Best, and Best of the Worst》。该错配文件已从当前分支移除；本案例保留分析和官方获奖来源链接，现已单独归档 Rasagy Sharma 的手稿照片。
 
 - 案例性质：外部精选案例
 - 所属类型：14-手稿型-Hand-drawn
 - 信息组织逻辑：C（国家/指标的对照编目；推断）
 - 来源依据：Information is Beautiful / World Data Visualization Prize
-- 原图状态：未托管。此前误放的 Eileen Huang 作品图片已移除；Rasagy Sharma 原作图片尚未取得。
+- [查看图片](napkin_runnerup-e1549883159471.png) · 局部手稿照片已归档，权限见 [来源记录](source.md)。
 - 数据状态：官方获奖页列出该作品为 Napkin 类别 Runner Up。
 
 ## 一、案例概述
@@ -17,7 +21,7 @@
 
 手稿式图表支持非正式、探索性的比较表达；标题本身建立反直觉对照框架。
 
-国家与发展指标通过图形位置/分类对照；必须回看原图确认具体编码变量，不在文字摘要外臆测。
+国家与发展指标通过角度、径向位置和点色对照。
 
 ## 三、信息组织与视觉叙事
 
@@ -35,4 +39,4 @@
 
 - 本分析以来源页面公开信息及可见作品说明为依据；未能直接下载或检查的原图细节不作确定性断言。
 - 来源页面的版权与许可不因本案例入库而转移。未经许可，不将作品图像复制到仓库或用于商业再发布。
-- 若后续取得原图、数据或制作说明，应补充文件、许可、字段、单位、清洗过程与编码映射，并区分原始资料和研究者重建。
+- 若后续取得数据或制作说明，应补充文件、许可、字段、单位、清洗过程与编码映射，并区分原始资料和研究者重建。

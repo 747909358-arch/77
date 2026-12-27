@@ -1,3 +1,13 @@
+# 什么使政府有效？ · 来源
+
+[作品页面](https://informationisbeautiful.net/2019/winners-of-the-world-data-visualization-prize/) · [查看图片](napkin_winner.png) · [文件校验](ASSET_MANIFEST.md)
+
+2026-12-27 按负责人提供的画面核对并归档手稿照片。项目负责人确认这五张案例图可公开上传 GitHub。未查验许可原件，未推定商用或改编权限。
+
+左页和右页相接形成 16 × 16 的对称矩阵。按行列交点读取皮尔逊相关系数，暖色表示负相关，冷色表示正相关，深色对角线为自相关。右侧将政府效能对应的指标按正负分组。图下注明数据来自 2017 年及以前，相关性不能证明因果。
+
+<details><summary>归档前的历史记录（旧文件名与授权进度仅供追溯）</summary>
+
 # 什么使政府有效（What Makes The Government Effective?）｜来源记录
 
 - 作品/项目：什么使政府有效（What Makes The Government Effective?）
@@ -28,3 +38,5 @@
 ## 最新授权状态（取代上文待确认状态）
 
 2026-12-26 项目负责人确认此附件已获准在 GitHub 公开上传。文件为 `napkin_winner.webp`，449104 字节。授权依据为负责人陈述，未审核许可原件，未推定改编或商用权。附件尚未写入本目录，当前仅外链。
+
+</details>
