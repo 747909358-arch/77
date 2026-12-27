@@ -4,7 +4,7 @@
 - 所属类型：ISOTYPE 历史图像统计案例
 - 信息组织逻辑：C+G（船队类别与世界区域；按原图复核）
 - 来源依据：Gerd Arntz Web Archive；Otto Neurath 编《Gesellschaft und Wirtschaft》
-- 原图状态：历史仓库版本曾托管该档案扫描件；已于 2026-12-25 从当前 main 分支移除，以遵守档案版权声明。未取得图像使用许可，当前不托管原图。
+- 原图状态：[仓库 JPG](GMDH02_50002.jpg) · [官方 JPG](https://gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50002.jpg) · [档案页](https://gerdarntz.org/node/705/)
 - 数据状态：档案标注标题 Commercial fleets of the world，出版物《Gesellschaft und Wirtschaft》，1930，艺术指导 Gerd Arntz。
 
 ## 一、案例概述
@@ -13,9 +13,7 @@ Gerd Arntz Web Archive 收录《Gesellschaft und Wirtschaft》（1930）中的�
 
 ## 二、视觉结构与编码观察
 
-以标准化船舶符号与国旗/颜色组织国家类别，重复符号承担数量表达；同一符号尺寸应保持一致。
-
-图形符号映射船舶或船队单位，颜色/旗帜区分国家；精确单位须以原图图例为准。
+1850、1900、1913、1929 年分别占一行。一枚完整船形代表 500 万总登记吨，旗帜标示构成。应按吨位读图，不能把船形数当作船只数。
 
 ## 三、信息组织与视觉叙事
 
@@ -32,8 +30,8 @@ Gerd Arntz Web Archive 收录《Gesellschaft und Wirtschaft》（1930）中的�
 ## 六、边界与待核实项
 
 - 本分析以来源页面公开信息及可见作品说明为依据；未能直接下载或检查的原图细节不作确定性断言。
-- Gerd Arntz Web Archive 明确禁止未经 Pictoright/Gerd Arntz Estate 许可使用图像；本仓库未取得许可，曾托管的扫描件已于 2026-12-25 从当前 main 分支移除。
-- 若后续取得原图、数据或制作说明，应补充文件、许可、字段、单位、清洗过程与编码映射，并区分原始资料和研究者重建。
+- 2026-12-27 项目负责人确认这五张图均已获权利人许可，可公开上传 GitHub。许可原件未查验，未推定商用、改编或其他再分发权限。
+- 若后续取得数据或制作说明，应补充文件、许可、字段、单位、清洗过程与编码映射，并区分原始资料和研究者重建。
 
 ## 2026-12-27 数据补充
 

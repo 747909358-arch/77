@@ -1,5 +1,17 @@
 # 世界商船船队（Commercial Fleets of the World）｜来源记录
 
+《Gesellschaft und Wirtschaft》（1930） · Otto Neurath 编 · Gerd Arntz 艺术指导 · Gerd Arntz Web Archive
+
+[仓库 JPG](GMDH02_50002.jpg) · [官方 JPG](https://gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50002.jpg) · [档案页](https://gerdarntz.org/node/705/) · [素材清单](ASSET_MANIFEST.md)
+
+© Gerd Arntz c/o Pictoright Amsterdam。2026-12-27 项目负责人确认这五张图均已获权利人许可，可公开上传 GitHub。许可原件未查验，未推定商用、改编或其他再分发权限。
+
+1850、1900、1913、1929 年分别占一行。一枚完整船形代表 500 万总登记吨，旗帜标示构成。应按吨位读图，不能把船形数当作船只数。
+
+<details><summary>归档前记录（旧状态，仅供追溯）</summary>
+
+# 世界商船船队（Commercial Fleets of the World）｜来源记录
+
 - 作品/项目：世界商船船队（Commercial Fleets of the World）
 - 发布方/作者：Gerd Arntz Web Archive；Otto Neurath 编《Gesellschaft und Wirtschaft》
 - 原始页面：https://gerdarntz.org/node/705
@@ -17,3 +29,5 @@
 - 该SVG为本仓库原创教学示意图，不是Gerd Arntz作品截图、重绘或衍生复制；不包含原作符号、原始数值或历史数据。
 - 原作权利状态不变：Gerd Arntz Web Archive版权页要求取得Pictoright/Gerd Arntz Estate许可；五件原图仍未获书面许可，不上传、不公开托管。
 - 当前资产状态：原作原图未托管；本地SVG仅作为方法讲解替代图。不能将替代图写成“原图已补齐”。
+
+</details>

@@ -1,5 +1,17 @@
 # 国家财政支出（State Spending）｜来源记录
 
+《Gesellschaft und Wirtschaft》（1930） · Otto Neurath 编 · Gerd Arntz 艺术指导 · Gerd Arntz Web Archive
+
+[仓库 JPG](GMDH02_50008.jpg) · [官方 JPG](https://gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50008.jpg) · [档案页](https://gerdarntz.org/node/712/) · [素材清单](ASSET_MANIFEST.md)
+
+© Gerd Arntz c/o Pictoright Amsterdam。2026-12-27 项目负责人确认这五张图均已获权利人许可，可公开上传 GitHub。许可原件未查验，未推定商用、改编或其他再分发权限。
+
+每个完整圆代表该国年度支出的 4%。五行以共同竖线对齐，颜色和纹理区分支出类别。比较各行右端绿色圆可见经济支出占比的差异，无法由此判断支出总金额。
+
+<details><summary>归档前记录（旧状态，仅供追溯）</summary>
+
+# 国家财政支出（State Spending）｜来源记录
+
 - 作品/项目：国家财政支出（State Spending）
 - 发布方/作者：Gerd Arntz Web Archive；《Gesellschaft und Wirtschaft》
 - 原始页面：https://gerdarntz.org/node/712/
@@ -22,3 +34,5 @@
 - 该SVG为本仓库原创教学示意图，不是Gerd Arntz作品截图、重绘或衍生复制；不包含原作符号、原始数值或历史数据。
 - 原作权利状态不变：Gerd Arntz Web Archive版权页要求取得Pictoright/Gerd Arntz Estate许可；五件原图仍未获书面许可，不上传、不公开托管。
 - 当前资产状态：原作原图未托管；本地SVG仅作为方法讲解替代图。不能将替代图写成“原图已补齐”。
+
+</details>

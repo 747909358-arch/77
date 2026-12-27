@@ -1,5 +1,21 @@
 # ISOTYPE 五案例｜原图授权与核验台账
 
+2026-12-27 项目负责人确认这五张图均已获权利人许可，可公开上传 GitHub。许可原件未查验，未推定商用、改编或其他再分发权限。
+
+五张 JPG 均已核对画面及文件校验值。各案素材清单保留 SHA-256。© Gerd Arntz c/o Pictoright Amsterdam。
+
+| 案例 | 已归档文件 | 来源与核验 |
+|---|---|---|
+| [01-世界商船船队](./案例/01-世界商船船队/00-案例概览与原图来源.md) | [GMDH02_50002.jpg](./案例/01-世界商船船队/GMDH02_50002.jpg) | [分析](./案例/01-世界商船船队/analysis.md) · [来源](./案例/01-世界商船船队/source.md) · [官方图](https://gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50002.jpg) |
+| [02-世界汽车拥有情况](./案例/02-世界汽车拥有情况/00-案例概览与原图来源.md) | [GMDH02_50003.jpg](./案例/02-世界汽车拥有情况/GMDH02_50003.jpg) | [分析](./案例/02-世界汽车拥有情况/analysis.md) · [来源](./案例/02-世界汽车拥有情况/source.md) · [官方图](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50003.jpg) |
+| [03-国家财政支出](./案例/03-国家财政支出/00-案例概览与原图来源.md) | [GMDH02_50008.jpg](./案例/03-国家财政支出/GMDH02_50008.jpg) | [分析](./案例/03-国家财政支出/analysis.md) · [来源](./案例/03-国家财政支出/source.md) · [官方图](https://gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50008.jpg) |
+| [04-主要城市人口密度](./案例/04-主要城市人口密度/00-案例概览与原图来源.md) | [GMDH02_50010.jpg](./案例/04-主要城市人口密度/GMDH02_50010.jpg) | [分析](./案例/04-主要城市人口密度/analysis.md) · [来源](./案例/04-主要城市人口密度/source.md) · [官方图](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50010.jpg) |
+| [05-婴儿死亡率与收入](./案例/05-婴儿死亡率与收入/00-案例概览与原图来源.md) | [GMDH02_50017.jpg](./案例/05-婴儿死亡率与收入/GMDH02_50017.jpg) | [分析](./案例/05-婴儿死亡率与收入/analysis.md) · [来源](./案例/05-婴儿死亡率与收入/source.md) · [官方图](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50017.jpg) |
+
+<details><summary>归档前记录（旧状态，仅供追溯）</summary>
+
+# ISOTYPE 五案例｜原图授权与核验台账
+
 ## 一、版权结论
 
 Gerd Arntz Web Archive 的官方版权页明确写明：网站图像未经 Pictoright / Gerd Arntz Estate 许可不得使用；Gerd Arntz 作品版权标注为 © Gerd Arntz c/o Pictoright Amsterdam。该站同时指定 ISOTYPE 授权联系邮箱：info@gerdarntz-estate.eu。
@@ -70,3 +86,5 @@ Gerd Arntz Web Archive 的官方版权页明确写明：网站图像未经 Picto
 - 这些SVG只用于解释ISOTYPE图符重复、分组和关系表达语法；不含原作图像、原作符号、真实历史数据或真实数值。
 - 教学替代图不改变原作许可状态，也不能在提交清单中写成“原作图片已补齐”。
 - 逐案例资产与说明见五个案例目录中的`source.md`和`ASSET_MANIFEST.md`。
+
+</details>

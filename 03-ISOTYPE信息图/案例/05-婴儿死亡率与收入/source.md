@@ -1,5 +1,17 @@
 # 婴儿死亡率与收入（Infant Deaths and Income）｜来源记录
 
+《Gesellschaft und Wirtschaft》（1930） · Otto Neurath 编 · Gerd Arntz 艺术指导 · Gerd Arntz Web Archive
+
+[仓库 JPG](GMDH02_50017.jpg) · [官方 JPG](https://www.gerdarntz.org/sites/gerdarntz.org/files/GMDH02_50017.jpg) · [档案页](https://www.gerdarntz.org/node/721/) · [素材清单](ASSET_MANIFEST.md)
+
+© Gerd Arntz c/o Pictoright Amsterdam。2026-12-27 项目负责人确认这五张图均已获权利人许可，可公开上传 GitHub。许可原件未查验，未推定商用、改编或其他再分发权限。
+
+左侧每个完整棺形代表每 10 名新生儿中有 1 名在一岁前死亡。右侧每个完整黑圆代表人均年收入 100 马克。两侧单位不同，须按同一行对照，不能据此认定因果关系。
+
+<details><summary>归档前记录（旧状态，仅供追溯）</summary>
+
+# 婴儿死亡率与收入（Infant Deaths and Income）｜来源记录
+
 - 作品/项目：婴儿死亡率与收入（Infant Deaths and Income）
 - 发布方/作者：Gerd Arntz Web Archive；《Gesellschaft und Wirtschaft》
 - 原始页面：https://gerdarntz.org/node/721
@@ -17,3 +29,5 @@
 - 该SVG为本仓库原创教学示意图，不是Gerd Arntz作品截图、重绘或衍生复制；不包含原作符号、原始数值或历史数据。
 - 原作权利状态不变：Gerd Arntz Web Archive版权页要求取得Pictoright/Gerd Arntz Estate许可；五件原图仍未获书面许可，不上传、不公开托管。
 - 当前资产状态：原作原图未托管；本地SVG仅作为方法讲解替代图。不能将替代图写成“原图已补齐”。
+
+</details>
